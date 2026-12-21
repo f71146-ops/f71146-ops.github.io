@@ -19,6 +19,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add firmware-data.json
+          git add firmware-data.json mirror-queue.json
           git diff --cached --quiet || git commit -m "Update firmware mirrors"
+          git pull --rebase origin main
           git push

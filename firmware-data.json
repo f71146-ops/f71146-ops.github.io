@@ -1,7 +1,142 @@
 {
   "Samsung SM-F971C": {
+    "brand": "Samsung",
+    "model": "SM-F971C",
     "page": "https://firmwarefile.com/samsung-sm-f971c/",
     "mirror": "https://drive.google.com/file/d/1SuPoW1EZjiDWoNahw5lbMW0lI-K9nKuW/view?usp=drive_link",
-    "status": "verified"
+    "status": "candidate"
+  },
+  "POCO Poco F1": {
+    "brand": "POCO",
+    "model": "Poco F1",
+    "page": "https://firmwarefile.com/poco-f1/",
+    "mirror": "https://drive.google.com/file/d/1Hfao0xzFvXzFfdPtrjZ-8ot5_FhBZd8Y/view",
+    "status": "candidate"
+  },
+  "POCO Poco X3 Pro": {
+    "brand": "POCO",
+    "model": "Poco X3 Pro",
+    "page": "https://firmwarefile.com/poco-x3-pro/",
+    "mirror": "https://drive.google.com/file/d/1DhCcxmHzr5lVxMnVx8rIXKcGweBKqQ_U/view",
+    "status": "candidate"
+  },
+  "POCO Poco F3": {
+    "brand": "POCO",
+    "model": "Poco F3",
+    "page": "https://firmwarefile.com/poco-f3/",
+    "mirror": "https://drive.google.com/file/d/1c4Rf6gTie6Wtg0SMKYdYF_l_nk4A_fwV/view",
+    "status": "candidate"
+  },
+  "POCO Poco M3": {
+    "brand": "POCO",
+    "model": "Poco M3",
+    "page": "https://firmwarefile.com/poco-m3/",
+    "mirror": "https://drive.google.com/file/d/1UF7o_MvBCkX_lDUc1MViBtzGbsqJ_ih1/view",
+    "status": "candidate"
+  },
+  "POCO Poco F3 Pro": {
+    "brand": "POCO",
+    "model": "Poco F3 Pro",
+    "page": "https://firmwarefile.com/poco-f3-pro/",
+    "mirror": "https://drive.google.com/file/d/1nVFp-veSgTbx7oqQiaKc9kkhysjQjqIl/view",
+    "status": "candidate"
+  },
+  "POCO Poco F3 GT": {
+    "brand": "POCO",
+    "model": "Poco F3 GT",
+    "page": "https://firmwarefile.com/poco-f3-gt/",
+    "mirror": "https://drive.google.com/file/d/1EV-svyN0UuqVV4dmJvLLRf9oSAUibNts/view",
+    "status": "candidate"
+  },
+  "POCO Poco M3 Pro": {
+    "brand": "POCO",
+    "model": "Poco M3 Pro",
+    "page": "https://firmwarefile.com/poco-m3-pro/",
+    "mirror": "https://drive.google.com/file/d/1dGK7Vqvr-VmOMEE3ROTkVd-R0RnQMuWw/view",
+    "status": "candidate"
+  },
+  "POCO Poco M3 Pro 5G": {
+    "brand": "POCO",
+    "model": "Poco M3 Pro 5G",
+    "page": "https://firmwarefile.com/poco-m3-pro-5g/",
+    "mirror": "https://drive.google.com/file/d/1Y3caoX7schwYzu08qmerq4-qJHpZ6974/view",
+    "status": "candidate"
+  },
+  "Samsung SM-A276B-DS": {
+    "brand": "Samsung",
+    "model": "SM-A276B-DS",
+    "page": "https://firmwarefile.com/samsung-sm-a276b-ds/",
+    "mirror": "https://drive.google.com/file/d/1KIUgnDjOK1bH7UzGAc-pO4HJxyUtgUUH/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-F976C": {
+    "brand": "Samsung",
+    "model": "SM-F976C",
+    "page": "https://firmwarefile.com/samsung-sm-f976c/",
+    "mirror": "https://drive.google.com/file/d/1JqTkSig7LBQAI3mwg7a999PDxCmy7VHu/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-R935F": {
+    "brand": "Samsung",
+    "model": "SM-R935F",
+    "page": "https://firmwarefile.com/samsung-sm-r935f/",
+    "mirror": "https://drive.google.com/file/d/1eiMpmTpZZ-dWG5yc3r3IlK-Qi4ggwO2m/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-S947C": {
+    "brand": "Samsung",
+    "model": "SM-S947C",
+    "page": "https://firmwarefile.com/samsung-sm-s947c/",
+    "mirror": "https://drive.google.com/file/d/11ZdUMg-LFH1SyPABZaKcJE_Yd0AHM9yz/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-S942C": {
+    "brand": "Samsung",
+    "model": "SM-S942C",
+    "page": "https://firmwarefile.com/samsung-sm-s942c/",
+    "mirror": "https://drive.google.com/file/d/1AfEt75EZXJKGvymSbno2UH8wmGMl8GGG/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-A085M-DS": {
+    "brand": "Samsung",
+    "model": "SM-A085M-DS",
+    "page": "https://firmwarefile.com/samsung-sm-a085m-ds/",
+    "mirror": "https://drive.google.com/file/d/1VkQuD8RejaVO-Zy8ONZWvoTHiOO3eLvM/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-X946B": {
+    "brand": "Samsung",
+    "model": "SM-X946B",
+    "page": "https://firmwarefile.com/samsung-sm-x946b/",
+    "mirror": "https://drive.google.com/file/d/1K-2W5RC9zXACixNxz7JQ1fzjVQraBhVc/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-X940": {
+    "brand": "Samsung",
+    "model": "SM-X940",
+    "page": "https://firmwarefile.com/samsung-sm-x940/",
+    "mirror": "https://drive.google.com/file/d/1om0fi0sAZ9NOt6YrBgFuD-1pGvG9wOm-/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-X846B": {
+    "brand": "Samsung",
+    "model": "SM-X846B",
+    "page": "https://firmwarefile.com/samsung-sm-x846b/",
+    "mirror": "https://drive.google.com/file/d/1R_CW59D_eAIBLJwSR2ilGijxjVBzLMrx/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-X840": {
+    "brand": "Samsung",
+    "model": "SM-X840",
+    "page": "https://firmwarefile.com/samsung-sm-x840/",
+    "mirror": "https://drive.google.com/file/d/1TdjXSAGqoI3YBKyRIFDbQezV8ElL7um5/view?usp=drive_link",
+    "status": "candidate"
+  },
+  "Samsung SM-L7150": {
+    "brand": "Samsung",
+    "model": "SM-L7150",
+    "page": "https://firmwarefile.com/samsung-sm-l7150/",
+    "mirror": "https://drive.google.com/file/d/1ZjECaWdrdFxRGyOtBot1OBjgN-Crz4Rd/view?usp=drive_link",
+    "status": "candidate"
   }
 }

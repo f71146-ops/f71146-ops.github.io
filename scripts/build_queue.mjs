@@ -15,7 +15,7 @@ for (const [brand, models] of Object.entries(catalog)) {
     const key = `${brand} ${model}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    const page = brand === 'Samsung' ? `https://firmwarefile.com/samsung-${slug(model)}/` : `https://firmwarefile.com/${slug(model)}/`;
+    const page = '';
     urls.push({ key, brand, model, page });
   }
 }

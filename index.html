@@ -135,7 +135,9 @@ for(const [brand,models] of Object.entries(deviceCatalogImport)){modelsByBrand[b
 modelsByBrand.Redmi=modelsByBrand.Xiaomi.filter(m=>m.includes('Redmi'));
 let selectedBrand='Semua';let searchText='';let selectedSeries='Semua seri';let currentPage=1;const pageSize=25;
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g)}
-const directLinks={'Samsung SM-F971C':'https://drive.google.com/uc?export=download&id=1SuPoW1EZjiDWoNahw5lbMW0lI-K9nKuW'};`nlet mirrorData={};`nfetch('firmware-data.json').then(r=>r.ok?r.json():{}).then(data=>{mirrorData=data;render()}).catch(()=>{});
+const directLinks={'Samsung SM-F971C':'https://drive.google.com/uc?export=download&id=1SuPoW1EZjiDWoNahw5lbMW0lI-K9nKuW'};
+let mirrorData={};
+fetch('firmware-data.json').then(r=>r.ok?r.json():{}).then(data=>{mirrorData=data;render()}).catch(()=>{});
 function modelUrl(brand,model){return directLinks[`${brand} ${model}`]||null}
 
 const logoSlugs={'Samsung':'samsung','Xiaomi':'xiaomi','Redmi':'redmi','POCO':'poco','OPPO':'oppo','realme':'realme','vivo':'vivo','Infinix':'infinix','TECNO':'tecno','Huawei':'huawei','Nokia':'nokia','HMD':'hmd','HTC':'htc','OnePlus':'oneplus','Motorola':'motorola','ASUS':'asus','Google Pixel':'google','Honor':'honor','Sony':'sony','LG':'lg','Nothing':'nothing','iQOO':'iqoo','Meizu':'meizu','Lava':'lava','Micromax':'micromax','Itel':'itel','Intex':'intex','Advan':'advan','BLU':'blu','QMobile':'qmobile','Wiko':'wiko','Lenovo':'lenovo','Alcatel':'alcatel','ZTE':'zte','CAT':'caterpillar','Coolpad':'coolpad','Evercoss':'evercoss','Symphony':'symphony','Spice':'spice','Walton':'walton'};

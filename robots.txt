@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://f71146-ops.github.io/sitemap.xml

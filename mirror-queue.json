@@ -1,1859 +1,3996 @@
 {
-  "offset": 60,
+  "offset": 0,
+  "revalidate_offset": 0,
   "items": [
     {
       "key": "POCO Poco F1",
       "brand": "POCO",
       "model": "Poco F1",
-      "page": "https://firmwarefile.com/poco-f1/"
+      "candidates": []
     },
     {
       "key": "POCO Poco X3 Pro",
       "brand": "POCO",
       "model": "Poco X3 Pro",
-      "page": "https://firmwarefile.com/poco-x3-pro/"
+      "candidates": []
     },
     {
       "key": "POCO Poco F3",
       "brand": "POCO",
       "model": "Poco F3",
-      "page": "https://firmwarefile.com/poco-f3/"
+      "candidates": []
     },
     {
       "key": "POCO Poco M3",
       "brand": "POCO",
       "model": "Poco M3",
-      "page": "https://firmwarefile.com/poco-m3/"
+      "candidates": []
     },
     {
       "key": "POCO Poco F3 Pro",
       "brand": "POCO",
       "model": "Poco F3 Pro",
-      "page": "https://firmwarefile.com/poco-f3-pro/"
+      "candidates": []
     },
     {
       "key": "POCO Poco F3 GT",
       "brand": "POCO",
       "model": "Poco F3 GT",
-      "page": "https://firmwarefile.com/poco-f3-gt/"
+      "candidates": []
     },
     {
       "key": "POCO Poco M3 Pro",
       "brand": "POCO",
       "model": "Poco M3 Pro",
-      "page": "https://firmwarefile.com/poco-m3-pro/"
+      "candidates": []
     },
     {
       "key": "POCO Poco M3 Pro 5G",
       "brand": "POCO",
       "model": "Poco M3 Pro 5G",
-      "page": "https://firmwarefile.com/poco-m3-pro-5g/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F971C",
       "brand": "Samsung",
       "model": "SM-F971C",
-      "page": "https://firmwarefile.com/samsung-sm-f971c/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A276B-DS",
       "brand": "Samsung",
       "model": "SM-A276B-DS",
-      "page": "https://firmwarefile.com/samsung-sm-a276b-ds/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F976C",
       "brand": "Samsung",
       "model": "SM-F976C",
-      "page": "https://firmwarefile.com/samsung-sm-f976c/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R935F",
       "brand": "Samsung",
       "model": "SM-R935F",
-      "page": "https://firmwarefile.com/samsung-sm-r935f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S947C",
       "brand": "Samsung",
       "model": "SM-S947C",
-      "page": "https://firmwarefile.com/samsung-sm-s947c/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S942C",
       "brand": "Samsung",
       "model": "SM-S942C",
-      "page": "https://firmwarefile.com/samsung-sm-s942c/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A085M-DS",
       "brand": "Samsung",
       "model": "SM-A085M-DS",
-      "page": "https://firmwarefile.com/samsung-sm-a085m-ds/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X946B",
       "brand": "Samsung",
       "model": "SM-X946B",
-      "page": "https://firmwarefile.com/samsung-sm-x946b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X940",
       "brand": "Samsung",
       "model": "SM-X940",
-      "page": "https://firmwarefile.com/samsung-sm-x940/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X846B",
       "brand": "Samsung",
       "model": "SM-X846B",
-      "page": "https://firmwarefile.com/samsung-sm-x846b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X840",
       "brand": "Samsung",
       "model": "SM-X840",
-      "page": "https://firmwarefile.com/samsung-sm-x840/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-L7150",
       "brand": "Samsung",
       "model": "SM-L7150",
-      "page": "https://firmwarefile.com/samsung-sm-l7150/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-L715F",
       "brand": "Samsung",
       "model": "SM-L715F",
-      "page": "https://firmwarefile.com/samsung-sm-l715f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A185N",
       "brand": "Samsung",
       "model": "SM-A185N",
-      "page": "https://firmwarefile.com/samsung-sm-a185n/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A085M",
       "brand": "Samsung",
       "model": "SM-A085M",
-      "page": "https://firmwarefile.com/samsung-sm-a085m/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-E476B",
       "brand": "Samsung",
       "model": "SM-E476B",
-      "page": "https://firmwarefile.com/samsung-sm-e476b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S741B",
       "brand": "Samsung",
       "model": "SM-S741B",
-      "page": "https://firmwarefile.com/samsung-sm-s741b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A576U",
       "brand": "Samsung",
       "model": "SM-A576U",
-      "page": "https://firmwarefile.com/samsung-sm-a576u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-M085F",
       "brand": "Samsung",
       "model": "SM-M085F",
-      "page": "https://firmwarefile.com/samsung-sm-m085f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-M476B",
       "brand": "Samsung",
       "model": "SM-M476B",
-      "page": "https://firmwarefile.com/samsung-sm-m476b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S741N",
       "brand": "Samsung",
       "model": "SM-S741N",
-      "page": "https://firmwarefile.com/samsung-sm-s741n/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S741W",
       "brand": "Samsung",
       "model": "SM-S741W",
-      "page": "https://firmwarefile.com/samsung-sm-s741w/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-E085F",
       "brand": "Samsung",
       "model": "SM-E085F",
-      "page": "https://firmwarefile.com/samsung-sm-e085f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A576Q",
       "brand": "Samsung",
       "model": "SM-A576Q",
-      "page": "https://firmwarefile.com/samsung-sm-a576q/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A185F",
       "brand": "Samsung",
       "model": "SM-A185F",
-      "page": "https://firmwarefile.com/samsung-sm-a185f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A077F",
       "brand": "Samsung",
       "model": "SM-A077F",
-      "page": "https://firmwarefile.com/samsung-sm-a077f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S741U",
       "brand": "Samsung",
       "model": "SM-S741U",
-      "page": "https://firmwarefile.com/samsung-sm-s741u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A085F",
       "brand": "Samsung",
       "model": "SM-A085F",
-      "page": "https://firmwarefile.com/samsung-sm-a085f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A176U1",
       "brand": "Samsung",
       "model": "SM-A176U1",
-      "page": "https://firmwarefile.com/samsung-sm-a176u1/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R895F",
       "brand": "Samsung",
       "model": "SM-R895F",
-      "page": "https://firmwarefile.com/samsung-sm-r895f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R875N",
       "brand": "Samsung",
       "model": "SM-R875N",
-      "page": "https://firmwarefile.com/samsung-sm-r875n/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R860",
       "brand": "Samsung",
       "model": "SM-R860",
-      "page": "https://firmwarefile.com/samsung-sm-r860/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R890",
       "brand": "Samsung",
       "model": "SM-R890",
-      "page": "https://firmwarefile.com/samsung-sm-r890/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R880",
       "brand": "Samsung",
       "model": "SM-R880",
-      "page": "https://firmwarefile.com/samsung-sm-r880/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R925U",
       "brand": "Samsung",
       "model": "SM-R925U",
-      "page": "https://firmwarefile.com/samsung-sm-r925u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R920",
       "brand": "Samsung",
       "model": "SM-R920",
-      "page": "https://firmwarefile.com/samsung-sm-r920/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F9760",
       "brand": "Samsung",
       "model": "SM-F9760",
-      "page": "https://firmwarefile.com/samsung-sm-f9760/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F976W",
       "brand": "Samsung",
       "model": "SM-F976W",
-      "page": "https://firmwarefile.com/samsung-sm-f976w/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R915U",
       "brand": "Samsung",
       "model": "SM-R915U",
-      "page": "https://firmwarefile.com/samsung-sm-r915u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R910",
       "brand": "Samsung",
       "model": "SM-R910",
-      "page": "https://firmwarefile.com/samsung-sm-r910/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F971N",
       "brand": "Samsung",
       "model": "SM-F971N",
-      "page": "https://firmwarefile.com/samsung-sm-f971n/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F776B",
       "brand": "Samsung",
       "model": "SM-F776B",
-      "page": "https://firmwarefile.com/samsung-sm-f776b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X238Q",
       "brand": "Samsung",
       "model": "SM-X238Q",
-      "page": "https://firmwarefile.com/samsung-sm-x238q/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F976Z",
       "brand": "Samsung",
       "model": "SM-F976Z",
-      "page": "https://firmwarefile.com/samsung-sm-f976z/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F976B",
       "brand": "Samsung",
       "model": "SM-F976B",
-      "page": "https://firmwarefile.com/samsung-sm-f976b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F971Z",
       "brand": "Samsung",
       "model": "SM-F971Z",
-      "page": "https://firmwarefile.com/samsung-sm-f971z/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A2560",
       "brand": "Samsung",
       "model": "SM-A2560",
-      "page": "https://firmwarefile.com/samsung-sm-a2560/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A376E",
       "brand": "Samsung",
       "model": "SM-A376E",
-      "page": "https://firmwarefile.com/samsung-sm-a376e/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A253C",
       "brand": "Samsung",
       "model": "SM-A253C",
-      "page": "https://firmwarefile.com/samsung-sm-a253c/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A175F",
       "brand": "Samsung",
       "model": "SM-A175F",
-      "page": "https://firmwarefile.com/samsung-sm-a175f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F9710",
       "brand": "Samsung",
       "model": "SM-F9710",
-      "page": "https://firmwarefile.com/samsung-sm-f9710/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F971W",
       "brand": "Samsung",
       "model": "SM-F971W",
-      "page": "https://firmwarefile.com/samsung-sm-f971w/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F971U",
       "brand": "Samsung",
       "model": "SM-F971U",
-      "page": "https://firmwarefile.com/samsung-sm-f971u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X936B",
       "brand": "Samsung",
       "model": "SM-X936B",
-      "page": "https://firmwarefile.com/samsung-sm-x936b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F776Z",
       "brand": "Samsung",
       "model": "SM-F776Z",
-      "page": "https://firmwarefile.com/samsung-sm-f776z/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F776U1",
       "brand": "Samsung",
       "model": "SM-F776U1",
-      "page": "https://firmwarefile.com/samsung-sm-f776u1/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F776U",
       "brand": "Samsung",
       "model": "SM-F776U",
-      "page": "https://firmwarefile.com/samsung-sm-f776u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A366Q",
       "brand": "Samsung",
       "model": "SM-A366Q",
-      "page": "https://firmwarefile.com/samsung-sm-a366q/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-F971B",
       "brand": "Samsung",
       "model": "SM-F971B",
-      "page": "https://firmwarefile.com/samsung-sm-f971b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-L305F",
       "brand": "Samsung",
       "model": "SM-L305F",
-      "page": "https://firmwarefile.com/samsung-sm-l305f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-L315F",
       "brand": "Samsung",
       "model": "SM-L315F",
-      "page": "https://firmwarefile.com/samsung-sm-l315f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-L705F",
       "brand": "Samsung",
       "model": "SM-L705F",
-      "page": "https://firmwarefile.com/samsung-sm-l705f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-T807A",
       "brand": "Samsung",
       "model": "SM-T807A",
-      "page": "https://firmwarefile.com/samsung-sm-t807a/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R935U",
       "brand": "Samsung",
       "model": "SM-R935U",
-      "page": "https://firmwarefile.com/samsung-sm-r935u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S947B",
       "brand": "Samsung",
       "model": "SM-S947B",
-      "page": "https://firmwarefile.com/samsung-sm-s947b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S947Q",
       "brand": "Samsung",
       "model": "SM-S947Q",
-      "page": "https://firmwarefile.com/samsung-sm-s947q/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S947Z",
       "brand": "Samsung",
       "model": "SM-S947Z",
-      "page": "https://firmwarefile.com/samsung-sm-s947z/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-S948Q",
       "brand": "Samsung",
       "model": "SM-S948Q",
-      "page": "https://firmwarefile.com/samsung-sm-s948q/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-T280Q",
       "brand": "Samsung",
       "model": "SM-T280Q",
-      "page": "https://firmwarefile.com/samsung-sm-t280q/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R950",
       "brand": "Samsung",
       "model": "SM-R950",
-      "page": "https://firmwarefile.com/samsung-sm-r950/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R915F",
       "brand": "Samsung",
       "model": "SM-R915F",
-      "page": "https://firmwarefile.com/samsung-sm-r915f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R905F",
       "brand": "Samsung",
       "model": "SM-R905F",
-      "page": "https://firmwarefile.com/samsung-sm-r905f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R915N",
       "brand": "Samsung",
       "model": "SM-R915N",
-      "page": "https://firmwarefile.com/samsung-sm-r915n/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-X526E",
       "brand": "Samsung",
       "model": "SM-X526E",
-      "page": "https://firmwarefile.com/samsung-sm-x526e/"
+      "candidates": []
     },
     {
       "key": "Samsung SC-53G",
       "brand": "Samsung",
       "model": "SC-53G",
-      "page": "https://firmwarefile.com/samsung-sc-53g/"
+      "candidates": []
     },
     {
       "key": "Samsung SCG36",
       "brand": "Samsung",
       "model": "SCG36",
-      "page": "https://firmwarefile.com/samsung-scg36/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-L325F",
       "brand": "Samsung",
       "model": "SM-L325F",
-      "page": "https://firmwarefile.com/samsung-sm-l325f/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R870",
       "brand": "Samsung",
       "model": "SM-R870",
-      "page": "https://firmwarefile.com/samsung-sm-r870/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-A276B",
       "brand": "Samsung",
       "model": "SM-A276B",
-      "page": "https://firmwarefile.com/samsung-sm-a276b/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-R940",
       "brand": "Samsung",
       "model": "SM-R940",
-      "page": "https://firmwarefile.com/samsung-sm-r940/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-J710MN-DS",
       "brand": "Samsung",
       "model": "SM-J710MN-DS",
-      "page": "https://firmwarefile.com/samsung-sm-j710mn-ds/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-J730K",
       "brand": "Samsung",
       "model": "SM-J730K",
-      "page": "https://firmwarefile.com/samsung-sm-j730k/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-J700M",
       "brand": "Samsung",
       "model": "SM-J700M",
-      "page": "https://firmwarefile.com/samsung-sm-j700m/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-G973U",
       "brand": "Samsung",
       "model": "SM-G973U",
-      "page": "https://firmwarefile.com/samsung-sm-g973u/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-G9730",
       "brand": "Samsung",
       "model": "SM-G9730",
-      "page": "https://firmwarefile.com/samsung-sm-g9730/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-G973U1",
       "brand": "Samsung",
       "model": "SM-G973U1",
-      "page": "https://firmwarefile.com/samsung-sm-g973u1/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-G9608",
       "brand": "Samsung",
       "model": "SM-G9608",
-      "page": "https://firmwarefile.com/samsung-sm-g9608/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-G965W",
       "brand": "Samsung",
       "model": "SM-G965W",
-      "page": "https://firmwarefile.com/samsung-sm-g965w/"
+      "candidates": []
     },
     {
       "key": "Samsung SM-G965U1",
       "brand": "Samsung",
       "model": "SM-G965U1",
-      "page": "https://firmwarefile.com/samsung-sm-g965u1/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi K90 Ultra",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi K90 Ultra",
-      "page": "https://firmwarefile.com/xiaomi-redmi-k90-ultra/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17T",
       "brand": "Xiaomi",
       "model": "Xiaomi 17T",
-      "page": "https://firmwarefile.com/xiaomi-17t/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17T Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi 17T Pro",
-      "page": "https://firmwarefile.com/xiaomi-17t-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17 Max",
       "brand": "Xiaomi",
       "model": "Xiaomi 17 Max",
-      "page": "https://firmwarefile.com/xiaomi-17-max/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Pad 2 SE 4G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Pad 2 SE 4G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-pad-2-se-4g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi A7 Pro 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi A7 Pro 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-a7-pro-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi R70m",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi R70m",
-      "page": "https://firmwarefile.com/xiaomi-redmi-r70m/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi K Pad 2",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi K Pad 2",
-      "page": "https://firmwarefile.com/xiaomi-redmi-k-pad-2/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi K90 Max",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi K90 Max",
-      "page": "https://firmwarefile.com/xiaomi-redmi-k90-max/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Pad 2 9.7",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Pad 2 9.7",
-      "page": "https://firmwarefile.com/xiaomi-redmi-pad-2-9-7/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Pad 2 SE",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Pad 2 SE",
-      "page": "https://firmwarefile.com/xiaomi-redmi-pad-2-se/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 15A 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 15A 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-15a-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 17 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 17 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-17-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi A7 Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi A7 Pro",
-      "page": "https://firmwarefile.com/xiaomi-redmi-a7-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi A3X",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi A3X",
-      "page": "https://firmwarefile.com/xiaomi-redmi-a3x/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Turbo 5 Max",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Turbo 5 Max",
-      "page": "https://firmwarefile.com/xiaomi-redmi-turbo-5-max/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Turbo 5",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Turbo 5",
-      "page": "https://firmwarefile.com/xiaomi-redmi-turbo-5/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 15 4G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 15 4G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-15-4g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 15 Pro 4G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 15 Pro 4G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-15-pro-4g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17 Ultra",
       "brand": "Xiaomi",
       "model": "Xiaomi 17 Ultra",
-      "page": "https://firmwarefile.com/xiaomi-17-ultra/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi K90",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi K90",
-      "page": "https://firmwarefile.com/xiaomi-redmi-k90/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi K90 Pro Max",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi K90 Pro Max",
-      "page": "https://firmwarefile.com/xiaomi-redmi-k90-pro-max/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Pad 2 Pro 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Pad 2 Pro 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-pad-2-pro-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Pad 2",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Pad 2",
-      "page": "https://firmwarefile.com/xiaomi-redmi-pad-2/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Pad 2 Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Pad 2 Pro",
-      "page": "https://firmwarefile.com/xiaomi-redmi-pad-2-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 15T",
       "brand": "Xiaomi",
       "model": "Xiaomi 15T",
-      "page": "https://firmwarefile.com/xiaomi-15t/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17",
       "brand": "Xiaomi",
       "model": "Xiaomi 17",
-      "page": "https://firmwarefile.com/xiaomi-17/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17 Pro Max",
       "brand": "Xiaomi",
       "model": "Xiaomi 17 Pro Max",
-      "page": "https://firmwarefile.com/xiaomi-17-pro-max/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 17 Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi 17 Pro",
-      "page": "https://firmwarefile.com/xiaomi-17-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Pad 8",
       "brand": "Xiaomi",
       "model": "Xiaomi Pad 8",
-      "page": "https://firmwarefile.com/xiaomi-pad-8/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Pad 8 Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi Pad 8 Pro",
-      "page": "https://firmwarefile.com/xiaomi-pad-8-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 15T Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi 15T Pro",
-      "page": "https://firmwarefile.com/xiaomi-15t-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 15C 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 15C 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-15c-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 15C",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 15C",
-      "page": "https://firmwarefile.com/xiaomi-redmi-15c/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 15 Pro",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 15 Pro",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-15-pro/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 15 Pro Plus 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 15 Pro Plus 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-15-pro-plus-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 15 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 15 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-15-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 15",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 15",
-      "page": "https://firmwarefile.com/xiaomi-redmi-15/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 15 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 15 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-15-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi 15R 5G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi 15R 5G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-15r-5g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 7",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 7",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-7/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 8",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 8",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-8/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 8 2021",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 8 2021",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-8-2021/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi K70",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi K70",
-      "page": "https://firmwarefile.com/xiaomi-redmi-k70/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi 12",
       "brand": "Xiaomi",
       "model": "Xiaomi 12",
-      "page": "https://firmwarefile.com/xiaomi-12/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 9",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 9",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-9/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 9 4G",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 9 4G",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-9-4g/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 10",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 10",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-10/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 11",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 11",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-11/"
+      "candidates": []
     },
     {
       "key": "Xiaomi Xiaomi Redmi Note 11 NFC",
       "brand": "Xiaomi",
       "model": "Xiaomi Redmi Note 11 NFC",
-      "page": "https://firmwarefile.com/xiaomi-redmi-note-11-nfc/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A78 CPH2565",
       "brand": "OPPO",
       "model": "Oppo A78 CPH2565",
-      "page": "https://firmwarefile.com/oppo-a78-cph2565/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno15 FS 5G CPH2801",
       "brand": "OPPO",
       "model": "Oppo Reno15 FS 5G CPH2801",
-      "page": "https://firmwarefile.com/oppo-reno15-fs-5g-cph2801/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno 15c 5G CPH2801",
       "brand": "OPPO",
       "model": "Oppo Reno 15c 5G CPH2801",
-      "page": "https://firmwarefile.com/oppo-reno-15c-5g-cph2801/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A7 Pro Max 5G CPH2909",
       "brand": "OPPO",
       "model": "Oppo A7 Pro Max 5G CPH2909",
-      "page": "https://firmwarefile.com/oppo-a7-pro-max-5g-cph2909/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Watch X2 Mini OWWE242",
       "brand": "OPPO",
       "model": "Oppo Watch X2 Mini OWWE242",
-      "page": "https://firmwarefile.com/oppo-watch-x2-mini-owwe242/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Find X9 Ultra CPH2841",
       "brand": "OPPO",
       "model": "Oppo Find X9 Ultra CPH2841",
-      "page": "https://firmwarefile.com/oppo-find-x9-ultra-cph2841/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Find N6 CPH2765",
       "brand": "OPPO",
       "model": "Oppo Find N6 CPH2765",
-      "page": "https://firmwarefile.com/oppo-find-n6-cph2765/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6c CPH2895",
       "brand": "OPPO",
       "model": "Oppo A6c CPH2895",
-      "page": "https://firmwarefile.com/oppo-a6c-cph2895/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6 Pro 5G CPH2781",
       "brand": "OPPO",
       "model": "Oppo A6 Pro 5G CPH2781",
-      "page": "https://firmwarefile.com/oppo-a6-pro-5g-cph2781/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Find X9 Pro CPH2791",
       "brand": "OPPO",
       "model": "Oppo Find X9 Pro CPH2791",
-      "page": "https://firmwarefile.com/oppo-find-x9-pro-cph2791/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6k CPH2891",
       "brand": "OPPO",
       "model": "Oppo A6k CPH2891",
-      "page": "https://firmwarefile.com/oppo-a6k-cph2891/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6s Pro CPH2833",
       "brand": "OPPO",
       "model": "Oppo A6s Pro CPH2833",
-      "page": "https://firmwarefile.com/oppo-a6s-pro-cph2833/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6X 5G CPH2823",
       "brand": "OPPO",
       "model": "Oppo A6X 5G CPH2823",
-      "page": "https://firmwarefile.com/oppo-a6x-5g-cph2823/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad SE OPD2420",
       "brand": "OPPO",
       "model": "Oppo Pad SE OPD2420",
-      "page": "https://firmwarefile.com/oppo-pad-se-opd2420/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad SE OPD2419",
       "brand": "OPPO",
       "model": "Oppo Pad SE OPD2419",
-      "page": "https://firmwarefile.com/oppo-pad-se-opd2419/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad Neo OPD2303",
       "brand": "OPPO",
       "model": "Oppo Pad Neo OPD2303",
-      "page": "https://firmwarefile.com/oppo-pad-neo-opd2303/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad 5 5G OPD2503",
       "brand": "OPPO",
       "model": "Oppo Pad 5 5G OPD2503",
-      "page": "https://firmwarefile.com/oppo-pad-5-5g-opd2503/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad 5 Wi-Fi OPD2502",
       "brand": "OPPO",
       "model": "Oppo Pad 5 Wi-Fi OPD2502",
-      "page": "https://firmwarefile.com/oppo-pad-5-wi-fi-opd2502/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad Neo OPD2302",
       "brand": "OPPO",
       "model": "Oppo Pad Neo OPD2302",
-      "page": "https://firmwarefile.com/oppo-pad-neo-opd2302/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad 3 OPD2406",
       "brand": "OPPO",
       "model": "Oppo Pad 3 OPD2406",
-      "page": "https://firmwarefile.com/oppo-pad-3-opd2406/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad 3 Pro OPD2402",
       "brand": "OPPO",
       "model": "Oppo Pad 3 Pro OPD2402",
-      "page": "https://firmwarefile.com/oppo-pad-3-pro-opd2402/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo F33 5G CPH2777",
       "brand": "OPPO",
       "model": "Oppo F33 5G CPH2777",
-      "page": "https://firmwarefile.com/oppo-f33-5g-cph2777/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6 CPH2817",
       "brand": "OPPO",
       "model": "Oppo A6 CPH2817",
-      "page": "https://firmwarefile.com/oppo-a6-cph2817/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Pad 2 OPD2202",
       "brand": "OPPO",
       "model": "Oppo Pad 2 OPD2202",
-      "page": "https://firmwarefile.com/oppo-pad-2-opd2202/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A5m PKW110",
       "brand": "OPPO",
       "model": "Oppo A5m PKW110",
-      "page": "https://firmwarefile.com/oppo-a5m-pkw110/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A5x PKW110",
       "brand": "OPPO",
       "model": "Oppo A5x PKW110",
-      "page": "https://firmwarefile.com/oppo-a5x-pkw110/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A6t 5G CPH2853",
       "brand": "OPPO",
       "model": "Oppo A6t 5G CPH2853",
-      "page": "https://firmwarefile.com/oppo-a6t-5g-cph2853/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo F33 Pro 5G CPH2835",
       "brand": "OPPO",
       "model": "Oppo F33 Pro 5G CPH2835",
-      "page": "https://firmwarefile.com/oppo-f33-pro-5g-cph2835/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Find X9 CPH2797",
       "brand": "OPPO",
       "model": "Oppo Find X9 CPH2797",
-      "page": "https://firmwarefile.com/oppo-find-x9-cph2797/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Find X9 OPG07",
       "brand": "OPPO",
       "model": "Oppo Find X9 OPG07",
-      "page": "https://firmwarefile.com/oppo-find-x9-opg07/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A5X CPH2725",
       "brand": "OPPO",
       "model": "Oppo A5X CPH2725",
-      "page": "https://firmwarefile.com/oppo-a5x-cph2725/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Find N PGU110",
       "brand": "OPPO",
       "model": "Oppo Find N PGU110",
-      "page": "https://firmwarefile.com/oppo-find-n-pgu110/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno 15 Pro 5G CPH2811",
       "brand": "OPPO",
       "model": "Oppo Reno 15 Pro 5G CPH2811",
-      "page": "https://firmwarefile.com/oppo-reno-15-pro-5g-cph2811/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno 15 5G CPH2825",
       "brand": "OPPO",
       "model": "Oppo Reno 15 5G CPH2825",
-      "page": "https://firmwarefile.com/oppo-reno-15-5g-cph2825/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno 15F 5G CPH2801",
       "brand": "OPPO",
       "model": "Oppo Reno 15F 5G CPH2801",
-      "page": "https://firmwarefile.com/oppo-reno-15f-5g-cph2801/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno 14 Pro 5G CPH2739",
       "brand": "OPPO",
       "model": "Oppo Reno 14 Pro 5G CPH2739",
-      "page": "https://firmwarefile.com/oppo-reno-14-pro-5g-cph2739/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo Reno 14 5G CPH2737",
       "brand": "OPPO",
       "model": "Oppo Reno 14 5G CPH2737",
-      "page": "https://firmwarefile.com/oppo-reno-14-5g-cph2737/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A3S CPH1829",
       "brand": "OPPO",
       "model": "Oppo A3S CPH1829",
-      "page": "https://firmwarefile.com/oppo-a3s-cph1829/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A3S CPH1803",
       "brand": "OPPO",
       "model": "Oppo A3S CPH1803",
-      "page": "https://firmwarefile.com/oppo-a3s-cph1803/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo A3S CPH1853",
       "brand": "OPPO",
       "model": "Oppo A3S CPH1853",
-      "page": "https://firmwarefile.com/oppo-a3s-cph1853/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo F1",
       "brand": "OPPO",
       "model": "Oppo F1",
-      "page": "https://firmwarefile.com/oppo-f1/"
+      "candidates": []
     },
     {
       "key": "OPPO Oppo F1F",
       "brand": "OPPO",
       "model": "Oppo F1F",
-      "page": "https://firmwarefile.com/oppo-f1f/"
+      "candidates": []
     },
     {
       "key": "realme Realme P4 Lite 5G RMX5261",
       "brand": "realme",
       "model": "Realme P4 Lite 5G RMX5261",
-      "page": "https://firmwarefile.com/realme-p4-lite-5g-rmx5261/"
+      "candidates": []
     },
     {
       "key": "realme Realme C100X RMX5366",
       "brand": "realme",
       "model": "Realme C100X RMX5366",
-      "page": "https://firmwarefile.com/realme-c100x-rmx5366/"
+      "candidates": []
     },
     {
       "key": "realme Realme C61 RMX3939",
       "brand": "realme",
       "model": "Realme C61 RMX3939",
-      "page": "https://firmwarefile.com/realme-c61-rmx3939/"
+      "candidates": []
     },
     {
       "key": "realme Realme C65s RMX3939",
       "brand": "realme",
       "model": "Realme C65s RMX3939",
-      "page": "https://firmwarefile.com/realme-c65s-rmx3939/"
+      "candidates": []
     },
     {
       "key": "realme Realme C85 RMX5566",
       "brand": "realme",
       "model": "Realme C85 RMX5566",
-      "page": "https://firmwarefile.com/realme-c85-rmx5566/"
+      "candidates": []
     },
     {
       "key": "realme Realme C100i RMX5377",
       "brand": "realme",
       "model": "Realme C100i RMX5377",
-      "page": "https://firmwarefile.com/realme-c100i-rmx5377/"
+      "candidates": []
     },
     {
       "key": "realme Realme 16 5G RMX5171",
       "brand": "realme",
       "model": "Realme 16 5G RMX5171",
-      "page": "https://firmwarefile.com/realme-16-5g-rmx5171/"
+      "candidates": []
     },
     {
       "key": "realme Realme P4 Power 5G RMX5107",
       "brand": "realme",
       "model": "Realme P4 Power 5G RMX5107",
-      "page": "https://firmwarefile.com/realme-p4-power-5g-rmx5107/"
+      "candidates": []
     },
     {
       "key": "realme Realme V15 5G RMX3093",
       "brand": "realme",
       "model": "Realme V15 5G RMX3093",
-      "page": "https://firmwarefile.com/realme-v15-5g-rmx3093/"
+      "candidates": []
     },
     {
       "key": "realme Realme C83 5G RMX5256",
       "brand": "realme",
       "model": "Realme C83 5G RMX5256",
-      "page": "https://firmwarefile.com/realme-c83-5g-rmx5256/"
+      "candidates": []
     },
     {
       "key": "realme Realme Pad 3 RMP2502",
       "brand": "realme",
       "model": "Realme Pad 3 RMP2502",
-      "page": "https://firmwarefile.com/realme-pad-3-rmp2502/"
+      "candidates": []
     },
     {
       "key": "realme Realme P3 Lite 4G RMX5300",
       "brand": "realme",
       "model": "Realme P3 Lite 4G RMX5300",
-      "page": "https://firmwarefile.com/realme-p3-lite-4g-rmx5300/"
+      "candidates": []
     },
     {
       "key": "realme Realme V60S RMX3996",
       "brand": "realme",
       "model": "Realme V60S RMX3996",
-      "page": "https://firmwarefile.com/realme-v60s-rmx3996/"
+      "candidates": []
     },
     {
       "key": "realme Realme Narzo 90x 5G RMX5264",
       "brand": "realme",
       "model": "Realme Narzo 90x 5G RMX5264",
-      "page": "https://firmwarefile.com/realme-narzo-90x-5g-rmx5264/"
+      "candidates": []
     },
     {
       "key": "realme Realme P4x 5G RMX5108",
       "brand": "realme",
       "model": "Realme P4x 5G RMX5108",
-      "page": "https://firmwarefile.com/realme-p4x-5g-rmx5108/"
+      "candidates": []
     },
     {
       "key": "realme Realme 12 Pro RMX3843",
       "brand": "realme",
       "model": "Realme 12 Pro RMX3843",
-      "page": "https://firmwarefile.com/realme-12-pro-rmx3843/"
+      "candidates": []
     },
     {
       "key": "realme Realme Neo 8 5G RMX8899",
       "brand": "realme",
       "model": "Realme Neo 8 5G RMX8899",
-      "page": "https://firmwarefile.com/realme-neo-8-5g-rmx8899/"
+      "candidates": []
     },
     {
       "key": "realme Realme 16 Pro Plus 5G RMX5131",
       "brand": "realme",
       "model": "Realme 16 Pro Plus 5G RMX5131",
-      "page": "https://firmwarefile.com/realme-16-pro-plus-5g-rmx5131/"
+      "candidates": []
     },
     {
       "key": "realme Realme 16 Pro 5G RMX5120",
       "brand": "realme",
       "model": "Realme 16 Pro 5G RMX5120",
-      "page": "https://firmwarefile.com/realme-16-pro-5g-rmx5120/"
+      "candidates": []
     },
     {
       "key": "realme Realme Pad 3 5G RMP2501",
       "brand": "realme",
       "model": "Realme Pad 3 5G RMP2501",
-      "page": "https://firmwarefile.com/realme-pad-3-5g-rmp2501/"
+      "candidates": []
     },
     {
       "key": "realme Realme GT 8 Pro RMX5200",
       "brand": "realme",
       "model": "Realme GT 8 Pro RMX5200",
-      "page": "https://firmwarefile.com/realme-gt-8-pro-rmx5200/"
+      "candidates": []
     },
     {
       "key": "realme Realme GT 8 Pro RMX5210",
       "brand": "realme",
       "model": "Realme GT 8 Pro RMX5210",
-      "page": "https://firmwarefile.com/realme-gt-8-pro-rmx5210/"
+      "candidates": []
     },
     {
       "key": "realme Realme 15X 5G RMX5250",
       "brand": "realme",
       "model": "Realme 15X 5G RMX5250",
-      "page": "https://firmwarefile.com/realme-15x-5g-rmx5250/"
+      "candidates": []
     },
     {
       "key": "realme Realme C85 5G RMX5253",
       "brand": "realme",
       "model": "Realme C85 5G RMX5253",
-      "page": "https://firmwarefile.com/realme-c85-5g-rmx5253/"
+      "candidates": []
     },
     {
       "key": "realme Realme C75 5G RMX3941",
       "brand": "realme",
       "model": "Realme C75 5G RMX3941",
-      "page": "https://firmwarefile.com/realme-c75-5g-rmx3941/"
+      "candidates": []
     },
     {
       "key": "realme Realme Narzo 80 Lite 5G RMX3945",
       "brand": "realme",
       "model": "Realme Narzo 80 Lite 5G RMX3945",
-      "page": "https://firmwarefile.com/realme-narzo-80-lite-5g-rmx3945/"
+      "candidates": []
     },
     {
       "key": "realme Realme C75 5G RMX3943",
       "brand": "realme",
       "model": "Realme C75 5G RMX3943",
-      "page": "https://firmwarefile.com/realme-c75-5g-rmx3943/"
+      "candidates": []
     },
     {
       "key": "realme Realme 13 Pro Plus RMX3920",
       "brand": "realme",
       "model": "Realme 13 Pro Plus RMX3920",
-      "page": "https://firmwarefile.com/realme-13-pro-plus-rmx3920/"
+      "candidates": []
     },
     {
       "key": "realme Realme Narzo 80 Pro RMX5033",
       "brand": "realme",
       "model": "Realme Narzo 80 Pro RMX5033",
-      "page": "https://firmwarefile.com/realme-narzo-80-pro-rmx5033/"
+      "candidates": []
     },
     {
       "key": "realme Realme Narzo 80X 5G RMX3944",
       "brand": "realme",
       "model": "Realme Narzo 80X 5G RMX3944",
-      "page": "https://firmwarefile.com/realme-narzo-80x-5g-rmx3944/"
+      "candidates": []
     },
     {
       "key": "realme Realme C71 RMX5313",
       "brand": "realme",
       "model": "Realme C71 RMX5313",
-      "page": "https://firmwarefile.com/realme-c71-rmx5313/"
+      "candidates": []
     },
     {
       "key": "realme Realme 14 5G RMX5070",
       "brand": "realme",
       "model": "Realme 14 5G RMX5070",
-      "page": "https://firmwarefile.com/realme-14-5g-rmx5070/"
+      "candidates": []
     },
     {
       "key": "realme Realme 15 Pro RMX5100",
       "brand": "realme",
       "model": "Realme 15 Pro RMX5100",
-      "page": "https://firmwarefile.com/realme-15-pro-rmx5100/"
+      "candidates": []
     },
     {
       "key": "realme Realme 11 Pro Plus 5G RMX3741",
       "brand": "realme",
       "model": "Realme 11 Pro Plus 5G RMX3741",
-      "page": "https://firmwarefile.com/realme-11-pro-plus-5g-rmx3741/"
+      "candidates": []
     },
     {
       "key": "realme Realme 15T 5G RMX5111",
       "brand": "realme",
       "model": "Realme 15T 5G RMX5111",
-      "page": "https://firmwarefile.com/realme-15t-5g-rmx5111/"
+      "candidates": []
     },
     {
       "key": "realme Realme P4 5G RMX5110",
       "brand": "realme",
       "model": "Realme P4 5G RMX5110",
-      "page": "https://firmwarefile.com/realme-p4-5g-rmx5110/"
+      "candidates": []
     },
     {
       "key": "realme Realme P4 Pro 5G RMX5116",
       "brand": "realme",
       "model": "Realme P4 Pro 5G RMX5116",
-      "page": "https://firmwarefile.com/realme-p4-pro-5g-rmx5116/"
+      "candidates": []
     },
     {
       "key": "realme Oppo Realme 5 Pro RMX1971",
       "brand": "realme",
       "model": "Oppo Realme 5 Pro RMX1971",
-      "page": "https://firmwarefile.com/oppo-realme-5-pro-rmx1971/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X500 Pro PD2608F",
       "brand": "vivo",
       "model": "Vivo X500 Pro PD2608F",
-      "page": "https://firmwarefile.com/vivo-x500-pro-pd2608f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X500 Pro Max PD2602F",
       "brand": "vivo",
       "model": "Vivo X500 Pro Max PD2602F",
-      "page": "https://firmwarefile.com/vivo-x500-pro-max-pd2602f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X500 5G PD2609F",
       "brand": "vivo",
       "model": "Vivo X500 5G PD2609F",
-      "page": "https://firmwarefile.com/vivo-x500-5g-pd2609f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y300 GT PD2452",
       "brand": "vivo",
       "model": "Vivo Y300 GT PD2452",
-      "page": "https://firmwarefile.com/vivo-y300-gt-pd2452/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y300c PD2435",
       "brand": "vivo",
       "model": "Vivo Y300c PD2435",
-      "page": "https://firmwarefile.com/vivo-y300c-pd2435/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y300 PD2435",
       "brand": "vivo",
       "model": "Vivo Y300 PD2435",
-      "page": "https://firmwarefile.com/vivo-y300-pd2435/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V25 5G PD2558F",
       "brand": "vivo",
       "model": "Vivo V25 5G PD2558F",
-      "page": "https://firmwarefile.com/vivo-v25-5g-pd2558f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y300 Pro Plus PD2456",
       "brand": "vivo",
       "model": "Vivo Y300 Pro Plus PD2456",
-      "page": "https://firmwarefile.com/vivo-y300-pro-plus-pd2456/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X200 Ultra PD2454",
       "brand": "vivo",
       "model": "Vivo X200 Ultra PD2454",
-      "page": "https://firmwarefile.com/vivo-x200-ultra-pd2454/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V60 Lite 5G PD2512F",
       "brand": "vivo",
       "model": "Vivo V60 Lite 5G PD2512F",
-      "page": "https://firmwarefile.com/vivo-v60-lite-5g-pd2512f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V70 Lite 5G PD2512F",
       "brand": "vivo",
       "model": "Vivo V70 Lite 5G PD2512F",
-      "page": "https://firmwarefile.com/vivo-v70-lite-5g-pd2512f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y500 PD2506",
       "brand": "vivo",
       "model": "Vivo Y500 PD2506",
-      "page": "https://firmwarefile.com/vivo-y500-pd2506/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y31e 5G PD2511F",
       "brand": "vivo",
       "model": "Vivo Y31e 5G PD2511F",
-      "page": "https://firmwarefile.com/vivo-y31e-5g-pd2511f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y31s 5G PD2511F",
       "brand": "vivo",
       "model": "Vivo Y31s 5G PD2511F",
-      "page": "https://firmwarefile.com/vivo-y31s-5g-pd2511f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y29t 5G PD2443F",
       "brand": "vivo",
       "model": "Vivo Y29t 5G PD2443F",
-      "page": "https://firmwarefile.com/vivo-y29t-5g-pd2443f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y19s GT 5G PD2443F",
       "brand": "vivo",
       "model": "Vivo Y19s GT 5G PD2443F",
-      "page": "https://firmwarefile.com/vivo-y19s-gt-5g-pd2443f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y19S PD2420F",
       "brand": "vivo",
       "model": "Vivo Y19S PD2420F",
-      "page": "https://firmwarefile.com/vivo-y19s-pd2420f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y19s Pro PD2420F",
       "brand": "vivo",
       "model": "Vivo Y19s Pro PD2420F",
-      "page": "https://firmwarefile.com/vivo-y19s-pro-pd2420f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y05e PD2577F",
       "brand": "vivo",
       "model": "Vivo Y05e PD2577F",
-      "page": "https://firmwarefile.com/vivo-y05e-pd2577f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo S30 PD2464",
       "brand": "vivo",
       "model": "Vivo S30 PD2464",
-      "page": "https://firmwarefile.com/vivo-s30-pd2464/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V30 Lite 5G PD2341F",
       "brand": "vivo",
       "model": "Vivo V30 Lite 5G PD2341F",
-      "page": "https://firmwarefile.com/vivo-v30-lite-5g-pd2341f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y400 PD2470F",
       "brand": "vivo",
       "model": "Vivo Y400 PD2470F",
-      "page": "https://firmwarefile.com/vivo-y400-pd2470f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y500 Pro PD2516",
       "brand": "vivo",
       "model": "Vivo Y500 Pro PD2516",
-      "page": "https://firmwarefile.com/vivo-y500-pro-pd2516/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V60e 5G PD2504F",
       "brand": "vivo",
       "model": "Vivo V60e 5G PD2504F",
-      "page": "https://firmwarefile.com/vivo-v60e-5g-pd2504f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo S30 Pro Mini PD2465",
       "brand": "vivo",
       "model": "Vivo S30 Pro Mini PD2465",
-      "page": "https://firmwarefile.com/vivo-s30-pro-mini-pd2465/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V50 Lite 5G PD2447F",
       "brand": "vivo",
       "model": "Vivo V50 Lite 5G PD2447F",
-      "page": "https://firmwarefile.com/vivo-v50-lite-5g-pd2447f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V40 SE PD2358F",
       "brand": "vivo",
       "model": "Vivo V40 SE PD2358F",
-      "page": "https://firmwarefile.com/vivo-v40-se-pd2358f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V30 Lite PD2358F",
       "brand": "vivo",
       "model": "Vivo V30 Lite PD2358F",
-      "page": "https://firmwarefile.com/vivo-v30-lite-pd2358f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y200 PD2358F",
       "brand": "vivo",
       "model": "Vivo Y200 PD2358F",
-      "page": "https://firmwarefile.com/vivo-y200-pd2358f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X300 Pro PD2502",
       "brand": "vivo",
       "model": "Vivo X300 Pro PD2502",
-      "page": "https://firmwarefile.com/vivo-x300-pro-pd2502/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X300 PD2502",
       "brand": "vivo",
       "model": "Vivo X300 PD2502",
-      "page": "https://firmwarefile.com/vivo-x300-pd2502/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X300 FE PD2527F",
       "brand": "vivo",
       "model": "Vivo X300 FE PD2527F",
-      "page": "https://firmwarefile.com/vivo-x300-fe-pd2527f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo X300 Ultra PD2547F",
       "brand": "vivo",
       "model": "Vivo X300 Ultra PD2547F",
-      "page": "https://firmwarefile.com/vivo-x300-ultra-pd2547f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo T5 PD2533F",
       "brand": "vivo",
       "model": "Vivo T5 PD2533F",
-      "page": "https://firmwarefile.com/vivo-t5-pd2533f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y31d PD2533F",
       "brand": "vivo",
       "model": "Vivo Y31d PD2533F",
-      "page": "https://firmwarefile.com/vivo-y31d-pd2533f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y31d Pro PD2533F",
       "brand": "vivo",
       "model": "Vivo Y31d Pro PD2533F",
-      "page": "https://firmwarefile.com/vivo-y31d-pro-pd2533f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo T5 Pro 5G PD2553F",
       "brand": "vivo",
       "model": "Vivo T5 Pro 5G PD2553F",
-      "page": "https://firmwarefile.com/vivo-t5-pro-5g-pd2553f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo V40 Lite 4G PD2531F",
       "brand": "vivo",
       "model": "Vivo V40 Lite 4G PD2531F",
-      "page": "https://firmwarefile.com/vivo-v40-lite-4g-pd2531f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo T5 Lite 5G PD2542F",
       "brand": "vivo",
       "model": "Vivo T5 Lite 5G PD2542F",
-      "page": "https://firmwarefile.com/vivo-t5-lite-5g-pd2542f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11 5G PD2542F",
       "brand": "vivo",
       "model": "Vivo Y11 5G PD2542F",
-      "page": "https://firmwarefile.com/vivo-y11-5g-pd2542f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y12 PD1901EF",
       "brand": "vivo",
       "model": "Vivo Y12 PD1901EF",
-      "page": "https://firmwarefile.com/vivo-y12-pd1901ef/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y12 PD1901BF",
       "brand": "vivo",
       "model": "Vivo Y12 PD1901BF",
-      "page": "https://firmwarefile.com/vivo-y12-pd1901bf/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11",
       "brand": "vivo",
       "model": "Vivo Y11",
-      "page": "https://firmwarefile.com/vivo-y11/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11 PD1930",
       "brand": "vivo",
       "model": "Vivo Y11 PD1930",
-      "page": "https://firmwarefile.com/vivo-y11-pd1930/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11 PD1930F",
       "brand": "vivo",
       "model": "Vivo Y11 PD1930F",
-      "page": "https://firmwarefile.com/vivo-y11-pd1930f/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11 PD1930CF",
       "brand": "vivo",
       "model": "Vivo Y11 PD1930CF",
-      "page": "https://firmwarefile.com/vivo-y11-pd1930cf/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11 2019 PD1906",
       "brand": "vivo",
       "model": "Vivo Y11 2019 PD1906",
-      "page": "https://firmwarefile.com/vivo-y11-2019-pd1906/"
+      "candidates": []
     },
     {
       "key": "vivo Vivo Y11 PD1224BT",
       "brand": "vivo",
       "model": "Vivo Y11 PD1224BT",
-      "page": "https://firmwarefile.com/vivo-y11-pd1224bt/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 20 X6840C",
       "brand": "Infinix",
       "model": "Infinix Smart 20 X6840C",
-      "page": "https://firmwarefile.com/infinix-smart-20-x6840c/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix XPad 30 Pro X1103B",
       "brand": "Infinix",
       "model": "Infinix XPad 30 Pro X1103B",
-      "page": "https://firmwarefile.com/infinix-xpad-30-pro-x1103b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note 60 Ultra X6877",
       "brand": "Infinix",
       "model": "Infinix Note 60 Ultra X6877",
-      "page": "https://firmwarefile.com/infinix-note-60-ultra-x6877/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 70 X6895B",
       "brand": "Infinix",
       "model": "Infinix Hot 70 X6895B",
-      "page": "https://firmwarefile.com/infinix-hot-70-x6895b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Xpad 30 Pro X1103",
       "brand": "Infinix",
       "model": "Infinix Xpad 30 Pro X1103",
-      "page": "https://firmwarefile.com/infinix-xpad-30-pro-x1103/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 70 X6895",
       "brand": "Infinix",
       "model": "Infinix Hot 70 X6895",
-      "page": "https://firmwarefile.com/infinix-hot-70-x6895/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 70 Pro 5G X6896",
       "brand": "Infinix",
       "model": "Infinix Hot 70 Pro 5G X6896",
-      "page": "https://firmwarefile.com/infinix-hot-70-pro-5g-x6896/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 10 HD X6525D",
       "brand": "Infinix",
       "model": "Infinix Smart 10 HD X6525D",
-      "page": "https://firmwarefile.com/infinix-smart-10-hd-x6525d/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix XPad 30E X1102B",
       "brand": "Infinix",
       "model": "Infinix XPad 30E X1102B",
-      "page": "https://firmwarefile.com/infinix-xpad-30e-x1102b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 20 X6840B",
       "brand": "Infinix",
       "model": "Infinix Smart 20 X6840B",
-      "page": "https://firmwarefile.com/infinix-smart-20-x6840b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note 50 4G X6858",
       "brand": "Infinix",
       "model": "Infinix Note 50 4G X6858",
-      "page": "https://firmwarefile.com/infinix-note-50-4g-x6858/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix GT 50 Pro 5G X6891",
       "brand": "Infinix",
       "model": "Infinix GT 50 Pro 5G X6891",
-      "page": "https://firmwarefile.com/infinix-gt-50-pro-5g-x6891/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix GT 30 Pro 5G X6873",
       "brand": "Infinix",
       "model": "Infinix GT 30 Pro 5G X6873",
-      "page": "https://firmwarefile.com/infinix-gt-30-pro-5g-x6873/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 60 5G X6726",
       "brand": "Infinix",
       "model": "Infinix Hot 60 5G X6726",
-      "page": "https://firmwarefile.com/infinix-hot-60-5g-x6726/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note 60 Pro 5G X6878",
       "brand": "Infinix",
       "model": "Infinix Note 60 Pro 5G X6878",
-      "page": "https://firmwarefile.com/infinix-note-60-pro-5g-x6878/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 20 X6840",
       "brand": "Infinix",
       "model": "Infinix Smart 20 X6840",
-      "page": "https://firmwarefile.com/infinix-smart-20-x6840/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note 60 5G X6879",
       "brand": "Infinix",
       "model": "Infinix Note 60 5G X6879",
-      "page": "https://firmwarefile.com/infinix-note-60-5g-x6879/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix XPad Edge X1302",
       "brand": "Infinix",
       "model": "Infinix XPad Edge X1302",
-      "page": "https://firmwarefile.com/infinix-xpad-edge-x1302/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note Edge X6887",
       "brand": "Infinix",
       "model": "Infinix Note Edge X6887",
-      "page": "https://firmwarefile.com/infinix-note-edge-x6887/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 11 Play X688B",
       "brand": "Infinix",
       "model": "Infinix Hot 11 Play X688B",
-      "page": "https://firmwarefile.com/infinix-hot-11-play-x688b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 60 X6726B",
       "brand": "Infinix",
       "model": "Infinix Hot 60 X6726B",
-      "page": "https://firmwarefile.com/infinix-hot-60-x6726b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note 50 Pro 5G X6855",
       "brand": "Infinix",
       "model": "Infinix Note 50 Pro 5G X6855",
-      "page": "https://firmwarefile.com/infinix-note-50-pro-5g-x6855/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 60i 5G X6730",
       "brand": "Infinix",
       "model": "Infinix Hot 60i 5G X6730",
-      "page": "https://firmwarefile.com/infinix-hot-60i-5g-x6730/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 10 Plus X6725C",
       "brand": "Infinix",
       "model": "Infinix Smart 10 Plus X6725C",
-      "page": "https://firmwarefile.com/infinix-smart-10-plus-x6725c/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 50i X6531",
       "brand": "Infinix",
       "model": "Infinix Hot 50i X6531",
-      "page": "https://firmwarefile.com/infinix-hot-50i-x6531/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Note 50X 5G X6857",
       "brand": "Infinix",
       "model": "Infinix Note 50X 5G X6857",
-      "page": "https://firmwarefile.com/infinix-note-50x-5g-x6857/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 60i X6728",
       "brand": "Infinix",
       "model": "Infinix Hot 60i X6728",
-      "page": "https://firmwarefile.com/infinix-hot-60i-x6728/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 8 X6725",
       "brand": "Infinix",
       "model": "Infinix Smart 8 X6725",
-      "page": "https://firmwarefile.com/infinix-smart-8-x6725/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Smart 10 X6725B",
       "brand": "Infinix",
       "model": "Infinix Smart 10 X6725B",
-      "page": "https://firmwarefile.com/infinix-smart-10-x6725b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Xpad 20 X1102",
       "brand": "Infinix",
       "model": "Infinix Xpad 20 X1102",
-      "page": "https://firmwarefile.com/infinix-xpad-20-x1102/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 8 X650B",
       "brand": "Infinix",
       "model": "Infinix Hot 8 X650B",
-      "page": "https://firmwarefile.com/infinix-hot-8-x650b/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 8 X650D",
       "brand": "Infinix",
       "model": "Infinix Hot 8 X650D",
-      "page": "https://firmwarefile.com/infinix-hot-8-x650d/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 8 X650C",
       "brand": "Infinix",
       "model": "Infinix Hot 8 X650C",
-      "page": "https://firmwarefile.com/infinix-hot-8-x650c/"
+      "candidates": []
     },
     {
       "key": "Infinix Infinix Hot 8 X650",
       "brand": "Infinix",
       "model": "Infinix Hot 8 X650",
-      "page": "https://firmwarefile.com/infinix-hot-8-x650/"
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 HED-LX9",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 HED-LX9",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova Y73 JUYO-L21",
+      "brand": "Huawei",
+      "model": "Huawei Nova Y73 JUYO-L21",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova Y63 GFY-LX1",
+      "brand": "Huawei",
+      "model": "Huawei Nova Y63 GFY-LX1",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova Y72S GFY-LX1",
+      "brand": "Huawei",
+      "model": "Huawei Nova Y72S GFY-LX1",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MatePad 11R DBR-W19",
+      "brand": "Huawei",
+      "model": "Huawei MatePad 11R DBR-W19",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MatePad 11 DBR-W09",
+      "brand": "Huawei",
+      "model": "Huawei MatePad 11 DBR-W09",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova 15 Max CHZ-L21",
+      "brand": "Huawei",
+      "model": "Huawei Nova 15 Max CHZ-L21",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova 15 Max CHZ-LX1",
+      "brand": "Huawei",
+      "model": "Huawei Nova 15 Max CHZ-LX1",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Mate XT Ultimate Design GRL-L29",
+      "brand": "Huawei",
+      "model": "Huawei Mate XT Ultimate Design GRL-L29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova 14 Pro MIA-L41R",
+      "brand": "Huawei",
+      "model": "Huawei Nova 14 Pro MIA-L41R",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova 14 Pro MIA-LX9",
+      "brand": "Huawei",
+      "model": "Huawei Nova 14 Pro MIA-LX9",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Nova 14i STGN-L91",
+      "brand": "Huawei",
+      "model": "Huawei Nova 14i STGN-L91",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MatePad 11.5 S 2026 SLG-W09",
+      "brand": "Huawei",
+      "model": "Huawei MatePad 11.5 S 2026 SLG-W09",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MatePad 11.5 S 2026 SLG-W29",
+      "brand": "Huawei",
+      "model": "Huawei MatePad 11.5 S 2026 SLG-W29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MatePad 12 X BKY-W09",
+      "brand": "Huawei",
+      "model": "Huawei MatePad 12 X BKY-W09",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 Ultra LMU-L29",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 Ultra LMU-L29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 Ultra LMU-LX9",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 Ultra LMU-LX9",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MediaPad T3 10 Agassi-L09",
+      "brand": "Huawei",
+      "model": "Huawei MediaPad T3 10 Agassi-L09",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei MediaPad T3 10 AGS-L09HN",
+      "brand": "Huawei",
+      "model": "Huawei MediaPad T3 10 AGS-L09HN",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 Pro LMR-LX9",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 Pro LMR-LX9",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 Pro LMR-L29",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 Pro LMR-L29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 70 Ultra HBP-LX9",
+      "brand": "Huawei",
+      "model": "Huawei Pura 70 Ultra HBP-LX9",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 70 Ultra HBP-L29",
+      "brand": "Huawei",
+      "model": "Huawei Pura 70 Ultra HBP-L29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Mate 80 Pro 5G SGT-L29",
+      "brand": "Huawei",
+      "model": "Huawei Mate 80 Pro 5G SGT-L29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 HED-L29",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 HED-L29",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Pura 80 HED-AL00",
+      "brand": "Huawei",
+      "model": "Huawei Pura 80 HED-AL00",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Mate 9 Pro LON-AL00B",
+      "brand": "Huawei",
+      "model": "Huawei Mate 9 Pro LON-AL00B",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei Mate 10 Pro BLA-AL00B",
+      "brand": "Huawei",
+      "model": "Huawei Mate 10 Pro BLA-AL00B",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei P Smart Plus 2019 POT-L01T",
+      "brand": "Huawei",
+      "model": "Huawei P Smart Plus 2019 POT-L01T",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei P40 Pro ELP-N39",
+      "brand": "Huawei",
+      "model": "Huawei P40 Pro ELP-N39",
+      "candidates": []
+    },
+    {
+      "key": "Huawei Huawei P30 Pro VOG-L29C",
+      "brand": "Huawei",
+      "model": "Huawei P30 Pro VOG-L29C",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Nord AC2001",
+      "brand": "OnePlus",
+      "model": "OnePlus Nord AC2001",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad 3 Pro OPD2513",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad 3 Pro OPD2513",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Nord 6 CPH2795",
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 6 CPH2795",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad Lite OPD2480",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad Lite OPD2480",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad Lite OPD2481",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad Lite OPD2481",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad Go 2 OPD2504",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad Go 2 OPD2504",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad Go 2 OPD2505",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad Go 2 OPD2505",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 13 CPH2649",
+      "brand": "OnePlus",
+      "model": "OnePlus 13 CPH2649",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 13T PKX110",
+      "brand": "OnePlus",
+      "model": "OnePlus 13T PKX110",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15R CPH2767",
+      "brand": "OnePlus",
+      "model": "OnePlus 15R CPH2767",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15R CPH2769",
+      "brand": "OnePlus",
+      "model": "OnePlus 15R CPH2769",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15 CPH2745",
+      "brand": "OnePlus",
+      "model": "OnePlus 15 CPH2745",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15 CPH2747",
+      "brand": "OnePlus",
+      "model": "OnePlus 15 CPH2747",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15 PLK110",
+      "brand": "OnePlus",
+      "model": "OnePlus 15 PLK110",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Ace 6T PLR110",
+      "brand": "OnePlus",
+      "model": "OnePlus Ace 6T PLR110",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Ace 6 PLQ110",
+      "brand": "OnePlus",
+      "model": "OnePlus Ace 6 PLQ110",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15T PLZ110",
+      "brand": "OnePlus",
+      "model": "OnePlus 15T PLZ110",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 12 CPH2583",
+      "brand": "OnePlus",
+      "model": "OnePlus 12 CPH2583",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 10 Pro 5G NE2210",
+      "brand": "OnePlus",
+      "model": "OnePlus 10 Pro 5G NE2210",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 12R CPH2609",
+      "brand": "OnePlus",
+      "model": "OnePlus 12R CPH2609",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 9R 5G LE2100",
+      "brand": "OnePlus",
+      "model": "OnePlus 9R 5G LE2100",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad 3R OPD2408",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad 3R OPD2408",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Pad 3 OPD2415",
+      "brand": "OnePlus",
+      "model": "OnePlus Pad 3 OPD2415",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Nord CE 2 5G IV2201",
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 2 5G IV2201",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 8 Pro IN2021",
+      "brand": "OnePlus",
+      "model": "OnePlus 8 Pro IN2021",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 8T 5G KB2001",
+      "brand": "OnePlus",
+      "model": "OnePlus 8T 5G KB2001",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Ace 5 Ultra PLC110",
+      "brand": "OnePlus",
+      "model": "OnePlus Ace 5 Ultra PLC110",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 15s CPH2793",
+      "brand": "OnePlus",
+      "model": "OnePlus 15s CPH2793",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Nord 6 CPH2793",
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 6 CPH2793",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus Nord 4 5G CPH2661",
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 4 5G CPH2661",
+      "candidates": []
+    },
+    {
+      "key": "OnePlus OnePlus 6T",
+      "brand": "OnePlus",
+      "model": "OnePlus 6T",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo K30-W",
+      "brand": "Lenovo",
+      "model": "Lenovo K30-W",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo TAB8 A401LV",
+      "brand": "Lenovo",
+      "model": "Lenovo TAB8 A401LV",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Phab 2 Pro PB2-690M",
+      "brand": "Lenovo",
+      "model": "Lenovo Phab 2 Pro PB2-690M",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo ThinkTab X11 Gen 1 TB353ZA",
+      "brand": "Lenovo",
+      "model": "Lenovo ThinkTab X11 Gen 1 TB353ZA",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Legion Y70 2026 XT2611-1",
+      "brand": "Lenovo",
+      "model": "Lenovo Legion Y70 2026 XT2611-1",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Idea Tab Plus TB361ZU",
+      "brand": "Lenovo",
+      "model": "Lenovo Idea Tab Plus TB361ZU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K12 TB361ZU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K12 TB361ZU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Idea Tab Plus TB361FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Idea Tab Plus TB361FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab 3 7 Plus TB-7703F",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab 3 7 Plus TB-7703F",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab 3 7 Plus TB-7703X",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab 3 7 Plus TB-7703X",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab 7 TB-7304X",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab 7 TB-7304X",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Idea Tab Pro Gen 2 TB390FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Idea Tab Pro Gen 2 TB390FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Legion Y700 TB323FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Legion Y700 TB323FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K11 Plus TB230XC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K11 Plus TB230XC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K11 Plus TB352FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K11 Plus TB352FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab P11 TB230FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab P11 TB230FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab P12 2023 TB240FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab P12 2023 TB240FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Xiaoxin Pad Pro 2022 TB138FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Xiaoxin Pad Pro 2022 TB138FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab M11 TB330XC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab M11 TB330XC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K11 Plus TB352XC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K11 Plus TB352XC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab M10 Plus TB226XC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab M10 Plus TB226XC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab M9 TB310XC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab M9 TB310XC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K10 Pro TB223FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K10 Pro TB223FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Xiaoxin Pad Pro 12.7 TB373FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Xiaoxin Pad Pro 12.7 TB373FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Xiaoxin Pad 2025 TB365FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Xiaoxin Pad 2025 TB365FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Yoga Tab TB710FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Yoga Tab TB710FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K11 4G TB330XU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K11 4G TB330XU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Xiaoxin Pad 2025 TB335FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Xiaoxin Pad 2025 TB335FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Idea Tab TB336FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Idea Tab TB336FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab One 2025 TB305XU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab One 2025 TB305XU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab One TB305FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab One TB305FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab K11 Gen 2 TB336ZU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab K11 Gen 2 TB336ZU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Y700 Gen 4 TB322FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Y700 Gen 4 TB322FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Smart Paper SP101FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Smart Paper SP101FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Idea Tab Pro TB375FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Idea Tab Pro TB375FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Xiaoxin Pad Pro 12.7 TB375FC",
+      "brand": "Lenovo",
+      "model": "Lenovo Xiaoxin Pad Pro 12.7 TB375FC",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Legion Tab TB321FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Legion Tab TB321FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab Plus TB351FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab Plus TB351FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab TB311FU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab TB311FU",
+      "candidates": []
+    },
+    {
+      "key": "Lenovo Lenovo Tab TB311XU",
+      "brand": "Lenovo",
+      "model": "Lenovo Tab TB311XU",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch A851L",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch A851L",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Pixi 3 4.5 5017D",
+      "brand": "Alcatel",
+      "model": "Alcatel Pixi 3 4.5 5017D",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Allura 5056O",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Allura 5056O",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 3X 5048U",
+      "brand": "Alcatel",
+      "model": "Alcatel 3X 5048U",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 3T10 8094X",
+      "brand": "Alcatel",
+      "model": "Alcatel 3T10 8094X",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Pop 4 Plus 5.5C ATT",
+      "brand": "Alcatel",
+      "model": "Alcatel Pop 4 Plus 5.5C ATT",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 2019G",
+      "brand": "Alcatel",
+      "model": "Alcatel 2019G",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Tablet 8068",
+      "brand": "Alcatel",
+      "model": "Alcatel Tablet 8068",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 2053X",
+      "brand": "Alcatel",
+      "model": "Alcatel 2053X",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1 5033Y",
+      "brand": "Alcatel",
+      "model": "Alcatel 1 5033Y",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Pixi 4 5.0 5010G",
+      "brand": "Alcatel",
+      "model": "Alcatel Pixi 4 5.0 5010G",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Pop S7 4075Y",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Pop S7 4075Y",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 2053D",
+      "brand": "Alcatel",
+      "model": "Alcatel 2053D",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 3025X",
+      "brand": "Alcatel",
+      "model": "Alcatel 3025X",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel A30 9024W",
+      "brand": "Alcatel",
+      "model": "Alcatel A30 9024W",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Pixi 4 (5) 5045T",
+      "brand": "Alcatel",
+      "model": "Alcatel Pixi 4 (5) 5045T",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Pixi Pulsar A460G",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Pixi Pulsar A460G",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 5124J",
+      "brand": "Alcatel",
+      "model": "Alcatel 5124J",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1052G",
+      "brand": "Alcatel",
+      "model": "Alcatel 1052G",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 5V 5060D",
+      "brand": "Alcatel",
+      "model": "Alcatel 5V 5060D",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch 1016G",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch 1016G",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Evolve 5020N",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Evolve 5020N",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1X 5059A",
+      "brand": "Alcatel",
+      "model": "Alcatel 1X 5059A",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1L Pro 4065F",
+      "brand": "Alcatel",
+      "model": "Alcatel 1L Pro 4065F",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch X1 7053D",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch X1 7053D",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1 U3A Plus",
+      "brand": "Alcatel",
+      "model": "Alcatel 1 U3A Plus",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 3C 5026D",
+      "brand": "Alcatel",
+      "model": "Alcatel 3C 5026D",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1SE 5030D",
+      "brand": "Alcatel",
+      "model": "Alcatel 1SE 5030D",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 1T 7.0 9013A",
+      "brand": "Alcatel",
+      "model": "Alcatel 1T 7.0 9013A",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 3X 5048Y",
+      "brand": "Alcatel",
+      "model": "Alcatel 3X 5048Y",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Idol 3 5.5 6045Y",
+      "brand": "Alcatel",
+      "model": "Alcatel Idol 3 5.5 6045Y",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Idol 3 6039Y",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Idol 3 6039Y",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Pixi 3 9022X",
+      "brand": "Alcatel",
+      "model": "Alcatel Pixi 3 9022X",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Pixi 4 5.0 5045A",
+      "brand": "Alcatel",
+      "model": "Alcatel Pixi 4 5.0 5045A",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel Shine Lite 5080X",
+      "brand": "Alcatel",
+      "model": "Alcatel Shine Lite 5080X",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Joy Tab 2 OT-9032Z",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Joy Tab 2 OT-9032Z",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Evo 7 T70",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Evo 7 T70",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel OneTouch Evo 7 HD E710",
+      "brand": "Alcatel",
+      "model": "Alcatel OneTouch Evo 7 HD E710",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel HH41NH",
+      "brand": "Alcatel",
+      "model": "Alcatel HH41NH",
+      "candidates": []
+    },
+    {
+      "key": "Alcatel Alcatel 4G Hotspot MW40VD",
+      "brand": "Alcatel",
+      "model": "Alcatel 4G Hotspot MW40VD",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Axon 40 SE Z9047",
+      "brand": "ZTE",
+      "model": "ZTE Axon 40 SE Z9047",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V40s Z9047",
+      "brand": "ZTE",
+      "model": "ZTE Blade V40s Z9047",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V40 Smart A7040",
+      "brand": "ZTE",
+      "model": "ZTE Blade V40 Smart A7040",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A72 A7040",
+      "brand": "ZTE",
+      "model": "ZTE Blade A72 A7040",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A54 P963F64",
+      "brand": "ZTE",
+      "model": "ZTE Blade A54 P963F64",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A53 Pro P963F63",
+      "brand": "ZTE",
+      "model": "ZTE Blade A53 Pro P963F63",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A52 P963F61",
+      "brand": "ZTE",
+      "model": "ZTE Blade A52 P963F61",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A56 Z2473",
+      "brand": "ZTE",
+      "model": "ZTE Blade A56 Z2473",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A36 Z2472",
+      "brand": "ZTE",
+      "model": "ZTE Blade A36 Z2472",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V70 Max Z2467",
+      "brand": "ZTE",
+      "model": "ZTE Blade V70 Max Z2467",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V70 Z2459",
+      "brand": "ZTE",
+      "model": "ZTE Blade V70 Z2459",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V70 Vita Z2458",
+      "brand": "ZTE",
+      "model": "ZTE Blade V70 Vita Z2458",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V70 Design Z2458",
+      "brand": "ZTE",
+      "model": "ZTE Blade V70 Design Z2458",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Axon 60 Z2356",
+      "brand": "ZTE",
+      "model": "ZTE Axon 60 Z2356",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V60 Z2356",
+      "brand": "ZTE",
+      "model": "ZTE Blade V60 Z2356",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V50 Design Z8050",
+      "brand": "ZTE",
+      "model": "ZTE Blade V50 Design Z8050",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade V40 Vita 8045",
+      "brand": "ZTE",
+      "model": "ZTE Blade V40 Vita 8045",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A55 Z2450",
+      "brand": "ZTE",
+      "model": "ZTE Blade A55 Z2450",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A35 Z2453",
+      "brand": "ZTE",
+      "model": "ZTE Blade A35 Z2453",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A31 Plus P963F80",
+      "brand": "ZTE",
+      "model": "ZTE Blade A31 Plus P963F80",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE P650 Pro Z6351O",
+      "brand": "ZTE",
+      "model": "ZTE P650 Pro Z6351O",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A34",
+      "brand": "ZTE",
+      "model": "ZTE Blade A34",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE X3",
+      "brand": "ZTE",
+      "model": "ZTE X3",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE ZenFone 8 ZS590KS",
+      "brand": "ZTE",
+      "model": "ZTE ZenFone 8 ZS590KS",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE ZenFone 12 Ultra AI2501",
+      "brand": "ZTE",
+      "model": "ZTE ZenFone 12 Ultra AI2501",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE W200DS",
+      "brand": "ZTE",
+      "model": "ZTE W200DS",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Fresh 50 7543N",
+      "brand": "ZTE",
+      "model": "ZTE Fresh 50 7543N",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Axon 7 Mini B2017G",
+      "brand": "ZTE",
+      "model": "ZTE Axon 7 Mini B2017G",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A512",
+      "brand": "ZTE",
+      "model": "ZTE Blade A512",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE VFD 510",
+      "brand": "ZTE",
+      "model": "ZTE VFD 510",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE VFD 820",
+      "brand": "ZTE",
+      "model": "ZTE VFD 820",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A52 Lite",
+      "brand": "ZTE",
+      "model": "ZTE Blade A52 Lite",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A35 P963F10",
+      "brand": "ZTE",
+      "model": "ZTE Blade A35 P963F10",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade G Lux V830W",
+      "brand": "ZTE",
+      "model": "ZTE Blade G Lux V830W",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade A53 Plus",
+      "brand": "ZTE",
+      "model": "ZTE Blade A53 Plus",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Home Base Z700",
+      "brand": "ZTE",
+      "model": "ZTE Home Base Z700",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE R28",
+      "brand": "ZTE",
+      "model": "ZTE R28",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE R270",
+      "brand": "ZTE",
+      "model": "ZTE R270",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE R286",
+      "brand": "ZTE",
+      "model": "ZTE R286",
+      "candidates": []
+    },
+    {
+      "key": "ZTE ZTE Blade Vantage 2 Z3153V",
+      "brand": "ZTE",
+      "model": "ZTE Blade Vantage 2 Z3153V",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 2",
+      "brand": "Nokia",
+      "model": "Nokia 2",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 9 PureView",
+      "brand": "Nokia",
+      "model": "Nokia 9 PureView",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 808 PureView RM-807",
+      "brand": "Nokia",
+      "model": "Nokia 808 PureView RM-807",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 5.3",
+      "brand": "Nokia",
+      "model": "Nokia 5.3",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 5.3 TA-1229",
+      "brand": "Nokia",
+      "model": "Nokia 5.3 TA-1229",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 5.3 TA-1223",
+      "brand": "Nokia",
+      "model": "Nokia 5.3 TA-1223",
+      "candidates": []
+    },
+    {
+      "key": "Nokia Nokia 5.3 TA-1227",
+      "brand": "Nokia",
+      "model": "Nokia 5.3 TA-1227",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Crest Max 5G",
+      "brand": "HMD",
+      "model": "HMD Crest Max 5G",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Aura 2",
+      "brand": "HMD",
+      "model": "HMD Aura 2",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Fusion",
+      "brand": "HMD",
+      "model": "HMD Fusion",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Pulse",
+      "brand": "HMD",
+      "model": "HMD Pulse",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Key",
+      "brand": "HMD",
+      "model": "HMD Key",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Pulse Plus",
+      "brand": "HMD",
+      "model": "HMD Pulse Plus",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Pulse Pro",
+      "brand": "HMD",
+      "model": "HMD Pulse Pro",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Aura",
+      "brand": "HMD",
+      "model": "HMD Aura",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Crest Max",
+      "brand": "HMD",
+      "model": "HMD Crest Max",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Vibe TracFone",
+      "brand": "HMD",
+      "model": "HMD Vibe TracFone",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD XR21",
+      "brand": "HMD",
+      "model": "HMD XR21",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Arc",
+      "brand": "HMD",
+      "model": "HMD Arc",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD Crest",
+      "brand": "HMD",
+      "model": "HMD Crest",
+      "candidates": []
+    },
+    {
+      "key": "HMD HMD T21",
+      "brand": "HMD",
+      "model": "HMD T21",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 830",
+      "brand": "HTC",
+      "model": "HTC Desire 830",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 626",
+      "brand": "HTC",
+      "model": "HTC Desire 626",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 820WS",
+      "brand": "HTC",
+      "model": "HTC Desire 820WS",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 820S Dual SIM",
+      "brand": "HTC",
+      "model": "HTC Desire 820S Dual SIM",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 820G Plus Dual SIM",
+      "brand": "HTC",
+      "model": "HTC Desire 820G Plus Dual SIM",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 620G",
+      "brand": "HTC",
+      "model": "HTC Desire 620G",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 616",
+      "brand": "HTC",
+      "model": "HTC Desire 616",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 310",
+      "brand": "HTC",
+      "model": "HTC Desire 310",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC D820US",
+      "brand": "HTC",
+      "model": "HTC D820US",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC D820TS",
+      "brand": "HTC",
+      "model": "HTC D820TS",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 816G Dual Sim",
+      "brand": "HTC",
+      "model": "HTC Desire 816G Dual Sim",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 820S",
+      "brand": "HTC",
+      "model": "HTC Desire 820S",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC D310W",
+      "brand": "HTC",
+      "model": "HTC D310W",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire D820PI",
+      "brand": "HTC",
+      "model": "HTC Desire D820PI",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire 820G",
+      "brand": "HTC",
+      "model": "HTC Desire 820G",
+      "candidates": []
+    },
+    {
+      "key": "HTC HTC Desire D626Q",
+      "brand": "HTC",
+      "model": "HTC Desire D626Q",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech 810i",
+      "brand": "Hitech",
+      "model": "Hitech 810i",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Yuva Y4",
+      "brand": "Hitech",
+      "model": "Hitech Yuva Y4",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Yuva Y3",
+      "brand": "Hitech",
+      "model": "Hitech Yuva Y3",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Yuva Y2",
+      "brand": "Hitech",
+      "model": "Hitech Yuva Y2",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Yuva Y1",
+      "brand": "Hitech",
+      "model": "Hitech Yuva Y1",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Yuva Y1s",
+      "brand": "Hitech",
+      "model": "Hitech Yuva Y1s",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech XPlay G3I Plus",
+      "brand": "Hitech",
+      "model": "Hitech XPlay G3I Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech XPlay 250",
+      "brand": "Hitech",
+      "model": "Hitech XPlay 250",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech XPLay 245",
+      "brand": "Hitech",
+      "model": "Hitech XPLay 245",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 220",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 220",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech XPlay 215",
+      "brand": "Hitech",
+      "model": "Hitech XPlay 215",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech XPlay 210",
+      "brand": "Hitech",
+      "model": "Hitech XPlay 210",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 222 Star",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 222 Star",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 205",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 205",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech XPlay 201",
+      "brand": "Hitech",
+      "model": "Hitech XPlay 201",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 201i",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 201i",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 200 Star",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 200 Star",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 200 SelfieCam",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 200 SelfieCam",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Kick 525",
+      "brand": "Hitech",
+      "model": "Hitech Kick 525",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Xplay 200",
+      "brand": "Hitech",
+      "model": "Hitech Xplay 200",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X9 Super",
+      "brand": "Hitech",
+      "model": "Hitech X9 Super",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X9i Superstar",
+      "brand": "Hitech",
+      "model": "Hitech X9i Superstar",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X999",
+      "brand": "Hitech",
+      "model": "Hitech X999",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X5 Star",
+      "brand": "Hitech",
+      "model": "Hitech X5 Star",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X2",
+      "brand": "Hitech",
+      "model": "Hitech X2",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X105",
+      "brand": "Hitech",
+      "model": "Hitech X105",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X101",
+      "brand": "Hitech",
+      "model": "Hitech X101",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X100 Tiny",
+      "brand": "Hitech",
+      "model": "Hitech X100 Tiny",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X100",
+      "brand": "Hitech",
+      "model": "Hitech X100",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X1",
+      "brand": "Hitech",
+      "model": "Hitech X1",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X10",
+      "brand": "Hitech",
+      "model": "Hitech X10",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 666 Plus",
+      "brand": "Hitech",
+      "model": "Hitech Pride 666 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 375",
+      "brand": "Hitech",
+      "model": "Hitech Pride 375",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 372",
+      "brand": "Hitech",
+      "model": "Hitech Pride 372",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 370",
+      "brand": "Hitech",
+      "model": "Hitech Pride 370",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech X One",
+      "brand": "Hitech",
+      "model": "Hitech X One",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 369",
+      "brand": "Hitech",
+      "model": "Hitech Pride 369",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 351",
+      "brand": "Hitech",
+      "model": "Hitech Pride 351",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 350",
+      "brand": "Hitech",
+      "model": "Hitech Pride 350",
+      "candidates": []
+    },
+    {
+      "key": "Hitech Hitech Pride 350i",
+      "brand": "Hitech",
+      "model": "Hitech Pride 350i",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero 600 Plus",
+      "brand": "Hero",
+      "model": "Hero 600 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero 2000 Plus",
+      "brand": "Hero",
+      "model": "Hero 2000 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H5600EX",
+      "brand": "Hero",
+      "model": "Hero H5600EX",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H7300",
+      "brand": "Hero",
+      "model": "Hero H7300",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H7500 Plus",
+      "brand": "Hero",
+      "model": "Hero H7500 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H9300 Plus",
+      "brand": "Hero",
+      "model": "Hero H9300 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H9500",
+      "brand": "Hero",
+      "model": "Hero H9500",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H9500 Plus",
+      "brand": "Hero",
+      "model": "Hero H9500 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H9600",
+      "brand": "Hero",
+      "model": "Hero H9600",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero H9610 Plus",
+      "brand": "Hero",
+      "model": "Hero H9610 Plus",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero I8",
+      "brand": "Hero",
+      "model": "Hero I8",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero i7",
+      "brand": "Hero",
+      "model": "Hero i7",
+      "candidates": []
+    },
+    {
+      "key": "Hero Hero V1",
+      "brand": "Hero",
+      "model": "Hero V1",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI X1",
+      "brand": "HMI",
+      "model": "HMI X1",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI P7",
+      "brand": "HMI",
+      "model": "HMI P7",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI M4",
+      "brand": "HMI",
+      "model": "HMI M4",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H5 Ultimate",
+      "brand": "HMI",
+      "model": "HMI H5 Ultimate",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H5",
+      "brand": "HMI",
+      "model": "HMI H5",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H3",
+      "brand": "HMI",
+      "model": "HMI H3",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H2 Ultimate",
+      "brand": "HMI",
+      "model": "HMI H2 Ultimate",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H2 Plus",
+      "brand": "HMI",
+      "model": "HMI H2 Plus",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H2 Lightly Armed",
+      "brand": "HMI",
+      "model": "HMI H2 Lightly Armed",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI H1",
+      "brand": "HMI",
+      "model": "HMI H1",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI A9",
+      "brand": "HMI",
+      "model": "HMI A9",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI A6",
+      "brand": "HMI",
+      "model": "HMI A6",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI A5",
+      "brand": "HMI",
+      "model": "HMI A5",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI A3",
+      "brand": "HMI",
+      "model": "HMI A3",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI A2",
+      "brand": "HMI",
+      "model": "HMI A2",
+      "candidates": []
+    },
+    {
+      "key": "HMI HMI A1",
+      "brand": "HMI",
+      "model": "HMI A1",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB10",
+      "brand": "Maximum",
+      "model": "Maximum MB10",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB20",
+      "brand": "Maximum",
+      "model": "Maximum MB20",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB99",
+      "brand": "Maximum",
+      "model": "Maximum MB99",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB97",
+      "brand": "Maximum",
+      "model": "Maximum MB97",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB101",
+      "brand": "Maximum",
+      "model": "Maximum MB101",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB100",
+      "brand": "Maximum",
+      "model": "Maximum MB100",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum Aura 66 Pro",
+      "brand": "Maximum",
+      "model": "Maximum Aura 66 Pro",
+      "candidates": []
+    },
+    {
+      "key": "Maximum Maximum MB102",
+      "brand": "Maximum",
+      "model": "Maximum MB102",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 18 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 18 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 18 Pro Max",
+      "brand": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 17e",
+      "brand": "iPhone",
+      "model": "iPhone 17e",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 17",
+      "brand": "iPhone",
+      "model": "iPhone 17",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone Air",
+      "brand": "iPhone",
+      "model": "iPhone Air",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 17 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 17 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 16e",
+      "brand": "iPhone",
+      "model": "iPhone 16e",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 16 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 16 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 16",
+      "brand": "iPhone",
+      "model": "iPhone 16",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 16 Pro Max",
+      "brand": "iPhone",
+      "model": "iPhone 16 Pro Max",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 16 Plus",
+      "brand": "iPhone",
+      "model": "iPhone 16 Plus",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 15 Pro Max",
+      "brand": "iPhone",
+      "model": "iPhone 15 Pro Max",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 15 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 15 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 15 Plus",
+      "brand": "iPhone",
+      "model": "iPhone 15 Plus",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 15",
+      "brand": "iPhone",
+      "model": "iPhone 15",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 14 Pro Max",
+      "brand": "iPhone",
+      "model": "iPhone 14 Pro Max",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 14 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 14 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 14 Plus",
+      "brand": "iPhone",
+      "model": "iPhone 14 Plus",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 14",
+      "brand": "iPhone",
+      "model": "iPhone 14",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone SE (3rd generation)",
+      "brand": "iPhone",
+      "model": "iPhone SE (3rd generation)",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 13",
+      "brand": "iPhone",
+      "model": "iPhone 13",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 13 mini",
+      "brand": "iPhone",
+      "model": "iPhone 13 mini",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 13 Pro Max",
+      "brand": "iPhone",
+      "model": "iPhone 13 Pro Max",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 13 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 13 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 12",
+      "brand": "iPhone",
+      "model": "iPhone 12",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 12 mini",
+      "brand": "iPhone",
+      "model": "iPhone 12 mini",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 11",
+      "brand": "iPhone",
+      "model": "iPhone 11",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 11 Pro",
+      "brand": "iPhone",
+      "model": "iPhone 11 Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone XR",
+      "brand": "iPhone",
+      "model": "iPhone XR",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone XS",
+      "brand": "iPhone",
+      "model": "iPhone XS",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone X",
+      "brand": "iPhone",
+      "model": "iPhone X",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 8",
+      "brand": "iPhone",
+      "model": "iPhone 8",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 7",
+      "brand": "iPhone",
+      "model": "iPhone 7",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone SE",
+      "brand": "iPhone",
+      "model": "iPhone SE",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 6s",
+      "brand": "iPhone",
+      "model": "iPhone 6s",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 6s Plus",
+      "brand": "iPhone",
+      "model": "iPhone 6s Plus",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 6",
+      "brand": "iPhone",
+      "model": "iPhone 6",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 6 Plus",
+      "brand": "iPhone",
+      "model": "iPhone 6 Plus",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 5s",
+      "brand": "iPhone",
+      "model": "iPhone 5s",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 5c",
+      "brand": "iPhone",
+      "model": "iPhone 5c",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 5",
+      "brand": "iPhone",
+      "model": "iPhone 5",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 4s",
+      "brand": "iPhone",
+      "model": "iPhone 4s",
+      "candidates": []
+    },
+    {
+      "key": "iPhone iPhone 4",
+      "brand": "iPhone",
+      "model": "iPhone 4",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Pro",
+      "brand": "iPad",
+      "model": "iPad Pro",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Air",
+      "brand": "iPad",
+      "model": "iPad Air",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad mini",
+      "brand": "iPad",
+      "model": "iPad mini",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad",
+      "brand": "iPad",
+      "model": "iPad",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Pro 12.9-inch (1st generation)",
+      "brand": "iPad",
+      "model": "iPad Pro 12.9-inch (1st generation)",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Pro 9.7-inch",
+      "brand": "iPad",
+      "model": "iPad Pro 9.7-inch",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Pro 10.5-inch",
+      "brand": "iPad",
+      "model": "iPad Pro 10.5-inch",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Air (1st generation)",
+      "brand": "iPad",
+      "model": "iPad Air (1st generation)",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Air 2",
+      "brand": "iPad",
+      "model": "iPad Air 2",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad Air 3",
+      "brand": "iPad",
+      "model": "iPad Air 3",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad mini (1st generation)",
+      "brand": "iPad",
+      "model": "iPad mini (1st generation)",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad mini 2",
+      "brand": "iPad",
+      "model": "iPad mini 2",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad mini 3",
+      "brand": "iPad",
+      "model": "iPad mini 3",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad mini 4",
+      "brand": "iPad",
+      "model": "iPad mini 4",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad 2",
+      "brand": "iPad",
+      "model": "iPad 2",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad (3rd generation)",
+      "brand": "iPad",
+      "model": "iPad (3rd generation)",
+      "candidates": []
+    },
+    {
+      "key": "iPad iPad (4th generation)",
+      "brand": "iPad",
+      "model": "iPad (4th generation)",
+      "candidates": []
     }
   ]
 }

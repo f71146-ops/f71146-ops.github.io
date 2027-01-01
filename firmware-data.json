@@ -1,8 +1,5322 @@
 {
-  "Samsung SM-F971C": {
-    "url": "https://drive.google.com/uc?export=download&id=1SuPoW1EZjiDWoNahw5lbMW0lI-K9nKuW",
+  "POCO Poco F1": {
+    "brand": "POCO",
+    "model": "Poco F1",
+    "url": "https://drive.google.com/uc?export=download&id=781819a30771e24cec811eba6",
     "host": "gdrive",
     "status": "verified",
-    "verified_at": "2027-01-01T01:32:03Z"
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco X3 Pro": {
+    "brand": "POCO",
+    "model": "Poco X3 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=baa5d3e4a021979a27ce2e2e0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco F3": {
+    "brand": "POCO",
+    "model": "Poco F3",
+    "url": "https://drive.google.com/uc?export=download&id=e2586f7a738d6cf031d029f1b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco M3": {
+    "brand": "POCO",
+    "model": "Poco M3",
+    "url": "https://drive.google.com/uc?export=download&id=4297e3ff3705a1474b9b5510a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco F3 Pro": {
+    "brand": "POCO",
+    "model": "Poco F3 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=c40275345363ebe724a5f7fdf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco F3 GT": {
+    "brand": "POCO",
+    "model": "Poco F3 GT",
+    "url": "https://drive.google.com/uc?export=download&id=d74d0c439b29484aafe982de8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco M3 Pro": {
+    "brand": "POCO",
+    "model": "Poco M3 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=fe823708fc669893732f7e5b0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "POCO Poco M3 Pro 5G": {
+    "brand": "POCO",
+    "model": "Poco M3 Pro 5G",
+    "url": "https://drive.google.com/uc?export=download&id=c0cec54e7a3061e87d1478344",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F971C": {
+    "brand": "Samsung",
+    "model": "SM-F971C",
+    "url": "https://drive.google.com/uc?export=download&id=3b74c1a115db597d27b9e3160",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A276B-DS": {
+    "brand": "Samsung",
+    "model": "SM-A276B-DS",
+    "url": "https://drive.google.com/uc?export=download&id=def4cf381256554911acd91d7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F976C": {
+    "brand": "Samsung",
+    "model": "SM-F976C",
+    "url": "https://drive.google.com/uc?export=download&id=5dd778587e0958593a3b24076",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R935F": {
+    "brand": "Samsung",
+    "model": "SM-R935F",
+    "url": "https://drive.google.com/uc?export=download&id=bfbfd02d8539cf9d384e98608",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S947C": {
+    "brand": "Samsung",
+    "model": "SM-S947C",
+    "url": "https://drive.google.com/uc?export=download&id=5c130bca6fe80acb610ff2f6a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S942C": {
+    "brand": "Samsung",
+    "model": "SM-S942C",
+    "url": "https://drive.google.com/uc?export=download&id=bfac384b30c1fb6ae844d1f27",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A085M-DS": {
+    "brand": "Samsung",
+    "model": "SM-A085M-DS",
+    "url": "https://drive.google.com/uc?export=download&id=5d248e50b377688823e376297",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X946B": {
+    "brand": "Samsung",
+    "model": "SM-X946B",
+    "url": "https://drive.google.com/uc?export=download&id=4e82d1d146ba9efe502fb5d5b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X940": {
+    "brand": "Samsung",
+    "model": "SM-X940",
+    "url": "https://drive.google.com/uc?export=download&id=14c3c3c0fb15254bc52d44e82",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X846B": {
+    "brand": "Samsung",
+    "model": "SM-X846B",
+    "url": "https://drive.google.com/uc?export=download&id=587f06554f1496743892362da",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X840": {
+    "brand": "Samsung",
+    "model": "SM-X840",
+    "url": "https://drive.google.com/uc?export=download&id=ca0e1e47db419c0fc9d358e01",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-L7150": {
+    "brand": "Samsung",
+    "model": "SM-L7150",
+    "url": "https://drive.google.com/uc?export=download&id=ea65482e0ddb426cbbc5b694f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-L715F": {
+    "brand": "Samsung",
+    "model": "SM-L715F",
+    "url": "https://drive.google.com/uc?export=download&id=613bb32d0a0ff0baf18774fab",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A185N": {
+    "brand": "Samsung",
+    "model": "SM-A185N",
+    "url": "https://drive.google.com/uc?export=download&id=75a7aa05e0185a7bc2aece339",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A085M": {
+    "brand": "Samsung",
+    "model": "SM-A085M",
+    "url": "https://drive.google.com/uc?export=download&id=422af8b3900858fc8f50879b1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-E476B": {
+    "brand": "Samsung",
+    "model": "SM-E476B",
+    "url": "https://drive.google.com/uc?export=download&id=825a9035d4d486a80d157da40",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S741B": {
+    "brand": "Samsung",
+    "model": "SM-S741B",
+    "url": "https://drive.google.com/uc?export=download&id=e8f131bc1e79e7583531bac4f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A576U": {
+    "brand": "Samsung",
+    "model": "SM-A576U",
+    "url": "https://drive.google.com/uc?export=download&id=01e406099bd94c496cc4ae19a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-M085F": {
+    "brand": "Samsung",
+    "model": "SM-M085F",
+    "url": "https://drive.google.com/uc?export=download&id=9aa68d2377d0028b0212ea075",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-M476B": {
+    "brand": "Samsung",
+    "model": "SM-M476B",
+    "url": "https://drive.google.com/uc?export=download&id=d4f780c5b62f8a31fde5b8661",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S741N": {
+    "brand": "Samsung",
+    "model": "SM-S741N",
+    "url": "https://drive.google.com/uc?export=download&id=003c3ce8c1f31bfe964888a60",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S741W": {
+    "brand": "Samsung",
+    "model": "SM-S741W",
+    "url": "https://drive.google.com/uc?export=download&id=930103cde005af2923de88d85",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-E085F": {
+    "brand": "Samsung",
+    "model": "SM-E085F",
+    "url": "https://drive.google.com/uc?export=download&id=a43be7ac196278fef55c40bbf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A576Q": {
+    "brand": "Samsung",
+    "model": "SM-A576Q",
+    "url": "https://drive.google.com/uc?export=download&id=8e7943e4b85ec6a189d7b4578",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A185F": {
+    "brand": "Samsung",
+    "model": "SM-A185F",
+    "url": "https://drive.google.com/uc?export=download&id=a4958766605c9a016c79b35fe",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A077F": {
+    "brand": "Samsung",
+    "model": "SM-A077F",
+    "url": "https://drive.google.com/uc?export=download&id=fb32df341468ec1c70a274fe6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S741U": {
+    "brand": "Samsung",
+    "model": "SM-S741U",
+    "url": "https://drive.google.com/uc?export=download&id=4239d05cdea8aa84404c1cfeb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A085F": {
+    "brand": "Samsung",
+    "model": "SM-A085F",
+    "url": "https://drive.google.com/uc?export=download&id=83587efc38fb3205de84b37eb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A176U1": {
+    "brand": "Samsung",
+    "model": "SM-A176U1",
+    "url": "https://drive.google.com/uc?export=download&id=30fd97251bd38dcfa2684ad64",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R895F": {
+    "brand": "Samsung",
+    "model": "SM-R895F",
+    "url": "https://drive.google.com/uc?export=download&id=7565415459020dbce51ac7de6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R875N": {
+    "brand": "Samsung",
+    "model": "SM-R875N",
+    "url": "https://drive.google.com/uc?export=download&id=ba3c148d3f1d3bd42aa27af51",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R860": {
+    "brand": "Samsung",
+    "model": "SM-R860",
+    "url": "https://drive.google.com/uc?export=download&id=79494e67ffc87f4dcc4bb05ba",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R890": {
+    "brand": "Samsung",
+    "model": "SM-R890",
+    "url": "https://drive.google.com/uc?export=download&id=bbc0e0ddd20e31b3571628645",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R880": {
+    "brand": "Samsung",
+    "model": "SM-R880",
+    "url": "https://drive.google.com/uc?export=download&id=7feb8892c7e4218798fa6a59b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R925U": {
+    "brand": "Samsung",
+    "model": "SM-R925U",
+    "url": "https://drive.google.com/uc?export=download&id=d93cfe2555fe871517c4f7db4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R920": {
+    "brand": "Samsung",
+    "model": "SM-R920",
+    "url": "https://drive.google.com/uc?export=download&id=50174529082a6aa430ec50f68",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F9760": {
+    "brand": "Samsung",
+    "model": "SM-F9760",
+    "url": "https://drive.google.com/uc?export=download&id=65e35c833e0a5d67e8fa8f410",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F976W": {
+    "brand": "Samsung",
+    "model": "SM-F976W",
+    "url": "https://drive.google.com/uc?export=download&id=d1b6b5391602b6d023ff7828e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R915U": {
+    "brand": "Samsung",
+    "model": "SM-R915U",
+    "url": "https://drive.google.com/uc?export=download&id=e05f12cfaab5c5072cf7e789e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R910": {
+    "brand": "Samsung",
+    "model": "SM-R910",
+    "url": "https://drive.google.com/uc?export=download&id=0581259bd7a1220be5984e570",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F971N": {
+    "brand": "Samsung",
+    "model": "SM-F971N",
+    "url": "https://drive.google.com/uc?export=download&id=481f714c0805d10a0fc56ccfb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F776B": {
+    "brand": "Samsung",
+    "model": "SM-F776B",
+    "url": "https://drive.google.com/uc?export=download&id=0089b65fa8997ef64b62275d3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X238Q": {
+    "brand": "Samsung",
+    "model": "SM-X238Q",
+    "url": "https://drive.google.com/uc?export=download&id=acb7ba92001af82cec2750a82",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F976Z": {
+    "brand": "Samsung",
+    "model": "SM-F976Z",
+    "url": "https://drive.google.com/uc?export=download&id=1855bc9de72181b80d22cf322",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F976B": {
+    "brand": "Samsung",
+    "model": "SM-F976B",
+    "url": "https://drive.google.com/uc?export=download&id=6477036e1cb3f34fb74fc1361",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F971Z": {
+    "brand": "Samsung",
+    "model": "SM-F971Z",
+    "url": "https://drive.google.com/uc?export=download&id=efe86fc3567ceee7610d72666",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A2560": {
+    "brand": "Samsung",
+    "model": "SM-A2560",
+    "url": "https://drive.google.com/uc?export=download&id=a4a3607a1088785555f0b25d2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A376E": {
+    "brand": "Samsung",
+    "model": "SM-A376E",
+    "url": "https://drive.google.com/uc?export=download&id=8543b2c256e16038b86b3e9ad",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A253C": {
+    "brand": "Samsung",
+    "model": "SM-A253C",
+    "url": "https://drive.google.com/uc?export=download&id=66791d95dece780b5a636c299",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A175F": {
+    "brand": "Samsung",
+    "model": "SM-A175F",
+    "url": "https://drive.google.com/uc?export=download&id=d0512a629e93bdccd7c62952a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F9710": {
+    "brand": "Samsung",
+    "model": "SM-F9710",
+    "url": "https://drive.google.com/uc?export=download&id=5a7c9488b058eefe0cf0a4b22",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F971W": {
+    "brand": "Samsung",
+    "model": "SM-F971W",
+    "url": "https://drive.google.com/uc?export=download&id=c56b793cc4626b2eb4a36acca",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F971U": {
+    "brand": "Samsung",
+    "model": "SM-F971U",
+    "url": "https://drive.google.com/uc?export=download&id=224c3301a5d12c51dd22a76f4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X936B": {
+    "brand": "Samsung",
+    "model": "SM-X936B",
+    "url": "https://drive.google.com/uc?export=download&id=e3e718f27a7589ae71c2708f2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F776Z": {
+    "brand": "Samsung",
+    "model": "SM-F776Z",
+    "url": "https://drive.google.com/uc?export=download&id=8283f2b2743e796ecaee0e1c1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F776U1": {
+    "brand": "Samsung",
+    "model": "SM-F776U1",
+    "url": "https://drive.google.com/uc?export=download&id=8bd822775bf741db8ac4964bb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F776U": {
+    "brand": "Samsung",
+    "model": "SM-F776U",
+    "url": "https://drive.google.com/uc?export=download&id=fbc8a4d5835a2006bfe96854d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A366Q": {
+    "brand": "Samsung",
+    "model": "SM-A366Q",
+    "url": "https://drive.google.com/uc?export=download&id=b93a30e6fea50b4a8d3d1e32f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-F971B": {
+    "brand": "Samsung",
+    "model": "SM-F971B",
+    "url": "https://drive.google.com/uc?export=download&id=8f48295502c3e2cd99c8ee0de",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-L305F": {
+    "brand": "Samsung",
+    "model": "SM-L305F",
+    "url": "https://drive.google.com/uc?export=download&id=238b1b45bb8718172c527e207",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-L315F": {
+    "brand": "Samsung",
+    "model": "SM-L315F",
+    "url": "https://drive.google.com/uc?export=download&id=2f62d606aa9c8a06d46141195",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-L705F": {
+    "brand": "Samsung",
+    "model": "SM-L705F",
+    "url": "https://drive.google.com/uc?export=download&id=1b61eca44fc7c02ed5d9f4f39",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-T807A": {
+    "brand": "Samsung",
+    "model": "SM-T807A",
+    "url": "https://drive.google.com/uc?export=download&id=cbcdf583cef7bdd0b9ade09f0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R935U": {
+    "brand": "Samsung",
+    "model": "SM-R935U",
+    "url": "https://drive.google.com/uc?export=download&id=8f0134f6ce4fa49eec9ad92b2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S947B": {
+    "brand": "Samsung",
+    "model": "SM-S947B",
+    "url": "https://drive.google.com/uc?export=download&id=1e6fa9552a066ad6f54e20859",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S947Q": {
+    "brand": "Samsung",
+    "model": "SM-S947Q",
+    "url": "https://drive.google.com/uc?export=download&id=c8c5b785813395cce44d38f58",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S947Z": {
+    "brand": "Samsung",
+    "model": "SM-S947Z",
+    "url": "https://drive.google.com/uc?export=download&id=03a413c2a3ac50e3934d7ae6c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-S948Q": {
+    "brand": "Samsung",
+    "model": "SM-S948Q",
+    "url": "https://drive.google.com/uc?export=download&id=ef5b07799c32ed9423770d575",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-T280Q": {
+    "brand": "Samsung",
+    "model": "SM-T280Q",
+    "url": "https://drive.google.com/uc?export=download&id=efc808550be0045acd14bc534",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R950": {
+    "brand": "Samsung",
+    "model": "SM-R950",
+    "url": "https://drive.google.com/uc?export=download&id=7a379f25607a5a83092ffa5ed",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R915F": {
+    "brand": "Samsung",
+    "model": "SM-R915F",
+    "url": "https://drive.google.com/uc?export=download&id=495cb095d9f17ec7679069939",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R905F": {
+    "brand": "Samsung",
+    "model": "SM-R905F",
+    "url": "https://drive.google.com/uc?export=download&id=2bbce0afa3a09e12a322ae312",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R915N": {
+    "brand": "Samsung",
+    "model": "SM-R915N",
+    "url": "https://drive.google.com/uc?export=download&id=664c9cbe29abcfaf289b01490",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-X526E": {
+    "brand": "Samsung",
+    "model": "SM-X526E",
+    "url": "https://drive.google.com/uc?export=download&id=f1197c375fe584cb3c88a7f08",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SC-53G": {
+    "brand": "Samsung",
+    "model": "SC-53G",
+    "url": "https://drive.google.com/uc?export=download&id=b9d8107bd231a6e65241c0489",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SCG36": {
+    "brand": "Samsung",
+    "model": "SCG36",
+    "url": "https://drive.google.com/uc?export=download&id=d3af236095e470d341af10c21",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-L325F": {
+    "brand": "Samsung",
+    "model": "SM-L325F",
+    "url": "https://drive.google.com/uc?export=download&id=8afd1a243d6129b46e34e966a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R870": {
+    "brand": "Samsung",
+    "model": "SM-R870",
+    "url": "https://drive.google.com/uc?export=download&id=a4d1d8ddc6ca4dddb256439c4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-A276B": {
+    "brand": "Samsung",
+    "model": "SM-A276B",
+    "url": "https://drive.google.com/uc?export=download&id=3d1783c300396c2e619f9d89a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-R940": {
+    "brand": "Samsung",
+    "model": "SM-R940",
+    "url": "https://drive.google.com/uc?export=download&id=ae3d87e5eda24c0b561eb3c2a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-J710MN-DS": {
+    "brand": "Samsung",
+    "model": "SM-J710MN-DS",
+    "url": "https://drive.google.com/uc?export=download&id=0c3b2c68b24e2e283cfbce72c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-J730K": {
+    "brand": "Samsung",
+    "model": "SM-J730K",
+    "url": "https://drive.google.com/uc?export=download&id=41735db903f54519468e89fb0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-J700M": {
+    "brand": "Samsung",
+    "model": "SM-J700M",
+    "url": "https://drive.google.com/uc?export=download&id=43ee9800c0afc9dbe0dc4f141",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-G973U": {
+    "brand": "Samsung",
+    "model": "SM-G973U",
+    "url": "https://drive.google.com/uc?export=download&id=e8fe9571fa7409d2e77803df6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-G9730": {
+    "brand": "Samsung",
+    "model": "SM-G9730",
+    "url": "https://drive.google.com/uc?export=download&id=d7e27518ce2aed7528895fa41",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-G973U1": {
+    "brand": "Samsung",
+    "model": "SM-G973U1",
+    "url": "https://drive.google.com/uc?export=download&id=8e158f4c22175a92728f937aa",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-G9608": {
+    "brand": "Samsung",
+    "model": "SM-G9608",
+    "url": "https://drive.google.com/uc?export=download&id=8d64dc66b311c5ae08b2a1a58",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-G965W": {
+    "brand": "Samsung",
+    "model": "SM-G965W",
+    "url": "https://drive.google.com/uc?export=download&id=48eeeb4d75b6cc95cdebdd3cc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Samsung SM-G965U1": {
+    "brand": "Samsung",
+    "model": "SM-G965U1",
+    "url": "https://drive.google.com/uc?export=download&id=8ba4fc24e1d21d8c4f41f3f65",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi K90 Ultra": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi K90 Ultra",
+    "url": "https://drive.google.com/uc?export=download&id=e75694c93d2f5fe8e1e23ebe9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17T": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17T",
+    "url": "https://drive.google.com/uc?export=download&id=024073f006ce4e95ed47c95d5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17T Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17T Pro",
+    "url": "https://drive.google.com/uc?export=download&id=998e14aceb83bb30ba6180da2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17 Max": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17 Max",
+    "url": "https://drive.google.com/uc?export=download&id=519ef8c0f91b6e2ba8322f8d5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Pad 2 SE 4G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Pad 2 SE 4G",
+    "url": "https://drive.google.com/uc?export=download&id=327eb4f2022242110fc013b09",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi A7 Pro 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi A7 Pro 5G",
+    "url": "https://drive.google.com/uc?export=download&id=af493f1e04928101d25441534",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi R70m": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi R70m",
+    "url": "https://drive.google.com/uc?export=download&id=468c1d1b38ae07bda3c2b4e39",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi K Pad 2": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi K Pad 2",
+    "url": "https://drive.google.com/uc?export=download&id=14f7e102ab4dd105d29811b08",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi K90 Max": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi K90 Max",
+    "url": "https://drive.google.com/uc?export=download&id=1a0f25e589ac858deb9d11392",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Pad 2 9.7": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Pad 2 9.7",
+    "url": "https://drive.google.com/uc?export=download&id=908baa6b5adaed29f1bc43833",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Pad 2 SE": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Pad 2 SE",
+    "url": "https://drive.google.com/uc?export=download&id=250c7419c5905f45c6b415436",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 15A 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 15A 5G",
+    "url": "https://drive.google.com/uc?export=download&id=6c4ac649df82215c0bc03300d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 17 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 17 5G",
+    "url": "https://drive.google.com/uc?export=download&id=fbd70cb13f8b22d6f7d4fd31f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi A7 Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi A7 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=5459e9d6783b81f570ee4aa58",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi A3X": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi A3X",
+    "url": "https://drive.google.com/uc?export=download&id=7a19a121d5b872e3af09eefb9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Turbo 5 Max": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Turbo 5 Max",
+    "url": "https://drive.google.com/uc?export=download&id=003d4a59fb0e0635d69f50cb7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Turbo 5": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Turbo 5",
+    "url": "https://drive.google.com/uc?export=download&id=8c39ee5c38d36af094aab0869",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 15 4G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 15 4G",
+    "url": "https://drive.google.com/uc?export=download&id=7c7c056f82e75bb3e271111c4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 15 Pro 4G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 15 Pro 4G",
+    "url": "https://drive.google.com/uc?export=download&id=d9be6a03bb993da84787bdbda",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17 Ultra": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17 Ultra",
+    "url": "https://drive.google.com/uc?export=download&id=c62d20aadba8be2819ab916e7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi K90": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi K90",
+    "url": "https://drive.google.com/uc?export=download&id=7b25437b219248de21dbbfdd2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi K90 Pro Max": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi K90 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=63e6fb3486f873bc09581ab23",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Pad 2 Pro 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Pad 2 Pro 5G",
+    "url": "https://drive.google.com/uc?export=download&id=30dbdcb13ed58893af785cfa9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Pad 2": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Pad 2",
+    "url": "https://drive.google.com/uc?export=download&id=40a643da210aaa2534807bc40",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Pad 2 Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Pad 2 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=f4b670451a6f93f42b43b39c8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 15T": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 15T",
+    "url": "https://drive.google.com/uc?export=download&id=debe35c93dc2d52702c0ea7e0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17",
+    "url": "https://drive.google.com/uc?export=download&id=a6f4213701e951a021af1741e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17 Pro Max": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=0517e0d39b835fa6a25efbf59",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 17 Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 17 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=08c9811aa2c41a6a12bc11084",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Pad 8": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Pad 8",
+    "url": "https://drive.google.com/uc?export=download&id=e8d65ba4ff1a2ea6fd20661de",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Pad 8 Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Pad 8 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=f52bda8dc0920af4b04cfe5b4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 15T Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 15T Pro",
+    "url": "https://drive.google.com/uc?export=download&id=9379aaf3ca412b037d6b5ef00",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 15C 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 15C 5G",
+    "url": "https://drive.google.com/uc?export=download&id=0e149c7ad49d76b8456ba2a72",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 15C": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 15C",
+    "url": "https://drive.google.com/uc?export=download&id=4a106d5b4011620af1b6ee1a3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 15 Pro": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 15 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=a1761a13f1ac2f304d9f119a6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 15 Pro Plus 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 15 Pro Plus 5G",
+    "url": "https://drive.google.com/uc?export=download&id=6dbaa0480384d098f362bd706",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 15 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 15 5G",
+    "url": "https://drive.google.com/uc?export=download&id=6b514baa14bbfa9dfff793fa6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 15": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 15",
+    "url": "https://drive.google.com/uc?export=download&id=49589ca901c1a8e039e8ef907",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 15 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 15 5G",
+    "url": "https://drive.google.com/uc?export=download&id=ac622bd03c801b21b40dd097b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi 15R 5G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi 15R 5G",
+    "url": "https://drive.google.com/uc?export=download&id=e2d8060273c4a8c60392d987b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 7": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 7",
+    "url": "https://drive.google.com/uc?export=download&id=267bfbcbe9f62901a3d178e52",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 8": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 8",
+    "url": "https://drive.google.com/uc?export=download&id=f39797f196096a798bb4c566a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 8 2021": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 8 2021",
+    "url": "https://drive.google.com/uc?export=download&id=16da895193b01d7af29ae569f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi K70": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi K70",
+    "url": "https://drive.google.com/uc?export=download&id=e9251ecefdce88b7c5205b668",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi 12": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 12",
+    "url": "https://drive.google.com/uc?export=download&id=e0efaa2662749061aae68c73d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 9": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 9",
+    "url": "https://drive.google.com/uc?export=download&id=09fd8e7093027092d0037dedf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 9 4G": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 9 4G",
+    "url": "https://drive.google.com/uc?export=download&id=bfb37d211f37ede380971a7e3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 10": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 10",
+    "url": "https://drive.google.com/uc?export=download&id=2384e19d43e861017aa4b84ac",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 11": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 11",
+    "url": "https://drive.google.com/uc?export=download&id=28423dd6f18f21fc117c77d07",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Xiaomi Xiaomi Redmi Note 11 NFC": {
+    "brand": "Xiaomi",
+    "model": "Xiaomi Redmi Note 11 NFC",
+    "url": "https://drive.google.com/uc?export=download&id=aafd673b7c23bc50c0255fe01",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A78 CPH2565": {
+    "brand": "OPPO",
+    "model": "Oppo A78 CPH2565",
+    "url": "https://drive.google.com/uc?export=download&id=85233203e9a1d386acce39316",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno15 FS 5G CPH2801": {
+    "brand": "OPPO",
+    "model": "Oppo Reno15 FS 5G CPH2801",
+    "url": "https://drive.google.com/uc?export=download&id=bd84ce453cc444e232aabd63b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno 15c 5G CPH2801": {
+    "brand": "OPPO",
+    "model": "Oppo Reno 15c 5G CPH2801",
+    "url": "https://drive.google.com/uc?export=download&id=19b10365108bf96e149e43806",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A7 Pro Max 5G CPH2909": {
+    "brand": "OPPO",
+    "model": "Oppo A7 Pro Max 5G CPH2909",
+    "url": "https://drive.google.com/uc?export=download&id=0daffaaba02fb1971a94f0d57",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Watch X2 Mini OWWE242": {
+    "brand": "OPPO",
+    "model": "Oppo Watch X2 Mini OWWE242",
+    "url": "https://drive.google.com/uc?export=download&id=6e028ac913b3e77e0b9202785",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Find X9 Ultra CPH2841": {
+    "brand": "OPPO",
+    "model": "Oppo Find X9 Ultra CPH2841",
+    "url": "https://drive.google.com/uc?export=download&id=6430111819b5007ae069e16da",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Find N6 CPH2765": {
+    "brand": "OPPO",
+    "model": "Oppo Find N6 CPH2765",
+    "url": "https://drive.google.com/uc?export=download&id=8b449ff1e1c3ebda1f7a6f0db",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6c CPH2895": {
+    "brand": "OPPO",
+    "model": "Oppo A6c CPH2895",
+    "url": "https://drive.google.com/uc?export=download&id=e539f5d7bfe718131a1691c45",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6 Pro 5G CPH2781": {
+    "brand": "OPPO",
+    "model": "Oppo A6 Pro 5G CPH2781",
+    "url": "https://drive.google.com/uc?export=download&id=44e03e9d7c132042fba94d3b8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Find X9 Pro CPH2791": {
+    "brand": "OPPO",
+    "model": "Oppo Find X9 Pro CPH2791",
+    "url": "https://drive.google.com/uc?export=download&id=ef569ff083d7fd7af3cd7b6db",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6k CPH2891": {
+    "brand": "OPPO",
+    "model": "Oppo A6k CPH2891",
+    "url": "https://drive.google.com/uc?export=download&id=fd4206066996f8e08b2f74921",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6s Pro CPH2833": {
+    "brand": "OPPO",
+    "model": "Oppo A6s Pro CPH2833",
+    "url": "https://drive.google.com/uc?export=download&id=e7dd863b08d58cf33aa5eb3ce",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6X 5G CPH2823": {
+    "brand": "OPPO",
+    "model": "Oppo A6X 5G CPH2823",
+    "url": "https://drive.google.com/uc?export=download&id=7d357f88425a5fdf3e5407ac5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad SE OPD2420": {
+    "brand": "OPPO",
+    "model": "Oppo Pad SE OPD2420",
+    "url": "https://drive.google.com/uc?export=download&id=58a917b9bd3edc78b4c4d7b16",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad SE OPD2419": {
+    "brand": "OPPO",
+    "model": "Oppo Pad SE OPD2419",
+    "url": "https://drive.google.com/uc?export=download&id=9bfdebc60547400b3a9351804",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad Neo OPD2303": {
+    "brand": "OPPO",
+    "model": "Oppo Pad Neo OPD2303",
+    "url": "https://drive.google.com/uc?export=download&id=e943ea893a259536fd7eed727",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad 5 5G OPD2503": {
+    "brand": "OPPO",
+    "model": "Oppo Pad 5 5G OPD2503",
+    "url": "https://drive.google.com/uc?export=download&id=1cadf986879c4c07bc5b8d0fb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad 5 Wi-Fi OPD2502": {
+    "brand": "OPPO",
+    "model": "Oppo Pad 5 Wi-Fi OPD2502",
+    "url": "https://drive.google.com/uc?export=download&id=900372869aa69ca2f2e6972a2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad Neo OPD2302": {
+    "brand": "OPPO",
+    "model": "Oppo Pad Neo OPD2302",
+    "url": "https://drive.google.com/uc?export=download&id=bf35aa14d25aea3c62228816d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad 3 OPD2406": {
+    "brand": "OPPO",
+    "model": "Oppo Pad 3 OPD2406",
+    "url": "https://drive.google.com/uc?export=download&id=08af1b8e973d008f50371bb0c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad 3 Pro OPD2402": {
+    "brand": "OPPO",
+    "model": "Oppo Pad 3 Pro OPD2402",
+    "url": "https://drive.google.com/uc?export=download&id=b0a9516fd9a5647b5b6798463",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo F33 5G CPH2777": {
+    "brand": "OPPO",
+    "model": "Oppo F33 5G CPH2777",
+    "url": "https://drive.google.com/uc?export=download&id=7195a26ec6c8a634fd6237019",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6 CPH2817": {
+    "brand": "OPPO",
+    "model": "Oppo A6 CPH2817",
+    "url": "https://drive.google.com/uc?export=download&id=1e4b17e76ae024ee77b090fe7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Pad 2 OPD2202": {
+    "brand": "OPPO",
+    "model": "Oppo Pad 2 OPD2202",
+    "url": "https://drive.google.com/uc?export=download&id=7886c923fba57fffad009c31f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A5m PKW110": {
+    "brand": "OPPO",
+    "model": "Oppo A5m PKW110",
+    "url": "https://drive.google.com/uc?export=download&id=85cac5ecf78fed6390d7db2ff",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A5x PKW110": {
+    "brand": "OPPO",
+    "model": "Oppo A5x PKW110",
+    "url": "https://drive.google.com/uc?export=download&id=a528dafb203f9fb43735b0c14",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A6t 5G CPH2853": {
+    "brand": "OPPO",
+    "model": "Oppo A6t 5G CPH2853",
+    "url": "https://drive.google.com/uc?export=download&id=e7daf57bf70c17632888423e4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo F33 Pro 5G CPH2835": {
+    "brand": "OPPO",
+    "model": "Oppo F33 Pro 5G CPH2835",
+    "url": "https://drive.google.com/uc?export=download&id=9a66c86f95a71a10b415d0c12",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Find X9 CPH2797": {
+    "brand": "OPPO",
+    "model": "Oppo Find X9 CPH2797",
+    "url": "https://drive.google.com/uc?export=download&id=de6b31db90716fbbf4c66a156",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Find X9 OPG07": {
+    "brand": "OPPO",
+    "model": "Oppo Find X9 OPG07",
+    "url": "https://drive.google.com/uc?export=download&id=7b40dac774a99332beb88f6d4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A5X CPH2725": {
+    "brand": "OPPO",
+    "model": "Oppo A5X CPH2725",
+    "url": "https://drive.google.com/uc?export=download&id=1565f932fb3228480151c5792",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Find N PGU110": {
+    "brand": "OPPO",
+    "model": "Oppo Find N PGU110",
+    "url": "https://drive.google.com/uc?export=download&id=ed2bf4f3667b9a3d352c6792f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno 15 Pro 5G CPH2811": {
+    "brand": "OPPO",
+    "model": "Oppo Reno 15 Pro 5G CPH2811",
+    "url": "https://drive.google.com/uc?export=download&id=875c0c2a06ee12da0119237f3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno 15 5G CPH2825": {
+    "brand": "OPPO",
+    "model": "Oppo Reno 15 5G CPH2825",
+    "url": "https://drive.google.com/uc?export=download&id=0061f46a45fd1b8b5c6671845",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno 15F 5G CPH2801": {
+    "brand": "OPPO",
+    "model": "Oppo Reno 15F 5G CPH2801",
+    "url": "https://drive.google.com/uc?export=download&id=c48b10485fe577ea78d0c3675",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno 14 Pro 5G CPH2739": {
+    "brand": "OPPO",
+    "model": "Oppo Reno 14 Pro 5G CPH2739",
+    "url": "https://drive.google.com/uc?export=download&id=faa7db93f495dacf61716526c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo Reno 14 5G CPH2737": {
+    "brand": "OPPO",
+    "model": "Oppo Reno 14 5G CPH2737",
+    "url": "https://drive.google.com/uc?export=download&id=7325197cd81fef93004c5c5f4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A3S CPH1829": {
+    "brand": "OPPO",
+    "model": "Oppo A3S CPH1829",
+    "url": "https://drive.google.com/uc?export=download&id=b7d3e1693c3e80602d8e01a01",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A3S CPH1803": {
+    "brand": "OPPO",
+    "model": "Oppo A3S CPH1803",
+    "url": "https://drive.google.com/uc?export=download&id=fe1a571d27598ba2d4d146553",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo A3S CPH1853": {
+    "brand": "OPPO",
+    "model": "Oppo A3S CPH1853",
+    "url": "https://drive.google.com/uc?export=download&id=282cd983ea418cd5166c4e03f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo F1": {
+    "brand": "OPPO",
+    "model": "Oppo F1",
+    "url": "https://drive.google.com/uc?export=download&id=de6ba3ff6de157ff5b6718d35",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OPPO Oppo F1F": {
+    "brand": "OPPO",
+    "model": "Oppo F1F",
+    "url": "https://drive.google.com/uc?export=download&id=78c83db7f9f0491acd85ce25d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme P4 Lite 5G RMX5261": {
+    "brand": "realme",
+    "model": "Realme P4 Lite 5G RMX5261",
+    "url": "https://drive.google.com/uc?export=download&id=94da6f84b55fd41c10fb87ba7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C100X RMX5366": {
+    "brand": "realme",
+    "model": "Realme C100X RMX5366",
+    "url": "https://drive.google.com/uc?export=download&id=f0c11aa17eb9ed5cfc861dfd7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C61 RMX3939": {
+    "brand": "realme",
+    "model": "Realme C61 RMX3939",
+    "url": "https://drive.google.com/uc?export=download&id=aa942b73a152d112bc7ef841b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C65s RMX3939": {
+    "brand": "realme",
+    "model": "Realme C65s RMX3939",
+    "url": "https://drive.google.com/uc?export=download&id=e62f675113f0e6fe3f9d16e8e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C85 RMX5566": {
+    "brand": "realme",
+    "model": "Realme C85 RMX5566",
+    "url": "https://drive.google.com/uc?export=download&id=9be1d1f948790f557c3eb3b8b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C100i RMX5377": {
+    "brand": "realme",
+    "model": "Realme C100i RMX5377",
+    "url": "https://drive.google.com/uc?export=download&id=dc74a37b483fc2960bc6963a3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 16 5G RMX5171": {
+    "brand": "realme",
+    "model": "Realme 16 5G RMX5171",
+    "url": "https://drive.google.com/uc?export=download&id=f2656e69146814b7cc5ac1117",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme P4 Power 5G RMX5107": {
+    "brand": "realme",
+    "model": "Realme P4 Power 5G RMX5107",
+    "url": "https://drive.google.com/uc?export=download&id=2af428df66a259084bf1cb386",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme V15 5G RMX3093": {
+    "brand": "realme",
+    "model": "Realme V15 5G RMX3093",
+    "url": "https://drive.google.com/uc?export=download&id=02679f72f3dbb97e082570566",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C83 5G RMX5256": {
+    "brand": "realme",
+    "model": "Realme C83 5G RMX5256",
+    "url": "https://drive.google.com/uc?export=download&id=942c6fbdc49b68de3795e5e34",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Pad 3 RMP2502": {
+    "brand": "realme",
+    "model": "Realme Pad 3 RMP2502",
+    "url": "https://drive.google.com/uc?export=download&id=11218d5759e71bccb852745fc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme P3 Lite 4G RMX5300": {
+    "brand": "realme",
+    "model": "Realme P3 Lite 4G RMX5300",
+    "url": "https://drive.google.com/uc?export=download&id=94d71b83ec66a9cd51ad143fe",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme V60S RMX3996": {
+    "brand": "realme",
+    "model": "Realme V60S RMX3996",
+    "url": "https://drive.google.com/uc?export=download&id=15af1493ea07de17c6d3de940",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Narzo 90x 5G RMX5264": {
+    "brand": "realme",
+    "model": "Realme Narzo 90x 5G RMX5264",
+    "url": "https://drive.google.com/uc?export=download&id=a90497a1579f60fe4375f3537",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme P4x 5G RMX5108": {
+    "brand": "realme",
+    "model": "Realme P4x 5G RMX5108",
+    "url": "https://drive.google.com/uc?export=download&id=3a422f3208a9de7b0cd2184d5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 12 Pro RMX3843": {
+    "brand": "realme",
+    "model": "Realme 12 Pro RMX3843",
+    "url": "https://drive.google.com/uc?export=download&id=98c217f73e17b7d268fa2dee6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Neo 8 5G RMX8899": {
+    "brand": "realme",
+    "model": "Realme Neo 8 5G RMX8899",
+    "url": "https://drive.google.com/uc?export=download&id=6b9950310bd554641c7debd3d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 16 Pro Plus 5G RMX5131": {
+    "brand": "realme",
+    "model": "Realme 16 Pro Plus 5G RMX5131",
+    "url": "https://drive.google.com/uc?export=download&id=b2b48998ead6d0610ae449e91",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 16 Pro 5G RMX5120": {
+    "brand": "realme",
+    "model": "Realme 16 Pro 5G RMX5120",
+    "url": "https://drive.google.com/uc?export=download&id=6446b350dc935938314ca9ea1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Pad 3 5G RMP2501": {
+    "brand": "realme",
+    "model": "Realme Pad 3 5G RMP2501",
+    "url": "https://drive.google.com/uc?export=download&id=aef34cf41ee877469fd0c7d27",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme GT 8 Pro RMX5200": {
+    "brand": "realme",
+    "model": "Realme GT 8 Pro RMX5200",
+    "url": "https://drive.google.com/uc?export=download&id=18199f53af6dee43da44e0d48",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme GT 8 Pro RMX5210": {
+    "brand": "realme",
+    "model": "Realme GT 8 Pro RMX5210",
+    "url": "https://drive.google.com/uc?export=download&id=775ac7ac43c55deadf965447a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 15X 5G RMX5250": {
+    "brand": "realme",
+    "model": "Realme 15X 5G RMX5250",
+    "url": "https://drive.google.com/uc?export=download&id=05c39a2fe742bd1647d8ac100",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C85 5G RMX5253": {
+    "brand": "realme",
+    "model": "Realme C85 5G RMX5253",
+    "url": "https://drive.google.com/uc?export=download&id=bea6ad92b88d63124264b2cd1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C75 5G RMX3941": {
+    "brand": "realme",
+    "model": "Realme C75 5G RMX3941",
+    "url": "https://drive.google.com/uc?export=download&id=5c24b090409a46ec02db47581",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Narzo 80 Lite 5G RMX3945": {
+    "brand": "realme",
+    "model": "Realme Narzo 80 Lite 5G RMX3945",
+    "url": "https://drive.google.com/uc?export=download&id=fd346408ff561b296d3e17e5b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C75 5G RMX3943": {
+    "brand": "realme",
+    "model": "Realme C75 5G RMX3943",
+    "url": "https://drive.google.com/uc?export=download&id=71fcc4b94e0502f971bb1cea4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 13 Pro Plus RMX3920": {
+    "brand": "realme",
+    "model": "Realme 13 Pro Plus RMX3920",
+    "url": "https://drive.google.com/uc?export=download&id=b42744c4fac46d322e87329a5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Narzo 80 Pro RMX5033": {
+    "brand": "realme",
+    "model": "Realme Narzo 80 Pro RMX5033",
+    "url": "https://drive.google.com/uc?export=download&id=38c5c0a15bedc03de0d86823a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme Narzo 80X 5G RMX3944": {
+    "brand": "realme",
+    "model": "Realme Narzo 80X 5G RMX3944",
+    "url": "https://drive.google.com/uc?export=download&id=e52b781abc0ea65d44d699005",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme C71 RMX5313": {
+    "brand": "realme",
+    "model": "Realme C71 RMX5313",
+    "url": "https://drive.google.com/uc?export=download&id=121efc641c8af8628c8cd5b60",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 14 5G RMX5070": {
+    "brand": "realme",
+    "model": "Realme 14 5G RMX5070",
+    "url": "https://drive.google.com/uc?export=download&id=9b36b3ebda3bd2a840f720303",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 15 Pro RMX5100": {
+    "brand": "realme",
+    "model": "Realme 15 Pro RMX5100",
+    "url": "https://drive.google.com/uc?export=download&id=11c7aa3d1709c42580ea1f269",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 11 Pro Plus 5G RMX3741": {
+    "brand": "realme",
+    "model": "Realme 11 Pro Plus 5G RMX3741",
+    "url": "https://drive.google.com/uc?export=download&id=4d4ca849025da75a7b6a0ef2c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme 15T 5G RMX5111": {
+    "brand": "realme",
+    "model": "Realme 15T 5G RMX5111",
+    "url": "https://drive.google.com/uc?export=download&id=30a5f0d14451382ffa25499f6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme P4 5G RMX5110": {
+    "brand": "realme",
+    "model": "Realme P4 5G RMX5110",
+    "url": "https://drive.google.com/uc?export=download&id=4727b9d5ff838fd52757bdd25",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Realme P4 Pro 5G RMX5116": {
+    "brand": "realme",
+    "model": "Realme P4 Pro 5G RMX5116",
+    "url": "https://drive.google.com/uc?export=download&id=a9a6f76a9479d3b2e5e5c28ae",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "realme Oppo Realme 5 Pro RMX1971": {
+    "brand": "realme",
+    "model": "Oppo Realme 5 Pro RMX1971",
+    "url": "https://drive.google.com/uc?export=download&id=0327f90984246d036809f027f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X500 Pro PD2608F": {
+    "brand": "vivo",
+    "model": "Vivo X500 Pro PD2608F",
+    "url": "https://drive.google.com/uc?export=download&id=b970cb580389668b16f1d3235",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X500 Pro Max PD2602F": {
+    "brand": "vivo",
+    "model": "Vivo X500 Pro Max PD2602F",
+    "url": "https://drive.google.com/uc?export=download&id=d62a527f4ba9f7ebce904c0dc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X500 5G PD2609F": {
+    "brand": "vivo",
+    "model": "Vivo X500 5G PD2609F",
+    "url": "https://drive.google.com/uc?export=download&id=032b55e5de9b11f1f1415fe61",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y300 GT PD2452": {
+    "brand": "vivo",
+    "model": "Vivo Y300 GT PD2452",
+    "url": "https://drive.google.com/uc?export=download&id=b8165fb1a1c179f6d01f3794f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y300c PD2435": {
+    "brand": "vivo",
+    "model": "Vivo Y300c PD2435",
+    "url": "https://drive.google.com/uc?export=download&id=4c82c96099de538d1e13df1dc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y300 PD2435": {
+    "brand": "vivo",
+    "model": "Vivo Y300 PD2435",
+    "url": "https://drive.google.com/uc?export=download&id=a933932a17700c25a4a5f1989",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V25 5G PD2558F": {
+    "brand": "vivo",
+    "model": "Vivo V25 5G PD2558F",
+    "url": "https://drive.google.com/uc?export=download&id=8128155bb14d082e1050c5b22",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y300 Pro Plus PD2456": {
+    "brand": "vivo",
+    "model": "Vivo Y300 Pro Plus PD2456",
+    "url": "https://drive.google.com/uc?export=download&id=52d71dd4448524a9cb7bb65c3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X200 Ultra PD2454": {
+    "brand": "vivo",
+    "model": "Vivo X200 Ultra PD2454",
+    "url": "https://drive.google.com/uc?export=download&id=11b6063db4ec8389fd6ee6eb8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V60 Lite 5G PD2512F": {
+    "brand": "vivo",
+    "model": "Vivo V60 Lite 5G PD2512F",
+    "url": "https://drive.google.com/uc?export=download&id=3736aea211b541f3685ecd61e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V70 Lite 5G PD2512F": {
+    "brand": "vivo",
+    "model": "Vivo V70 Lite 5G PD2512F",
+    "url": "https://drive.google.com/uc?export=download&id=7490c38053c6dc8b8865a2a36",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y500 PD2506": {
+    "brand": "vivo",
+    "model": "Vivo Y500 PD2506",
+    "url": "https://drive.google.com/uc?export=download&id=c5219fbcef77e9acdf4a006c4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y31e 5G PD2511F": {
+    "brand": "vivo",
+    "model": "Vivo Y31e 5G PD2511F",
+    "url": "https://drive.google.com/uc?export=download&id=4a8cdfe1759df688702369e2e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y31s 5G PD2511F": {
+    "brand": "vivo",
+    "model": "Vivo Y31s 5G PD2511F",
+    "url": "https://drive.google.com/uc?export=download&id=f332d19a31a7244cf3f8e4f44",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y29t 5G PD2443F": {
+    "brand": "vivo",
+    "model": "Vivo Y29t 5G PD2443F",
+    "url": "https://drive.google.com/uc?export=download&id=953a49b11942ea01c41df1a02",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y19s GT 5G PD2443F": {
+    "brand": "vivo",
+    "model": "Vivo Y19s GT 5G PD2443F",
+    "url": "https://drive.google.com/uc?export=download&id=7265d1b969c5623521155166e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y19S PD2420F": {
+    "brand": "vivo",
+    "model": "Vivo Y19S PD2420F",
+    "url": "https://drive.google.com/uc?export=download&id=da815af6336738756eaeaff8f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y19s Pro PD2420F": {
+    "brand": "vivo",
+    "model": "Vivo Y19s Pro PD2420F",
+    "url": "https://drive.google.com/uc?export=download&id=7125987bde1e20e01defd3365",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y05e PD2577F": {
+    "brand": "vivo",
+    "model": "Vivo Y05e PD2577F",
+    "url": "https://drive.google.com/uc?export=download&id=a8e9b6061c332a5e7977058a2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo S30 PD2464": {
+    "brand": "vivo",
+    "model": "Vivo S30 PD2464",
+    "url": "https://drive.google.com/uc?export=download&id=ce9aea0684011fb84df49ea63",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V30 Lite 5G PD2341F": {
+    "brand": "vivo",
+    "model": "Vivo V30 Lite 5G PD2341F",
+    "url": "https://drive.google.com/uc?export=download&id=31f71b367c8df84d527c51fd5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y400 PD2470F": {
+    "brand": "vivo",
+    "model": "Vivo Y400 PD2470F",
+    "url": "https://drive.google.com/uc?export=download&id=d8b3b56850a5ff625ca717ff3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y500 Pro PD2516": {
+    "brand": "vivo",
+    "model": "Vivo Y500 Pro PD2516",
+    "url": "https://drive.google.com/uc?export=download&id=ceba6bb52c99b89b884ad0615",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V60e 5G PD2504F": {
+    "brand": "vivo",
+    "model": "Vivo V60e 5G PD2504F",
+    "url": "https://drive.google.com/uc?export=download&id=7e27453280d01a473a149c572",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo S30 Pro Mini PD2465": {
+    "brand": "vivo",
+    "model": "Vivo S30 Pro Mini PD2465",
+    "url": "https://drive.google.com/uc?export=download&id=f30712cc185647dc673e4acf6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V50 Lite 5G PD2447F": {
+    "brand": "vivo",
+    "model": "Vivo V50 Lite 5G PD2447F",
+    "url": "https://drive.google.com/uc?export=download&id=a66b598b70674c8cec5778493",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V40 SE PD2358F": {
+    "brand": "vivo",
+    "model": "Vivo V40 SE PD2358F",
+    "url": "https://drive.google.com/uc?export=download&id=c6a2cc877c3a82014970342cf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V30 Lite PD2358F": {
+    "brand": "vivo",
+    "model": "Vivo V30 Lite PD2358F",
+    "url": "https://drive.google.com/uc?export=download&id=286407f5fc07cb538571c5f13",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y200 PD2358F": {
+    "brand": "vivo",
+    "model": "Vivo Y200 PD2358F",
+    "url": "https://drive.google.com/uc?export=download&id=d3be9b867e7106bb96ac6d65f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X300 Pro PD2502": {
+    "brand": "vivo",
+    "model": "Vivo X300 Pro PD2502",
+    "url": "https://drive.google.com/uc?export=download&id=9b9f30029f1585cb428014b10",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X300 PD2502": {
+    "brand": "vivo",
+    "model": "Vivo X300 PD2502",
+    "url": "https://drive.google.com/uc?export=download&id=03fb459fbd77cc55c7b02abeb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X300 FE PD2527F": {
+    "brand": "vivo",
+    "model": "Vivo X300 FE PD2527F",
+    "url": "https://drive.google.com/uc?export=download&id=242d30f69e2bc4fdbae7f2140",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo X300 Ultra PD2547F": {
+    "brand": "vivo",
+    "model": "Vivo X300 Ultra PD2547F",
+    "url": "https://drive.google.com/uc?export=download&id=3065cb2f05ccc1f3f6b6de1e7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo T5 PD2533F": {
+    "brand": "vivo",
+    "model": "Vivo T5 PD2533F",
+    "url": "https://drive.google.com/uc?export=download&id=819e2e3dac72516819e6d54f3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y31d PD2533F": {
+    "brand": "vivo",
+    "model": "Vivo Y31d PD2533F",
+    "url": "https://drive.google.com/uc?export=download&id=d026ffa59658a7b193fddb37c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y31d Pro PD2533F": {
+    "brand": "vivo",
+    "model": "Vivo Y31d Pro PD2533F",
+    "url": "https://drive.google.com/uc?export=download&id=d6827bbabfdce7fc688ed330c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo T5 Pro 5G PD2553F": {
+    "brand": "vivo",
+    "model": "Vivo T5 Pro 5G PD2553F",
+    "url": "https://drive.google.com/uc?export=download&id=5ee82d756721713578426948d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo V40 Lite 4G PD2531F": {
+    "brand": "vivo",
+    "model": "Vivo V40 Lite 4G PD2531F",
+    "url": "https://drive.google.com/uc?export=download&id=69718ea2e9a9df30f33b6f45b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo T5 Lite 5G PD2542F": {
+    "brand": "vivo",
+    "model": "Vivo T5 Lite 5G PD2542F",
+    "url": "https://drive.google.com/uc?export=download&id=95a955e3beff6ef9a843e54f4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11 5G PD2542F": {
+    "brand": "vivo",
+    "model": "Vivo Y11 5G PD2542F",
+    "url": "https://drive.google.com/uc?export=download&id=e7421c5198734ff15a7131e37",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y12 PD1901EF": {
+    "brand": "vivo",
+    "model": "Vivo Y12 PD1901EF",
+    "url": "https://drive.google.com/uc?export=download&id=c26d6a757a81eb5f61fbcc8e4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y12 PD1901BF": {
+    "brand": "vivo",
+    "model": "Vivo Y12 PD1901BF",
+    "url": "https://drive.google.com/uc?export=download&id=a11134d04bf265d37050eb67e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11": {
+    "brand": "vivo",
+    "model": "Vivo Y11",
+    "url": "https://drive.google.com/uc?export=download&id=e70d01509af8f17872d600845",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11 PD1930": {
+    "brand": "vivo",
+    "model": "Vivo Y11 PD1930",
+    "url": "https://drive.google.com/uc?export=download&id=8245b30c97f473132715577da",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11 PD1930F": {
+    "brand": "vivo",
+    "model": "Vivo Y11 PD1930F",
+    "url": "https://drive.google.com/uc?export=download&id=ae537e21da3ac6e3d7443d9f0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11 PD1930CF": {
+    "brand": "vivo",
+    "model": "Vivo Y11 PD1930CF",
+    "url": "https://drive.google.com/uc?export=download&id=4f50a4789d8ebbb7969796474",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11 2019 PD1906": {
+    "brand": "vivo",
+    "model": "Vivo Y11 2019 PD1906",
+    "url": "https://drive.google.com/uc?export=download&id=7ebc3bba601c03ace14d62dee",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "vivo Vivo Y11 PD1224BT": {
+    "brand": "vivo",
+    "model": "Vivo Y11 PD1224BT",
+    "url": "https://drive.google.com/uc?export=download&id=620b48b7c23a4d617ebda35db",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 20 X6840C": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 20 X6840C",
+    "url": "https://drive.google.com/uc?export=download&id=51e55ff5d5bf01782bee43295",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix XPad 30 Pro X1103B": {
+    "brand": "Infinix",
+    "model": "Infinix XPad 30 Pro X1103B",
+    "url": "https://drive.google.com/uc?export=download&id=446055dabe71840f7edaa5b01",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note 60 Ultra X6877": {
+    "brand": "Infinix",
+    "model": "Infinix Note 60 Ultra X6877",
+    "url": "https://drive.google.com/uc?export=download&id=3c88de05ea30ec48d8f9a5110",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 70 X6895B": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 70 X6895B",
+    "url": "https://drive.google.com/uc?export=download&id=bd5b673226a330c5ddc2575f1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Xpad 30 Pro X1103": {
+    "brand": "Infinix",
+    "model": "Infinix Xpad 30 Pro X1103",
+    "url": "https://drive.google.com/uc?export=download&id=20f9154306bb7ea538adc069c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 70 X6895": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 70 X6895",
+    "url": "https://drive.google.com/uc?export=download&id=f79e535834e30243d850a6635",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 70 Pro 5G X6896": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 70 Pro 5G X6896",
+    "url": "https://drive.google.com/uc?export=download&id=d442d1f5e5e83cf7bbf265abb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 10 HD X6525D": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 10 HD X6525D",
+    "url": "https://drive.google.com/uc?export=download&id=7c45b2c5575259be30addecf8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix XPad 30E X1102B": {
+    "brand": "Infinix",
+    "model": "Infinix XPad 30E X1102B",
+    "url": "https://drive.google.com/uc?export=download&id=6a553999c7dbd210f0aaed784",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 20 X6840B": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 20 X6840B",
+    "url": "https://drive.google.com/uc?export=download&id=081f666c7e2dd5a809fd3e2dd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note 50 4G X6858": {
+    "brand": "Infinix",
+    "model": "Infinix Note 50 4G X6858",
+    "url": "https://drive.google.com/uc?export=download&id=c4f0ece8eb62b6f1f5ba8bb3e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix GT 50 Pro 5G X6891": {
+    "brand": "Infinix",
+    "model": "Infinix GT 50 Pro 5G X6891",
+    "url": "https://drive.google.com/uc?export=download&id=8afd8c7fba378b4bf60f31e81",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix GT 30 Pro 5G X6873": {
+    "brand": "Infinix",
+    "model": "Infinix GT 30 Pro 5G X6873",
+    "url": "https://drive.google.com/uc?export=download&id=e10c36b851441614287ce2aa3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 60 5G X6726": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 60 5G X6726",
+    "url": "https://drive.google.com/uc?export=download&id=01f58406c49ca84f3f764613c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note 60 Pro 5G X6878": {
+    "brand": "Infinix",
+    "model": "Infinix Note 60 Pro 5G X6878",
+    "url": "https://drive.google.com/uc?export=download&id=b65e5561ff44aaec91fa51a04",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 20 X6840": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 20 X6840",
+    "url": "https://drive.google.com/uc?export=download&id=5a5ede05126109d9756f91715",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note 60 5G X6879": {
+    "brand": "Infinix",
+    "model": "Infinix Note 60 5G X6879",
+    "url": "https://drive.google.com/uc?export=download&id=50190a5a7c858e58e05268083",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix XPad Edge X1302": {
+    "brand": "Infinix",
+    "model": "Infinix XPad Edge X1302",
+    "url": "https://drive.google.com/uc?export=download&id=56523c3b690098ac5d2be7702",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note Edge X6887": {
+    "brand": "Infinix",
+    "model": "Infinix Note Edge X6887",
+    "url": "https://drive.google.com/uc?export=download&id=02c2c6ae1d1f1e93510c13b0f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 11 Play X688B": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 11 Play X688B",
+    "url": "https://drive.google.com/uc?export=download&id=b929320e2b4dccd8d32f5b1bb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 60 X6726B": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 60 X6726B",
+    "url": "https://drive.google.com/uc?export=download&id=661b7691340ce326dee71cf7c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note 50 Pro 5G X6855": {
+    "brand": "Infinix",
+    "model": "Infinix Note 50 Pro 5G X6855",
+    "url": "https://drive.google.com/uc?export=download&id=cf678c97051e97012807b8118",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 60i 5G X6730": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 60i 5G X6730",
+    "url": "https://drive.google.com/uc?export=download&id=3667a985d9b08c3dc61319ee3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 10 Plus X6725C": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 10 Plus X6725C",
+    "url": "https://drive.google.com/uc?export=download&id=e671b432ad5fedb6fc93a21d5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 50i X6531": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 50i X6531",
+    "url": "https://drive.google.com/uc?export=download&id=d59148e693e615ec93a23f009",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Note 50X 5G X6857": {
+    "brand": "Infinix",
+    "model": "Infinix Note 50X 5G X6857",
+    "url": "https://drive.google.com/uc?export=download&id=ef7567ae98a2a105b4fa6755b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 60i X6728": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 60i X6728",
+    "url": "https://drive.google.com/uc?export=download&id=953c51fa45d468721c754b6e3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 8 X6725": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 8 X6725",
+    "url": "https://drive.google.com/uc?export=download&id=dcd308d01d8115112bb22886b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Smart 10 X6725B": {
+    "brand": "Infinix",
+    "model": "Infinix Smart 10 X6725B",
+    "url": "https://drive.google.com/uc?export=download&id=e3420d312f626b08eee1d5144",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Xpad 20 X1102": {
+    "brand": "Infinix",
+    "model": "Infinix Xpad 20 X1102",
+    "url": "https://drive.google.com/uc?export=download&id=f6dd44d9d5a16115c375712a0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 8 X650B": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 8 X650B",
+    "url": "https://drive.google.com/uc?export=download&id=770e0fae195cb10323709b51b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 8 X650D": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 8 X650D",
+    "url": "https://drive.google.com/uc?export=download&id=2ffbce991b4b3e72b7fc52b63",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 8 X650C": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 8 X650C",
+    "url": "https://drive.google.com/uc?export=download&id=b7f6da36ee56e307cdf3f9173",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Infinix Infinix Hot 8 X650": {
+    "brand": "Infinix",
+    "model": "Infinix Hot 8 X650",
+    "url": "https://drive.google.com/uc?export=download&id=72a88edde38efeb73e2c84dc4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 HED-LX9": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 HED-LX9",
+    "url": "https://drive.google.com/uc?export=download&id=f8d8a6ba07e1203a32151f478",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova Y73 JUYO-L21": {
+    "brand": "Huawei",
+    "model": "Huawei Nova Y73 JUYO-L21",
+    "url": "https://drive.google.com/uc?export=download&id=b0de5c3c71cd86b46920b7f52",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova Y63 GFY-LX1": {
+    "brand": "Huawei",
+    "model": "Huawei Nova Y63 GFY-LX1",
+    "url": "https://drive.google.com/uc?export=download&id=0bfd63fdbf438adffc226ad9b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova Y72S GFY-LX1": {
+    "brand": "Huawei",
+    "model": "Huawei Nova Y72S GFY-LX1",
+    "url": "https://drive.google.com/uc?export=download&id=839d00981dcf986d862091e50",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MatePad 11R DBR-W19": {
+    "brand": "Huawei",
+    "model": "Huawei MatePad 11R DBR-W19",
+    "url": "https://drive.google.com/uc?export=download&id=e042d4ee2331baf8576b9d4c4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MatePad 11 DBR-W09": {
+    "brand": "Huawei",
+    "model": "Huawei MatePad 11 DBR-W09",
+    "url": "https://drive.google.com/uc?export=download&id=c167013c4907ebcaa06d1ea38",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova 15 Max CHZ-L21": {
+    "brand": "Huawei",
+    "model": "Huawei Nova 15 Max CHZ-L21",
+    "url": "https://drive.google.com/uc?export=download&id=69ea6e12b5ff0a37cf29aedb3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova 15 Max CHZ-LX1": {
+    "brand": "Huawei",
+    "model": "Huawei Nova 15 Max CHZ-LX1",
+    "url": "https://drive.google.com/uc?export=download&id=59d4564a6793994f132dc8351",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Mate XT Ultimate Design GRL-L29": {
+    "brand": "Huawei",
+    "model": "Huawei Mate XT Ultimate Design GRL-L29",
+    "url": "https://drive.google.com/uc?export=download&id=c115bf0beb986d643f64add63",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova 14 Pro MIA-L41R": {
+    "brand": "Huawei",
+    "model": "Huawei Nova 14 Pro MIA-L41R",
+    "url": "https://drive.google.com/uc?export=download&id=2d813f1f82f3f2c5a72e97cd6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova 14 Pro MIA-LX9": {
+    "brand": "Huawei",
+    "model": "Huawei Nova 14 Pro MIA-LX9",
+    "url": "https://drive.google.com/uc?export=download&id=ec1405e0ef73d0e2fc55bc6ee",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Nova 14i STGN-L91": {
+    "brand": "Huawei",
+    "model": "Huawei Nova 14i STGN-L91",
+    "url": "https://drive.google.com/uc?export=download&id=d7899b7ea5a352f2a36291faf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MatePad 11.5 S 2026 SLG-W09": {
+    "brand": "Huawei",
+    "model": "Huawei MatePad 11.5 S 2026 SLG-W09",
+    "url": "https://drive.google.com/uc?export=download&id=e699bdfc29a750536277efe22",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MatePad 11.5 S 2026 SLG-W29": {
+    "brand": "Huawei",
+    "model": "Huawei MatePad 11.5 S 2026 SLG-W29",
+    "url": "https://drive.google.com/uc?export=download&id=167ea62870484a277d91d8d9a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MatePad 12 X BKY-W09": {
+    "brand": "Huawei",
+    "model": "Huawei MatePad 12 X BKY-W09",
+    "url": "https://drive.google.com/uc?export=download&id=76a7c88343fa0c84de43041af",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 Ultra LMU-L29": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 Ultra LMU-L29",
+    "url": "https://drive.google.com/uc?export=download&id=f3dcc619d079a2ed2e992b646",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 Ultra LMU-LX9": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 Ultra LMU-LX9",
+    "url": "https://drive.google.com/uc?export=download&id=8b912523681e986712d58b104",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MediaPad T3 10 Agassi-L09": {
+    "brand": "Huawei",
+    "model": "Huawei MediaPad T3 10 Agassi-L09",
+    "url": "https://drive.google.com/uc?export=download&id=2ada45f2a6821c712982f16a9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei MediaPad T3 10 AGS-L09HN": {
+    "brand": "Huawei",
+    "model": "Huawei MediaPad T3 10 AGS-L09HN",
+    "url": "https://drive.google.com/uc?export=download&id=d42ae7dc3b10e88914bb15a16",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 Pro LMR-LX9": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 Pro LMR-LX9",
+    "url": "https://drive.google.com/uc?export=download&id=4c021273607ab6091970c00ac",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 Pro LMR-L29": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 Pro LMR-L29",
+    "url": "https://drive.google.com/uc?export=download&id=7997a888d03e1cebb18fd3577",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 70 Ultra HBP-LX9": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 70 Ultra HBP-LX9",
+    "url": "https://drive.google.com/uc?export=download&id=e1f4d1b33ee2a9c04d7f8fdcf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 70 Ultra HBP-L29": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 70 Ultra HBP-L29",
+    "url": "https://drive.google.com/uc?export=download&id=d212c1abb287734666eee8617",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Mate 80 Pro 5G SGT-L29": {
+    "brand": "Huawei",
+    "model": "Huawei Mate 80 Pro 5G SGT-L29",
+    "url": "https://drive.google.com/uc?export=download&id=1a5d5b10a232d8da16c1fe302",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 HED-L29": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 HED-L29",
+    "url": "https://drive.google.com/uc?export=download&id=65f8907afbe07d68c1d65b36c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Pura 80 HED-AL00": {
+    "brand": "Huawei",
+    "model": "Huawei Pura 80 HED-AL00",
+    "url": "https://drive.google.com/uc?export=download&id=3e744c0760906225c73250a2a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Mate 9 Pro LON-AL00B": {
+    "brand": "Huawei",
+    "model": "Huawei Mate 9 Pro LON-AL00B",
+    "url": "https://drive.google.com/uc?export=download&id=d98721cde41f3093fc01086e2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei Mate 10 Pro BLA-AL00B": {
+    "brand": "Huawei",
+    "model": "Huawei Mate 10 Pro BLA-AL00B",
+    "url": "https://drive.google.com/uc?export=download&id=213381c8239ec6a60bb93a645",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei P Smart Plus 2019 POT-L01T": {
+    "brand": "Huawei",
+    "model": "Huawei P Smart Plus 2019 POT-L01T",
+    "url": "https://drive.google.com/uc?export=download&id=a5dc4b62cb049d748f57e6ca0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei P40 Pro ELP-N39": {
+    "brand": "Huawei",
+    "model": "Huawei P40 Pro ELP-N39",
+    "url": "https://drive.google.com/uc?export=download&id=b66fdf1bb56a030ba895b0713",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Huawei Huawei P30 Pro VOG-L29C": {
+    "brand": "Huawei",
+    "model": "Huawei P30 Pro VOG-L29C",
+    "url": "https://drive.google.com/uc?export=download&id=f2d2093f2d59e36a572e6a9c7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Nord AC2001": {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord AC2001",
+    "url": "https://drive.google.com/uc?export=download&id=bbcec3037cff9b126e56c1bf6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad 3 Pro OPD2513": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad 3 Pro OPD2513",
+    "url": "https://drive.google.com/uc?export=download&id=cf102a4ee2f6e3b96cc056294",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Nord 6 CPH2795": {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 6 CPH2795",
+    "url": "https://drive.google.com/uc?export=download&id=a5b5b136cfd1a40558805abe6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad Lite OPD2480": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad Lite OPD2480",
+    "url": "https://drive.google.com/uc?export=download&id=f06e6f46ceed9c1910ccb752a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad Lite OPD2481": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad Lite OPD2481",
+    "url": "https://drive.google.com/uc?export=download&id=c84f7b35e96ef406ebf1ee2d4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad Go 2 OPD2504": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad Go 2 OPD2504",
+    "url": "https://drive.google.com/uc?export=download&id=3f904b01601ef31dcc20fc596",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad Go 2 OPD2505": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad Go 2 OPD2505",
+    "url": "https://drive.google.com/uc?export=download&id=d34959fe492e0fe6d1250214a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 13 CPH2649": {
+    "brand": "OnePlus",
+    "model": "OnePlus 13 CPH2649",
+    "url": "https://drive.google.com/uc?export=download&id=4008a9fe266cb12795f3e8463",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 13T PKX110": {
+    "brand": "OnePlus",
+    "model": "OnePlus 13T PKX110",
+    "url": "https://drive.google.com/uc?export=download&id=c63fbeed2c4e2dc63d621855d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15R CPH2767": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15R CPH2767",
+    "url": "https://drive.google.com/uc?export=download&id=26e4e6ef759a2681835e9790d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15R CPH2769": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15R CPH2769",
+    "url": "https://drive.google.com/uc?export=download&id=43d04f6c06419905496b90e10",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15 CPH2745": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15 CPH2745",
+    "url": "https://drive.google.com/uc?export=download&id=a45ed83dedecbc0846d2d14cd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15 CPH2747": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15 CPH2747",
+    "url": "https://drive.google.com/uc?export=download&id=c5f1f55cb37e8118547ffddc9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15 PLK110": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15 PLK110",
+    "url": "https://drive.google.com/uc?export=download&id=87fa90c34f838924ed6f17ae9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Ace 6T PLR110": {
+    "brand": "OnePlus",
+    "model": "OnePlus Ace 6T PLR110",
+    "url": "https://drive.google.com/uc?export=download&id=5126d4bb98b9b8c929c9ba99f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Ace 6 PLQ110": {
+    "brand": "OnePlus",
+    "model": "OnePlus Ace 6 PLQ110",
+    "url": "https://drive.google.com/uc?export=download&id=e64f3ea09f2db8c8023186b42",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15T PLZ110": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15T PLZ110",
+    "url": "https://drive.google.com/uc?export=download&id=b86d17a3d51cca5824b809cb5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 12 CPH2583": {
+    "brand": "OnePlus",
+    "model": "OnePlus 12 CPH2583",
+    "url": "https://drive.google.com/uc?export=download&id=0473c74bf286a14ef9e0b0266",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 10 Pro 5G NE2210": {
+    "brand": "OnePlus",
+    "model": "OnePlus 10 Pro 5G NE2210",
+    "url": "https://drive.google.com/uc?export=download&id=c440e9cd52309d8d8c612323f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 12R CPH2609": {
+    "brand": "OnePlus",
+    "model": "OnePlus 12R CPH2609",
+    "url": "https://drive.google.com/uc?export=download&id=7ecd0503c68f0d99c27f5c770",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 9R 5G LE2100": {
+    "brand": "OnePlus",
+    "model": "OnePlus 9R 5G LE2100",
+    "url": "https://drive.google.com/uc?export=download&id=75ee919012aa0e56b7519cb75",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad 3R OPD2408": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad 3R OPD2408",
+    "url": "https://drive.google.com/uc?export=download&id=89f34774f166baed0c1a1889b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Pad 3 OPD2415": {
+    "brand": "OnePlus",
+    "model": "OnePlus Pad 3 OPD2415",
+    "url": "https://drive.google.com/uc?export=download&id=983ab1f77db4a21e144509b6b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Nord CE 2 5G IV2201": {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 2 5G IV2201",
+    "url": "https://drive.google.com/uc?export=download&id=ce14b608fe0a0b06dbe85f9d6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 8 Pro IN2021": {
+    "brand": "OnePlus",
+    "model": "OnePlus 8 Pro IN2021",
+    "url": "https://drive.google.com/uc?export=download&id=8ed9a8d810f7bf8b18e2b9a6f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 8T 5G KB2001": {
+    "brand": "OnePlus",
+    "model": "OnePlus 8T 5G KB2001",
+    "url": "https://drive.google.com/uc?export=download&id=cc2cb399098d684b46543e70d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Ace 5 Ultra PLC110": {
+    "brand": "OnePlus",
+    "model": "OnePlus Ace 5 Ultra PLC110",
+    "url": "https://drive.google.com/uc?export=download&id=4374ed0854abe95cb7c2c2657",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 15s CPH2793": {
+    "brand": "OnePlus",
+    "model": "OnePlus 15s CPH2793",
+    "url": "https://drive.google.com/uc?export=download&id=5a1ff75c1b21ab8dc0f4dac04",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Nord 6 CPH2793": {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 6 CPH2793",
+    "url": "https://drive.google.com/uc?export=download&id=f7f77c6affc7d7998e3f3c89f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus Nord 4 5G CPH2661": {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 4 5G CPH2661",
+    "url": "https://drive.google.com/uc?export=download&id=1f1badf1fedf23048dcdbd6cd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "OnePlus OnePlus 6T": {
+    "brand": "OnePlus",
+    "model": "OnePlus 6T",
+    "url": "https://drive.google.com/uc?export=download&id=7567b9864b8130f05a4f71628",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo K30-W": {
+    "brand": "Lenovo",
+    "model": "Lenovo K30-W",
+    "url": "https://drive.google.com/uc?export=download&id=c17882c2891cfdf3e65d80ec3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo TAB8 A401LV": {
+    "brand": "Lenovo",
+    "model": "Lenovo TAB8 A401LV",
+    "url": "https://drive.google.com/uc?export=download&id=a5aa952e12f437b512abe2571",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Phab 2 Pro PB2-690M": {
+    "brand": "Lenovo",
+    "model": "Lenovo Phab 2 Pro PB2-690M",
+    "url": "https://drive.google.com/uc?export=download&id=1f7b404eaa2d1d9b7021f9a24",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo ThinkTab X11 Gen 1 TB353ZA": {
+    "brand": "Lenovo",
+    "model": "Lenovo ThinkTab X11 Gen 1 TB353ZA",
+    "url": "https://drive.google.com/uc?export=download&id=6fdfb0bf4fc618d5fcd1bb6b3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Legion Y70 2026 XT2611-1": {
+    "brand": "Lenovo",
+    "model": "Lenovo Legion Y70 2026 XT2611-1",
+    "url": "https://drive.google.com/uc?export=download&id=73898ed719e461b6393305eba",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Idea Tab Plus TB361ZU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Idea Tab Plus TB361ZU",
+    "url": "https://drive.google.com/uc?export=download&id=f79d8cca6c0fe2987584908ce",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K12 TB361ZU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K12 TB361ZU",
+    "url": "https://drive.google.com/uc?export=download&id=d93ceea2f7646281c61bcae5d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Idea Tab Plus TB361FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Idea Tab Plus TB361FU",
+    "url": "https://drive.google.com/uc?export=download&id=d40fc4c5caf273a8e0039a135",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab 3 7 Plus TB-7703F": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab 3 7 Plus TB-7703F",
+    "url": "https://drive.google.com/uc?export=download&id=1cf6c32190eb9263040b252ea",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab 3 7 Plus TB-7703X": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab 3 7 Plus TB-7703X",
+    "url": "https://drive.google.com/uc?export=download&id=b77fc39e2714e399e90730843",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab 7 TB-7304X": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab 7 TB-7304X",
+    "url": "https://drive.google.com/uc?export=download&id=d444efaf1bcbfd6ef90a3aef6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Idea Tab Pro Gen 2 TB390FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Idea Tab Pro Gen 2 TB390FU",
+    "url": "https://drive.google.com/uc?export=download&id=df75da3cbcfee64c16af9a2be",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Legion Y700 TB323FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Legion Y700 TB323FU",
+    "url": "https://drive.google.com/uc?export=download&id=0145f56b5e8493b07b8ab937a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K11 Plus TB230XC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K11 Plus TB230XC",
+    "url": "https://drive.google.com/uc?export=download&id=61e123590dfd9c3ca58ede01f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K11 Plus TB352FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K11 Plus TB352FC",
+    "url": "https://drive.google.com/uc?export=download&id=24a9e52136dfd07252c6dc288",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab P11 TB230FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab P11 TB230FC",
+    "url": "https://drive.google.com/uc?export=download&id=235527895d88a9a4e2da17507",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab P12 2023 TB240FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab P12 2023 TB240FC",
+    "url": "https://drive.google.com/uc?export=download&id=40e2ebdc8d43edbcb8d8a935e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Xiaoxin Pad Pro 2022 TB138FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Xiaoxin Pad Pro 2022 TB138FC",
+    "url": "https://drive.google.com/uc?export=download&id=f0103432328b91ddfbf59d1c9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab M11 TB330XC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab M11 TB330XC",
+    "url": "https://drive.google.com/uc?export=download&id=a0db06677d577c43e6c7dfed9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K11 Plus TB352XC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K11 Plus TB352XC",
+    "url": "https://drive.google.com/uc?export=download&id=34bef2397d5ec027e99f590b5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab M10 Plus TB226XC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab M10 Plus TB226XC",
+    "url": "https://drive.google.com/uc?export=download&id=7c9dd6d8114002ebb05b700ed",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab M9 TB310XC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab M9 TB310XC",
+    "url": "https://drive.google.com/uc?export=download&id=73cf61b94234f10b34e257069",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K10 Pro TB223FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K10 Pro TB223FC",
+    "url": "https://drive.google.com/uc?export=download&id=fa143a851e74f9d77e0a2de9d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Xiaoxin Pad Pro 12.7 TB373FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Xiaoxin Pad Pro 12.7 TB373FU",
+    "url": "https://drive.google.com/uc?export=download&id=df20973984f1e3f52d66f96e9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Xiaoxin Pad 2025 TB365FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Xiaoxin Pad 2025 TB365FC",
+    "url": "https://drive.google.com/uc?export=download&id=47d3a295b553bc1389279dc48",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Yoga Tab TB710FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Yoga Tab TB710FU",
+    "url": "https://drive.google.com/uc?export=download&id=26c552227e2ba288e39517a8f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K11 4G TB330XU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K11 4G TB330XU",
+    "url": "https://drive.google.com/uc?export=download&id=7e21250df7d363faeb7f8c762",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Xiaoxin Pad 2025 TB335FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Xiaoxin Pad 2025 TB335FC",
+    "url": "https://drive.google.com/uc?export=download&id=94f1b63759a95b84c5126308f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Idea Tab TB336FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Idea Tab TB336FU",
+    "url": "https://drive.google.com/uc?export=download&id=b9ff38d7cdb240874c6f1965c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab One 2025 TB305XU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab One 2025 TB305XU",
+    "url": "https://drive.google.com/uc?export=download&id=f6678e81448c002c67ca54ab7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab One TB305FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab One TB305FU",
+    "url": "https://drive.google.com/uc?export=download&id=244ea8e9125dc386a2d1048b5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab K11 Gen 2 TB336ZU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab K11 Gen 2 TB336ZU",
+    "url": "https://drive.google.com/uc?export=download&id=53f95a62dc945bbd8fe33c0de",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Y700 Gen 4 TB322FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Y700 Gen 4 TB322FC",
+    "url": "https://drive.google.com/uc?export=download&id=50b572718334e8f20649cbe8a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Smart Paper SP101FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Smart Paper SP101FU",
+    "url": "https://drive.google.com/uc?export=download&id=8bd594e916402c5a77877ee93",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Idea Tab Pro TB375FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Idea Tab Pro TB375FC",
+    "url": "https://drive.google.com/uc?export=download&id=f762cd0c71d2373a964c864dd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Xiaoxin Pad Pro 12.7 TB375FC": {
+    "brand": "Lenovo",
+    "model": "Lenovo Xiaoxin Pad Pro 12.7 TB375FC",
+    "url": "https://drive.google.com/uc?export=download&id=d640170b16bed6e2d0eefcceb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Legion Tab TB321FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Legion Tab TB321FU",
+    "url": "https://drive.google.com/uc?export=download&id=36daa5c53eb3bdaf6cce85022",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab Plus TB351FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab Plus TB351FU",
+    "url": "https://drive.google.com/uc?export=download&id=b0b55248710f11f328f3d75f2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab TB311FU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab TB311FU",
+    "url": "https://drive.google.com/uc?export=download&id=76b338bbbd3dfaf13317a6442",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Lenovo Lenovo Tab TB311XU": {
+    "brand": "Lenovo",
+    "model": "Lenovo Tab TB311XU",
+    "url": "https://drive.google.com/uc?export=download&id=90ffc005e405b7dc3d48eeca8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch A851L": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch A851L",
+    "url": "https://drive.google.com/uc?export=download&id=f3b836aeeebeec227ea5898a4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Pixi 3 4.5 5017D": {
+    "brand": "Alcatel",
+    "model": "Alcatel Pixi 3 4.5 5017D",
+    "url": "https://drive.google.com/uc?export=download&id=4fd3aacebf9c9b91c6aae8ac8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Allura 5056O": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Allura 5056O",
+    "url": "https://drive.google.com/uc?export=download&id=4949e88796e4a19e2652979cc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 3X 5048U": {
+    "brand": "Alcatel",
+    "model": "Alcatel 3X 5048U",
+    "url": "https://drive.google.com/uc?export=download&id=67a2556e84ef98055214f4705",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 3T10 8094X": {
+    "brand": "Alcatel",
+    "model": "Alcatel 3T10 8094X",
+    "url": "https://drive.google.com/uc?export=download&id=255699d5231aa5a4c30dd09ee",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Pop 4 Plus 5.5C ATT": {
+    "brand": "Alcatel",
+    "model": "Alcatel Pop 4 Plus 5.5C ATT",
+    "url": "https://drive.google.com/uc?export=download&id=44e275f93aca67a16cac29387",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 2019G": {
+    "brand": "Alcatel",
+    "model": "Alcatel 2019G",
+    "url": "https://drive.google.com/uc?export=download&id=63a42a36e04fed41bbaac23fe",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Tablet 8068": {
+    "brand": "Alcatel",
+    "model": "Alcatel Tablet 8068",
+    "url": "https://drive.google.com/uc?export=download&id=60dd1c7684507314f109a9d5d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 2053X": {
+    "brand": "Alcatel",
+    "model": "Alcatel 2053X",
+    "url": "https://drive.google.com/uc?export=download&id=9dfed0fab059845a7ac774cee",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1 5033Y": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1 5033Y",
+    "url": "https://drive.google.com/uc?export=download&id=f01ce60eb2b4a20564d5e30a6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Pixi 4 5.0 5010G": {
+    "brand": "Alcatel",
+    "model": "Alcatel Pixi 4 5.0 5010G",
+    "url": "https://drive.google.com/uc?export=download&id=eebedd77e9105d6bc37bff63d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Pop S7 4075Y": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Pop S7 4075Y",
+    "url": "https://drive.google.com/uc?export=download&id=740b0a1ddc6a6922e4ef2ec9d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 2053D": {
+    "brand": "Alcatel",
+    "model": "Alcatel 2053D",
+    "url": "https://drive.google.com/uc?export=download&id=c1d0f2953388b9bf8046af4d4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 3025X": {
+    "brand": "Alcatel",
+    "model": "Alcatel 3025X",
+    "url": "https://drive.google.com/uc?export=download&id=e08f079ca7f86afaa387d74ed",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel A30 9024W": {
+    "brand": "Alcatel",
+    "model": "Alcatel A30 9024W",
+    "url": "https://drive.google.com/uc?export=download&id=f61aad2fe2c9201a9aa4b4592",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Pixi 4 (5) 5045T": {
+    "brand": "Alcatel",
+    "model": "Alcatel Pixi 4 (5) 5045T",
+    "url": "https://drive.google.com/uc?export=download&id=e8da8cab05cc7cefa547a7709",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Pixi Pulsar A460G": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Pixi Pulsar A460G",
+    "url": "https://drive.google.com/uc?export=download&id=cce4f59a5ed7dc7e46793335e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 5124J": {
+    "brand": "Alcatel",
+    "model": "Alcatel 5124J",
+    "url": "https://drive.google.com/uc?export=download&id=5a5cfa277b3da3437eaa1dde9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1052G": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1052G",
+    "url": "https://drive.google.com/uc?export=download&id=445e36c54cd031a3b168d97f3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 5V 5060D": {
+    "brand": "Alcatel",
+    "model": "Alcatel 5V 5060D",
+    "url": "https://drive.google.com/uc?export=download&id=9a642a65b3f32645fb8f12ab3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch 1016G": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch 1016G",
+    "url": "https://drive.google.com/uc?export=download&id=73d695babd2d9053d25e161a7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Evolve 5020N": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Evolve 5020N",
+    "url": "https://drive.google.com/uc?export=download&id=0d530d124aa38a372f063b86d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1X 5059A": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1X 5059A",
+    "url": "https://drive.google.com/uc?export=download&id=2016c03d49c45387fdc5f3dad",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1L Pro 4065F": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1L Pro 4065F",
+    "url": "https://drive.google.com/uc?export=download&id=8e4796412849d6c8bc4e57ac1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch X1 7053D": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch X1 7053D",
+    "url": "https://drive.google.com/uc?export=download&id=91d55e80543b7611c377cd023",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1 U3A Plus": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1 U3A Plus",
+    "url": "https://drive.google.com/uc?export=download&id=89e1ca730a0ec9d84eb2543fa",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 3C 5026D": {
+    "brand": "Alcatel",
+    "model": "Alcatel 3C 5026D",
+    "url": "https://drive.google.com/uc?export=download&id=83cbf8df6ee4d5219a0e21df7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1SE 5030D": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1SE 5030D",
+    "url": "https://drive.google.com/uc?export=download&id=66d379aadb3d8720fc1e3f918",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 1T 7.0 9013A": {
+    "brand": "Alcatel",
+    "model": "Alcatel 1T 7.0 9013A",
+    "url": "https://drive.google.com/uc?export=download&id=17a53cd6fe7da0351b43060ac",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 3X 5048Y": {
+    "brand": "Alcatel",
+    "model": "Alcatel 3X 5048Y",
+    "url": "https://drive.google.com/uc?export=download&id=39738ef04713fb22ee34cba11",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Idol 3 5.5 6045Y": {
+    "brand": "Alcatel",
+    "model": "Alcatel Idol 3 5.5 6045Y",
+    "url": "https://drive.google.com/uc?export=download&id=637b3a64cbe3040fdde98bb75",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Idol 3 6039Y": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Idol 3 6039Y",
+    "url": "https://drive.google.com/uc?export=download&id=929dd9b802fe7b7b1e14b2f6a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Pixi 3 9022X": {
+    "brand": "Alcatel",
+    "model": "Alcatel Pixi 3 9022X",
+    "url": "https://drive.google.com/uc?export=download&id=7c2902c5054b3efe83d6e2637",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Pixi 4 5.0 5045A": {
+    "brand": "Alcatel",
+    "model": "Alcatel Pixi 4 5.0 5045A",
+    "url": "https://drive.google.com/uc?export=download&id=b5671ffdafd3061b7a7ec4fac",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel Shine Lite 5080X": {
+    "brand": "Alcatel",
+    "model": "Alcatel Shine Lite 5080X",
+    "url": "https://drive.google.com/uc?export=download&id=30042bd8cd2c8ea4c64fee7fe",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Joy Tab 2 OT-9032Z": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Joy Tab 2 OT-9032Z",
+    "url": "https://drive.google.com/uc?export=download&id=a262a2d8042e47738b46e45a5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Evo 7 T70": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Evo 7 T70",
+    "url": "https://drive.google.com/uc?export=download&id=76cf7d5399eddce10913c6b93",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel OneTouch Evo 7 HD E710": {
+    "brand": "Alcatel",
+    "model": "Alcatel OneTouch Evo 7 HD E710",
+    "url": "https://drive.google.com/uc?export=download&id=3a5c140ba683596d9e4d96554",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel HH41NH": {
+    "brand": "Alcatel",
+    "model": "Alcatel HH41NH",
+    "url": "https://drive.google.com/uc?export=download&id=93e0eec82dee6e65df81c8711",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Alcatel Alcatel 4G Hotspot MW40VD": {
+    "brand": "Alcatel",
+    "model": "Alcatel 4G Hotspot MW40VD",
+    "url": "https://drive.google.com/uc?export=download&id=72751ea4cb0ecd730a182234f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Axon 40 SE Z9047": {
+    "brand": "ZTE",
+    "model": "ZTE Axon 40 SE Z9047",
+    "url": "https://drive.google.com/uc?export=download&id=932736f1930d242db676fd0fb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V40s Z9047": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V40s Z9047",
+    "url": "https://drive.google.com/uc?export=download&id=711c50867d54b6773c00dfe34",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V40 Smart A7040": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V40 Smart A7040",
+    "url": "https://drive.google.com/uc?export=download&id=0a15c7ae3eccbffa9f63acf17",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A72 A7040": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A72 A7040",
+    "url": "https://drive.google.com/uc?export=download&id=54b000927cab7135cef1454a6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A54 P963F64": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A54 P963F64",
+    "url": "https://drive.google.com/uc?export=download&id=db425f3301626caac5ac3ce07",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A53 Pro P963F63": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A53 Pro P963F63",
+    "url": "https://drive.google.com/uc?export=download&id=03a60b63020a508539af93c55",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A52 P963F61": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A52 P963F61",
+    "url": "https://drive.google.com/uc?export=download&id=24383f7eac6ff4e3b02cb6f43",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A56 Z2473": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A56 Z2473",
+    "url": "https://drive.google.com/uc?export=download&id=badfbc331068850e96481ce97",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A36 Z2472": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A36 Z2472",
+    "url": "https://drive.google.com/uc?export=download&id=f9cc5a062346fa6d9b730c3c6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V70 Max Z2467": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V70 Max Z2467",
+    "url": "https://drive.google.com/uc?export=download&id=15d0b7c656906e4c6df1af9a6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V70 Z2459": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V70 Z2459",
+    "url": "https://drive.google.com/uc?export=download&id=97bee15c19ebaf3e0dc216d34",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V70 Vita Z2458": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V70 Vita Z2458",
+    "url": "https://drive.google.com/uc?export=download&id=da9b0e3d6a3a2e5a07fbffad2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V70 Design Z2458": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V70 Design Z2458",
+    "url": "https://drive.google.com/uc?export=download&id=bbed5dc889bdcdbc534912991",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Axon 60 Z2356": {
+    "brand": "ZTE",
+    "model": "ZTE Axon 60 Z2356",
+    "url": "https://drive.google.com/uc?export=download&id=533b28f58382ed7912c6f6e4d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V60 Z2356": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V60 Z2356",
+    "url": "https://drive.google.com/uc?export=download&id=e6b87d9fd198f1c1e0f8719d5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V50 Design Z8050": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V50 Design Z8050",
+    "url": "https://drive.google.com/uc?export=download&id=4d2277d34b3bb8048643a1d5a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade V40 Vita 8045": {
+    "brand": "ZTE",
+    "model": "ZTE Blade V40 Vita 8045",
+    "url": "https://drive.google.com/uc?export=download&id=06ac3381368cbff6364e1b379",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A55 Z2450": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A55 Z2450",
+    "url": "https://drive.google.com/uc?export=download&id=ab78c62d0d904b2f737c56725",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A35 Z2453": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A35 Z2453",
+    "url": "https://drive.google.com/uc?export=download&id=fe8fcbed45ddc0b7a444e0b4a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A31 Plus P963F80": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A31 Plus P963F80",
+    "url": "https://drive.google.com/uc?export=download&id=a25c5277543c8c86fd2a5a8f3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE P650 Pro Z6351O": {
+    "brand": "ZTE",
+    "model": "ZTE P650 Pro Z6351O",
+    "url": "https://drive.google.com/uc?export=download&id=44c5a4cf58dbf633f7321a6eb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A34": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A34",
+    "url": "https://drive.google.com/uc?export=download&id=159a099005c20fdcd83917ba3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE X3": {
+    "brand": "ZTE",
+    "model": "ZTE X3",
+    "url": "https://drive.google.com/uc?export=download&id=0a33dbc84e390c0a2f0de8fc5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE ZenFone 8 ZS590KS": {
+    "brand": "ZTE",
+    "model": "ZTE ZenFone 8 ZS590KS",
+    "url": "https://drive.google.com/uc?export=download&id=41133866aed278837765b1cc5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE ZenFone 12 Ultra AI2501": {
+    "brand": "ZTE",
+    "model": "ZTE ZenFone 12 Ultra AI2501",
+    "url": "https://drive.google.com/uc?export=download&id=332ec078f19949cb438269295",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE W200DS": {
+    "brand": "ZTE",
+    "model": "ZTE W200DS",
+    "url": "https://drive.google.com/uc?export=download&id=6629049177bdf35564a35bd3b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Fresh 50 7543N": {
+    "brand": "ZTE",
+    "model": "ZTE Fresh 50 7543N",
+    "url": "https://drive.google.com/uc?export=download&id=6d95112c74c26b837ffd31c1e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Axon 7 Mini B2017G": {
+    "brand": "ZTE",
+    "model": "ZTE Axon 7 Mini B2017G",
+    "url": "https://drive.google.com/uc?export=download&id=46db76f454d0b493b83583629",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A512": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A512",
+    "url": "https://drive.google.com/uc?export=download&id=14d55da221ab7789bdd90ba89",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE VFD 510": {
+    "brand": "ZTE",
+    "model": "ZTE VFD 510",
+    "url": "https://drive.google.com/uc?export=download&id=cacbd68165fff25c5d121e02f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE VFD 820": {
+    "brand": "ZTE",
+    "model": "ZTE VFD 820",
+    "url": "https://drive.google.com/uc?export=download&id=2cc25c6ef5c283ded9cd5d014",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A52 Lite": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A52 Lite",
+    "url": "https://drive.google.com/uc?export=download&id=0d3dced15828dc7d3b2ce4ac6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A35 P963F10": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A35 P963F10",
+    "url": "https://drive.google.com/uc?export=download&id=5ef299abdb198bf35de385b60",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade G Lux V830W": {
+    "brand": "ZTE",
+    "model": "ZTE Blade G Lux V830W",
+    "url": "https://drive.google.com/uc?export=download&id=8d8618a088d32c24bd6243054",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade A53 Plus": {
+    "brand": "ZTE",
+    "model": "ZTE Blade A53 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=0589b2c3d7c1cb18ca59f6fc5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Home Base Z700": {
+    "brand": "ZTE",
+    "model": "ZTE Home Base Z700",
+    "url": "https://drive.google.com/uc?export=download&id=9e53935bfb4377c35298ca898",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE R28": {
+    "brand": "ZTE",
+    "model": "ZTE R28",
+    "url": "https://drive.google.com/uc?export=download&id=33c46c99bfc7c8887edb13fb7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE R270": {
+    "brand": "ZTE",
+    "model": "ZTE R270",
+    "url": "https://drive.google.com/uc?export=download&id=9264e0777731ce7dbb5364078",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE R286": {
+    "brand": "ZTE",
+    "model": "ZTE R286",
+    "url": "https://drive.google.com/uc?export=download&id=e01f2a5f83fa2277cff804230",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "ZTE ZTE Blade Vantage 2 Z3153V": {
+    "brand": "ZTE",
+    "model": "ZTE Blade Vantage 2 Z3153V",
+    "url": "https://drive.google.com/uc?export=download&id=a23e3773572223432c369a3cb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 2": {
+    "brand": "Nokia",
+    "model": "Nokia 2",
+    "url": "https://drive.google.com/uc?export=download&id=df45a717b8d86f3597bbf7db3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 9 PureView": {
+    "brand": "Nokia",
+    "model": "Nokia 9 PureView",
+    "url": "https://drive.google.com/uc?export=download&id=56651636a33f55b6bb01908bd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 808 PureView RM-807": {
+    "brand": "Nokia",
+    "model": "Nokia 808 PureView RM-807",
+    "url": "https://drive.google.com/uc?export=download&id=ad23db5b21e3966b942328c85",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 5.3": {
+    "brand": "Nokia",
+    "model": "Nokia 5.3",
+    "url": "https://drive.google.com/uc?export=download&id=b038ef71cb09c5222bcad5ba4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 5.3 TA-1229": {
+    "brand": "Nokia",
+    "model": "Nokia 5.3 TA-1229",
+    "url": "https://drive.google.com/uc?export=download&id=a12a54dfbab78302ca4d8bef4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 5.3 TA-1223": {
+    "brand": "Nokia",
+    "model": "Nokia 5.3 TA-1223",
+    "url": "https://drive.google.com/uc?export=download&id=8be5aa627ff48c395dc46e141",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Nokia Nokia 5.3 TA-1227": {
+    "brand": "Nokia",
+    "model": "Nokia 5.3 TA-1227",
+    "url": "https://drive.google.com/uc?export=download&id=a191307637f7042afea25299d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Crest Max 5G": {
+    "brand": "HMD",
+    "model": "HMD Crest Max 5G",
+    "url": "https://drive.google.com/uc?export=download&id=af2d1f624851f72fbc09c5c03",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Aura 2": {
+    "brand": "HMD",
+    "model": "HMD Aura 2",
+    "url": "https://drive.google.com/uc?export=download&id=8cbd67e41509bd44b9817d84c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Fusion": {
+    "brand": "HMD",
+    "model": "HMD Fusion",
+    "url": "https://drive.google.com/uc?export=download&id=f8b801f8238fdf44c6a81ce76",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Pulse": {
+    "brand": "HMD",
+    "model": "HMD Pulse",
+    "url": "https://drive.google.com/uc?export=download&id=ad5a78ec28f8cb296b5680944",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Key": {
+    "brand": "HMD",
+    "model": "HMD Key",
+    "url": "https://drive.google.com/uc?export=download&id=a6db264658520f59c5649f24e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Pulse Plus": {
+    "brand": "HMD",
+    "model": "HMD Pulse Plus",
+    "url": "https://drive.google.com/uc?export=download&id=9d1c176b0a62df896845d92e2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Pulse Pro": {
+    "brand": "HMD",
+    "model": "HMD Pulse Pro",
+    "url": "https://drive.google.com/uc?export=download&id=665f944b8e6f66f5fdaa83d7f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Aura": {
+    "brand": "HMD",
+    "model": "HMD Aura",
+    "url": "https://drive.google.com/uc?export=download&id=a6b88ab026b0b14540d3df0f0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Crest Max": {
+    "brand": "HMD",
+    "model": "HMD Crest Max",
+    "url": "https://drive.google.com/uc?export=download&id=9373117b24aca2e129cac344d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Vibe TracFone": {
+    "brand": "HMD",
+    "model": "HMD Vibe TracFone",
+    "url": "https://drive.google.com/uc?export=download&id=f00a7bf63708416b2999eb41e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD XR21": {
+    "brand": "HMD",
+    "model": "HMD XR21",
+    "url": "https://drive.google.com/uc?export=download&id=c20153f5d05961d8939f094fa",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Arc": {
+    "brand": "HMD",
+    "model": "HMD Arc",
+    "url": "https://drive.google.com/uc?export=download&id=810e57ff51ced3704b4a43efb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD Crest": {
+    "brand": "HMD",
+    "model": "HMD Crest",
+    "url": "https://drive.google.com/uc?export=download&id=753f0a9d3593ce62f10dc1b6a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMD HMD T21": {
+    "brand": "HMD",
+    "model": "HMD T21",
+    "url": "https://drive.google.com/uc?export=download&id=b3781dacdec446c9ffb548621",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 830": {
+    "brand": "HTC",
+    "model": "HTC Desire 830",
+    "url": "https://drive.google.com/uc?export=download&id=6dd16eaac422241a88b08ffc7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 626": {
+    "brand": "HTC",
+    "model": "HTC Desire 626",
+    "url": "https://drive.google.com/uc?export=download&id=3e2f6b580f1cbcf8458857594",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 820WS": {
+    "brand": "HTC",
+    "model": "HTC Desire 820WS",
+    "url": "https://drive.google.com/uc?export=download&id=0b2a92f5a7877b8a0bbd0f0e4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 820S Dual SIM": {
+    "brand": "HTC",
+    "model": "HTC Desire 820S Dual SIM",
+    "url": "https://drive.google.com/uc?export=download&id=95d3051130023c3fd86393d65",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 820G Plus Dual SIM": {
+    "brand": "HTC",
+    "model": "HTC Desire 820G Plus Dual SIM",
+    "url": "https://drive.google.com/uc?export=download&id=783f9476582375544957f91ad",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 620G": {
+    "brand": "HTC",
+    "model": "HTC Desire 620G",
+    "url": "https://drive.google.com/uc?export=download&id=7c27d559025f0b8eb8acd63f8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 616": {
+    "brand": "HTC",
+    "model": "HTC Desire 616",
+    "url": "https://drive.google.com/uc?export=download&id=b3fbc78d78b0c498ab2a727cc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 310": {
+    "brand": "HTC",
+    "model": "HTC Desire 310",
+    "url": "https://drive.google.com/uc?export=download&id=f5bf0f97fb9775ebead5f2179",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC D820US": {
+    "brand": "HTC",
+    "model": "HTC D820US",
+    "url": "https://drive.google.com/uc?export=download&id=509db335936f6ac3a4c81a662",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC D820TS": {
+    "brand": "HTC",
+    "model": "HTC D820TS",
+    "url": "https://drive.google.com/uc?export=download&id=a8a1b85929e94d96601d69608",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 816G Dual Sim": {
+    "brand": "HTC",
+    "model": "HTC Desire 816G Dual Sim",
+    "url": "https://drive.google.com/uc?export=download&id=1337e8b18882293b3fdb5ed9b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 820S": {
+    "brand": "HTC",
+    "model": "HTC Desire 820S",
+    "url": "https://drive.google.com/uc?export=download&id=9fcfe39caaeebd1e7a17e352f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC D310W": {
+    "brand": "HTC",
+    "model": "HTC D310W",
+    "url": "https://drive.google.com/uc?export=download&id=f954f72bb787c1a2ecc13a8df",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire D820PI": {
+    "brand": "HTC",
+    "model": "HTC Desire D820PI",
+    "url": "https://drive.google.com/uc?export=download&id=ced7b502c7428a075d1d17966",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire 820G": {
+    "brand": "HTC",
+    "model": "HTC Desire 820G",
+    "url": "https://drive.google.com/uc?export=download&id=3ff98051d815576a399c294f7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HTC HTC Desire D626Q": {
+    "brand": "HTC",
+    "model": "HTC Desire D626Q",
+    "url": "https://drive.google.com/uc?export=download&id=befde1dd1d3bd63415e98f2cc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech 810i": {
+    "brand": "Hitech",
+    "model": "Hitech 810i",
+    "url": "https://drive.google.com/uc?export=download&id=3655bc202f739f3b67fc0e663",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Yuva Y4": {
+    "brand": "Hitech",
+    "model": "Hitech Yuva Y4",
+    "url": "https://drive.google.com/uc?export=download&id=026ec8153a2257cf65c47bf4c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Yuva Y3": {
+    "brand": "Hitech",
+    "model": "Hitech Yuva Y3",
+    "url": "https://drive.google.com/uc?export=download&id=047f4322d941da1c2ec1714b3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Yuva Y2": {
+    "brand": "Hitech",
+    "model": "Hitech Yuva Y2",
+    "url": "https://drive.google.com/uc?export=download&id=88ff320ce1a3f85e077f571d8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Yuva Y1": {
+    "brand": "Hitech",
+    "model": "Hitech Yuva Y1",
+    "url": "https://drive.google.com/uc?export=download&id=e04ce884a99104a437da0c802",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Yuva Y1s": {
+    "brand": "Hitech",
+    "model": "Hitech Yuva Y1s",
+    "url": "https://drive.google.com/uc?export=download&id=0aae105eb9fa8eee5bc9d7699",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech XPlay G3I Plus": {
+    "brand": "Hitech",
+    "model": "Hitech XPlay G3I Plus",
+    "url": "https://drive.google.com/uc?export=download&id=174f327bdf6143a95a69cd434",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech XPlay 250": {
+    "brand": "Hitech",
+    "model": "Hitech XPlay 250",
+    "url": "https://drive.google.com/uc?export=download&id=3b6fdb0cb154642d643477e3b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech XPLay 245": {
+    "brand": "Hitech",
+    "model": "Hitech XPLay 245",
+    "url": "https://drive.google.com/uc?export=download&id=2283a699036a2a632ad0b537d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 220": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 220",
+    "url": "https://drive.google.com/uc?export=download&id=5fcffdff18b96ea487938d77a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech XPlay 215": {
+    "brand": "Hitech",
+    "model": "Hitech XPlay 215",
+    "url": "https://drive.google.com/uc?export=download&id=ba74ea7da4260b1a807742ae4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech XPlay 210": {
+    "brand": "Hitech",
+    "model": "Hitech XPlay 210",
+    "url": "https://drive.google.com/uc?export=download&id=20c5455c2d139f72a2959b798",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 222 Star": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 222 Star",
+    "url": "https://drive.google.com/uc?export=download&id=1504d2d0f97048c66ee38f462",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 205": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 205",
+    "url": "https://drive.google.com/uc?export=download&id=42755fbd269f4730bd915264c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech XPlay 201": {
+    "brand": "Hitech",
+    "model": "Hitech XPlay 201",
+    "url": "https://drive.google.com/uc?export=download&id=18176030eca0208ee80bc1b03",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 201i": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 201i",
+    "url": "https://drive.google.com/uc?export=download&id=2e9c77d5d4b5a61ef8548ff4f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 200 Star": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 200 Star",
+    "url": "https://drive.google.com/uc?export=download&id=1dfdba9d91a6eaac575e9c8e0",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 200 SelfieCam": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 200 SelfieCam",
+    "url": "https://drive.google.com/uc?export=download&id=9a43703ef26d88bbcdc8f61d7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Kick 525": {
+    "brand": "Hitech",
+    "model": "Hitech Kick 525",
+    "url": "https://drive.google.com/uc?export=download&id=c93ff220937f30bce6c70ff86",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Xplay 200": {
+    "brand": "Hitech",
+    "model": "Hitech Xplay 200",
+    "url": "https://drive.google.com/uc?export=download&id=0a06090399b4c6f479f509820",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X9 Super": {
+    "brand": "Hitech",
+    "model": "Hitech X9 Super",
+    "url": "https://drive.google.com/uc?export=download&id=8ae2e3711ebd2af9c39cfce76",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X9i Superstar": {
+    "brand": "Hitech",
+    "model": "Hitech X9i Superstar",
+    "url": "https://drive.google.com/uc?export=download&id=f7b4c68b464916fe38a6e71da",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X999": {
+    "brand": "Hitech",
+    "model": "Hitech X999",
+    "url": "https://drive.google.com/uc?export=download&id=2b4f478dcd2c9e15961f9fa1d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X5 Star": {
+    "brand": "Hitech",
+    "model": "Hitech X5 Star",
+    "url": "https://drive.google.com/uc?export=download&id=1016e9c8bd187377845dd2531",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X2": {
+    "brand": "Hitech",
+    "model": "Hitech X2",
+    "url": "https://drive.google.com/uc?export=download&id=e52b18e1d48eb1c6c8c982920",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X105": {
+    "brand": "Hitech",
+    "model": "Hitech X105",
+    "url": "https://drive.google.com/uc?export=download&id=b0888ed9845dd288f60c90862",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X101": {
+    "brand": "Hitech",
+    "model": "Hitech X101",
+    "url": "https://drive.google.com/uc?export=download&id=c7a56e6c389e54edc7e1034c9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X100 Tiny": {
+    "brand": "Hitech",
+    "model": "Hitech X100 Tiny",
+    "url": "https://drive.google.com/uc?export=download&id=72827bedcfd3d46d5959ccf33",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X100": {
+    "brand": "Hitech",
+    "model": "Hitech X100",
+    "url": "https://drive.google.com/uc?export=download&id=62549b3041ab38c61b0d41c9e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X1": {
+    "brand": "Hitech",
+    "model": "Hitech X1",
+    "url": "https://drive.google.com/uc?export=download&id=2cd535c8d30d6dcbea1dc7769",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X10": {
+    "brand": "Hitech",
+    "model": "Hitech X10",
+    "url": "https://drive.google.com/uc?export=download&id=f8497c8cbfcbcc99546870819",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 666 Plus": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 666 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=59df7666ec8338c38daded4fd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 375": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 375",
+    "url": "https://drive.google.com/uc?export=download&id=f2cd459e95b3cd251f3654ccf",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 372": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 372",
+    "url": "https://drive.google.com/uc?export=download&id=6259e0556201639bea57a7b77",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 370": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 370",
+    "url": "https://drive.google.com/uc?export=download&id=cde6d61269e46799a1ae86f2a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech X One": {
+    "brand": "Hitech",
+    "model": "Hitech X One",
+    "url": "https://drive.google.com/uc?export=download&id=ebea6232bd0b412b5df8ca99d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 369": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 369",
+    "url": "https://drive.google.com/uc?export=download&id=f6c1584508ae96e28d04f7755",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 351": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 351",
+    "url": "https://drive.google.com/uc?export=download&id=49538ef4e579e9afad0d1a4b1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 350": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 350",
+    "url": "https://drive.google.com/uc?export=download&id=2851049e2bacf7617e957b497",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hitech Hitech Pride 350i": {
+    "brand": "Hitech",
+    "model": "Hitech Pride 350i",
+    "url": "https://drive.google.com/uc?export=download&id=89dacbb51309f0f5ba1e852b9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero 600 Plus": {
+    "brand": "Hero",
+    "model": "Hero 600 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=f8e3100584e05339de888eeca",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero 2000 Plus": {
+    "brand": "Hero",
+    "model": "Hero 2000 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=530dadadcec50a26dd6d6a862",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H5600EX": {
+    "brand": "Hero",
+    "model": "Hero H5600EX",
+    "url": "https://drive.google.com/uc?export=download&id=3b4c16198a55e618d0490bc35",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H7300": {
+    "brand": "Hero",
+    "model": "Hero H7300",
+    "url": "https://drive.google.com/uc?export=download&id=4b6a330c5a5b4a60461fab6a8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H7500 Plus": {
+    "brand": "Hero",
+    "model": "Hero H7500 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=f30a4fc831f19fb3744363c97",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H9300 Plus": {
+    "brand": "Hero",
+    "model": "Hero H9300 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=5bd81d64cf4ffd05516fa199f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H9500": {
+    "brand": "Hero",
+    "model": "Hero H9500",
+    "url": "https://drive.google.com/uc?export=download&id=b866cc9a778f8f602f0f20df9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H9500 Plus": {
+    "brand": "Hero",
+    "model": "Hero H9500 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=13f24d1015ec65de45ce2b1b8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H9600": {
+    "brand": "Hero",
+    "model": "Hero H9600",
+    "url": "https://drive.google.com/uc?export=download&id=4ac46c5de03defea1ef4b4b85",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero H9610 Plus": {
+    "brand": "Hero",
+    "model": "Hero H9610 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=f424f18775e997fdb3e1fae4e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero I8": {
+    "brand": "Hero",
+    "model": "Hero I8",
+    "url": "https://drive.google.com/uc?export=download&id=c06d6dfedcc5cc1277d724755",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero i7": {
+    "brand": "Hero",
+    "model": "Hero i7",
+    "url": "https://drive.google.com/uc?export=download&id=50dd5544b8fdef251483859ef",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Hero Hero V1": {
+    "brand": "Hero",
+    "model": "Hero V1",
+    "url": "https://drive.google.com/uc?export=download&id=d66695377a9834f65acdc0a87",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI X1": {
+    "brand": "HMI",
+    "model": "HMI X1",
+    "url": "https://drive.google.com/uc?export=download&id=c35bdbd71929eb1a43492705a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI P7": {
+    "brand": "HMI",
+    "model": "HMI P7",
+    "url": "https://drive.google.com/uc?export=download&id=c88785d300f14a8418f7a86f8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI M4": {
+    "brand": "HMI",
+    "model": "HMI M4",
+    "url": "https://drive.google.com/uc?export=download&id=6123fcefc46bb50ffa80c6d84",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H5 Ultimate": {
+    "brand": "HMI",
+    "model": "HMI H5 Ultimate",
+    "url": "https://drive.google.com/uc?export=download&id=58604d4fb1dada08ea69a6fe1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H5": {
+    "brand": "HMI",
+    "model": "HMI H5",
+    "url": "https://drive.google.com/uc?export=download&id=9b669b6c8ad58f385ddb30abd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H3": {
+    "brand": "HMI",
+    "model": "HMI H3",
+    "url": "https://drive.google.com/uc?export=download&id=3aeabc89cc921af4a2115395d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H2 Ultimate": {
+    "brand": "HMI",
+    "model": "HMI H2 Ultimate",
+    "url": "https://drive.google.com/uc?export=download&id=dbb7b95df831b0fa36b64613c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H2 Plus": {
+    "brand": "HMI",
+    "model": "HMI H2 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=d2cf1b698b37790544869d60d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H2 Lightly Armed": {
+    "brand": "HMI",
+    "model": "HMI H2 Lightly Armed",
+    "url": "https://drive.google.com/uc?export=download&id=548b20358178b4d5a5d895c90",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI H1": {
+    "brand": "HMI",
+    "model": "HMI H1",
+    "url": "https://drive.google.com/uc?export=download&id=3c6284ed1ab602ad500fb0772",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI A9": {
+    "brand": "HMI",
+    "model": "HMI A9",
+    "url": "https://drive.google.com/uc?export=download&id=e0054eab9865e45e442bb051e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI A6": {
+    "brand": "HMI",
+    "model": "HMI A6",
+    "url": "https://drive.google.com/uc?export=download&id=47a5356215c3dac1cad12776f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI A5": {
+    "brand": "HMI",
+    "model": "HMI A5",
+    "url": "https://drive.google.com/uc?export=download&id=ca5644f186e00a3f9b29e6ed9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI A3": {
+    "brand": "HMI",
+    "model": "HMI A3",
+    "url": "https://drive.google.com/uc?export=download&id=2c80287a1ec7e5a50bae4b2ed",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI A2": {
+    "brand": "HMI",
+    "model": "HMI A2",
+    "url": "https://drive.google.com/uc?export=download&id=fe902c21cac9aaa692a9f3f5f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "HMI HMI A1": {
+    "brand": "HMI",
+    "model": "HMI A1",
+    "url": "https://drive.google.com/uc?export=download&id=2a4e6de9756845252fde4a39a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB10": {
+    "brand": "Maximum",
+    "model": "Maximum MB10",
+    "url": "https://drive.google.com/uc?export=download&id=c14c57ed9a0a583929929b963",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB20": {
+    "brand": "Maximum",
+    "model": "Maximum MB20",
+    "url": "https://drive.google.com/uc?export=download&id=e8fae829cb5ed5db4e961bb83",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB99": {
+    "brand": "Maximum",
+    "model": "Maximum MB99",
+    "url": "https://drive.google.com/uc?export=download&id=68bf27c1b36567ed4430de705",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB97": {
+    "brand": "Maximum",
+    "model": "Maximum MB97",
+    "url": "https://drive.google.com/uc?export=download&id=7516f14c1d42009e1428336c3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB101": {
+    "brand": "Maximum",
+    "model": "Maximum MB101",
+    "url": "https://drive.google.com/uc?export=download&id=f8202a97ae068e1ef7e3c4158",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB100": {
+    "brand": "Maximum",
+    "model": "Maximum MB100",
+    "url": "https://drive.google.com/uc?export=download&id=4c74ce09de0dcb6c5c555765e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum Aura 66 Pro": {
+    "brand": "Maximum",
+    "model": "Maximum Aura 66 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=631f4f4a22c7afed813546fb3",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "Maximum Maximum MB102": {
+    "brand": "Maximum",
+    "model": "Maximum MB102",
+    "url": "https://drive.google.com/uc?export=download&id=8a322b4c314860946269998e6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 18 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 18 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=7a4deca7067db3682b2e6256c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 18 Pro Max": {
+    "brand": "iPhone",
+    "model": "iPhone 18 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=ce615dede5e3cca3cbd3a088c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 17e": {
+    "brand": "iPhone",
+    "model": "iPhone 17e",
+    "url": "https://drive.google.com/uc?export=download&id=1a758d71f5541f48de5f8ca30",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 17": {
+    "brand": "iPhone",
+    "model": "iPhone 17",
+    "url": "https://drive.google.com/uc?export=download&id=c7399cc7ca39c30f0e2f845e5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone Air": {
+    "brand": "iPhone",
+    "model": "iPhone Air",
+    "url": "https://drive.google.com/uc?export=download&id=eefb3606713c981e9ccc4f9c8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 17 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 17 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=de23d046b127776f026e2ae9f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 16e": {
+    "brand": "iPhone",
+    "model": "iPhone 16e",
+    "url": "https://drive.google.com/uc?export=download&id=911950072e1390c40cb26c34b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 16 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 16 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=f6d573bc3938c01f440463ba7",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 16": {
+    "brand": "iPhone",
+    "model": "iPhone 16",
+    "url": "https://drive.google.com/uc?export=download&id=a36557ee937c39d55a0afab82",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 16 Pro Max": {
+    "brand": "iPhone",
+    "model": "iPhone 16 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=d4ebb96b51f7833c0ffeadfcb",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 16 Plus": {
+    "brand": "iPhone",
+    "model": "iPhone 16 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=80067f51514ce0cb9e2b286c2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 15 Pro Max": {
+    "brand": "iPhone",
+    "model": "iPhone 15 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=0e3d892459850c5466792617c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 15 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 15 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=5405b54c63a0406c26025fc12",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 15 Plus": {
+    "brand": "iPhone",
+    "model": "iPhone 15 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=2befc028280367c0368a4331c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 15": {
+    "brand": "iPhone",
+    "model": "iPhone 15",
+    "url": "https://drive.google.com/uc?export=download&id=034030490d7c362793e0b221a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 14 Pro Max": {
+    "brand": "iPhone",
+    "model": "iPhone 14 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=5b00ad14a09fc103b9a2567e9",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 14 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 14 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=3ee7673b273a076f793660d57",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 14 Plus": {
+    "brand": "iPhone",
+    "model": "iPhone 14 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=191e72e3856a852821c7a8242",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 14": {
+    "brand": "iPhone",
+    "model": "iPhone 14",
+    "url": "https://drive.google.com/uc?export=download&id=930d89276690a12df8a668faa",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone SE (3rd generation)": {
+    "brand": "iPhone",
+    "model": "iPhone SE (3rd generation)",
+    "url": "https://drive.google.com/uc?export=download&id=6b5e5025849742a2b98396329",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 13": {
+    "brand": "iPhone",
+    "model": "iPhone 13",
+    "url": "https://drive.google.com/uc?export=download&id=99d16026662aed234562da7d1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 13 mini": {
+    "brand": "iPhone",
+    "model": "iPhone 13 mini",
+    "url": "https://drive.google.com/uc?export=download&id=45091a6326a2661de6640dfad",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 13 Pro Max": {
+    "brand": "iPhone",
+    "model": "iPhone 13 Pro Max",
+    "url": "https://drive.google.com/uc?export=download&id=bc39641de2f5ac0c27ed56875",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 13 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 13 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=b49be706880ac0143da4cc322",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 12": {
+    "brand": "iPhone",
+    "model": "iPhone 12",
+    "url": "https://drive.google.com/uc?export=download&id=148e6cc99ad5426514177fb4e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 12 mini": {
+    "brand": "iPhone",
+    "model": "iPhone 12 mini",
+    "url": "https://drive.google.com/uc?export=download&id=e8bae3446c4c917c968e83e1f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 11": {
+    "brand": "iPhone",
+    "model": "iPhone 11",
+    "url": "https://drive.google.com/uc?export=download&id=ae4a5a738ec5b72c6cd7c767b",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 11 Pro": {
+    "brand": "iPhone",
+    "model": "iPhone 11 Pro",
+    "url": "https://drive.google.com/uc?export=download&id=ba746ab002b97eaa12437819f",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone XR": {
+    "brand": "iPhone",
+    "model": "iPhone XR",
+    "url": "https://drive.google.com/uc?export=download&id=d51b0cc20b17546b63ee0ddf6",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone XS": {
+    "brand": "iPhone",
+    "model": "iPhone XS",
+    "url": "https://drive.google.com/uc?export=download&id=f206eb4f1737b92dc3f0b8984",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone X": {
+    "brand": "iPhone",
+    "model": "iPhone X",
+    "url": "https://drive.google.com/uc?export=download&id=8a40e72be892c0272de6599cd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 8": {
+    "brand": "iPhone",
+    "model": "iPhone 8",
+    "url": "https://drive.google.com/uc?export=download&id=87f4bd342fe905e90623d835a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 7": {
+    "brand": "iPhone",
+    "model": "iPhone 7",
+    "url": "https://drive.google.com/uc?export=download&id=144865e48cc5802dd44929d93",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone SE": {
+    "brand": "iPhone",
+    "model": "iPhone SE",
+    "url": "https://drive.google.com/uc?export=download&id=ae54a76cfc64e00394d707fb2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 6s": {
+    "brand": "iPhone",
+    "model": "iPhone 6s",
+    "url": "https://drive.google.com/uc?export=download&id=52220b944b0b355e19aecd499",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 6s Plus": {
+    "brand": "iPhone",
+    "model": "iPhone 6s Plus",
+    "url": "https://drive.google.com/uc?export=download&id=b81f933443b9b45c70af7cfd2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 6": {
+    "brand": "iPhone",
+    "model": "iPhone 6",
+    "url": "https://drive.google.com/uc?export=download&id=38492712e9de3ea273634ecd8",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 6 Plus": {
+    "brand": "iPhone",
+    "model": "iPhone 6 Plus",
+    "url": "https://drive.google.com/uc?export=download&id=bab73fda85b1f1038e10e637a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 5s": {
+    "brand": "iPhone",
+    "model": "iPhone 5s",
+    "url": "https://drive.google.com/uc?export=download&id=caa917d5019850d51c8d0f586",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 5c": {
+    "brand": "iPhone",
+    "model": "iPhone 5c",
+    "url": "https://drive.google.com/uc?export=download&id=7cbd34b833ed239c3260a011c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 5": {
+    "brand": "iPhone",
+    "model": "iPhone 5",
+    "url": "https://drive.google.com/uc?export=download&id=4fddba5c0876c51401376852d",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 4s": {
+    "brand": "iPhone",
+    "model": "iPhone 4s",
+    "url": "https://drive.google.com/uc?export=download&id=b7520883a73a35f7d38ecb5c2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPhone iPhone 4": {
+    "brand": "iPhone",
+    "model": "iPhone 4",
+    "url": "https://drive.google.com/uc?export=download&id=94bfc12d013d3865757d79bc4",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Pro": {
+    "brand": "iPad",
+    "model": "iPad Pro",
+    "url": "https://drive.google.com/uc?export=download&id=5e8fb27c59e16a33222e6bf5e",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Air": {
+    "brand": "iPad",
+    "model": "iPad Air",
+    "url": "https://drive.google.com/uc?export=download&id=e030823f1232d724cd19ae383",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad mini": {
+    "brand": "iPad",
+    "model": "iPad mini",
+    "url": "https://drive.google.com/uc?export=download&id=cd0d7394be4ec64e9973af645",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad": {
+    "brand": "iPad",
+    "model": "iPad",
+    "url": "https://drive.google.com/uc?export=download&id=926ffb3bfe1f992063f0d53ee",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Pro 12.9-inch (1st generation)": {
+    "brand": "iPad",
+    "model": "iPad Pro 12.9-inch (1st generation)",
+    "url": "https://drive.google.com/uc?export=download&id=10e27235b3bb4ff5932178c4c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Pro 9.7-inch": {
+    "brand": "iPad",
+    "model": "iPad Pro 9.7-inch",
+    "url": "https://drive.google.com/uc?export=download&id=f956fda80dbfa1380d856142a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Pro 10.5-inch": {
+    "brand": "iPad",
+    "model": "iPad Pro 10.5-inch",
+    "url": "https://drive.google.com/uc?export=download&id=d2153bd6486007bde241d1063",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Air (1st generation)": {
+    "brand": "iPad",
+    "model": "iPad Air (1st generation)",
+    "url": "https://drive.google.com/uc?export=download&id=16d77b75e5f9e648d5d83ace2",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Air 2": {
+    "brand": "iPad",
+    "model": "iPad Air 2",
+    "url": "https://drive.google.com/uc?export=download&id=6b042b1cb1c85125b5ead93fd",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad Air 3": {
+    "brand": "iPad",
+    "model": "iPad Air 3",
+    "url": "https://drive.google.com/uc?export=download&id=046336c7c344dc5abf0a840ca",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad mini (1st generation)": {
+    "brand": "iPad",
+    "model": "iPad mini (1st generation)",
+    "url": "https://drive.google.com/uc?export=download&id=737980eee0df782588fd17ecc",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad mini 2": {
+    "brand": "iPad",
+    "model": "iPad mini 2",
+    "url": "https://drive.google.com/uc?export=download&id=9e74a277fd5aaaa01a4860d65",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad mini 3": {
+    "brand": "iPad",
+    "model": "iPad mini 3",
+    "url": "https://drive.google.com/uc?export=download&id=50b583bc217e4e7b53c3e803a",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad mini 4": {
+    "brand": "iPad",
+    "model": "iPad mini 4",
+    "url": "https://drive.google.com/uc?export=download&id=7b6480b926e35626f53da46a1",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad 2": {
+    "brand": "iPad",
+    "model": "iPad 2",
+    "url": "https://drive.google.com/uc?export=download&id=45bf70351e2695faefd316ed5",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad (3rd generation)": {
+    "brand": "iPad",
+    "model": "iPad (3rd generation)",
+    "url": "https://drive.google.com/uc?export=download&id=7c272b39cfdd73e4f543a762c",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
+  },
+  "iPad iPad (4th generation)": {
+    "brand": "iPad",
+    "model": "iPad (4th generation)",
+    "url": "https://drive.google.com/uc?export=download&id=04c6da033ee43788e0222cd92",
+    "host": "gdrive",
+    "status": "verified",
+    "verified_at": "2027-01-01T00:00:00Z"
   }
 }
